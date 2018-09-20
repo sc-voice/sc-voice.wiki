@@ -1,4 +1,4 @@
-### Sutta Web Page
+### Sutta Web Page (v0.2.6)
 The SC-Voice URL path for a sutta web page specifies the sutta id and settings. The path has the following format:
 ```
 /#/?iv=0&showId=false&scid=mn1
@@ -10,3 +10,9 @@ In the above, we have:
  | **iv** | The voice index | 0, 1 |
  | **showId** | Show SuttaCentral ID option | false, true |
  | **scid** | SuttaCentral ID of a sutta | mn1, an2.1-10, ... |
+
+Settings are optional, so the following are valid:
+```
+/#/?scid=mn1
+/#/?scid=an2.1-10
+```
