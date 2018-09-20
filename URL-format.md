@@ -1,7 +1,7 @@
 ### Sutta Web Page (v0.2.6)
 The SC-Voice URL path for a sutta web page specifies the sutta id and settings. The path has the following format:
 ```
-/#/?iv=0&showId=false&scid=mn1
+/scv/#/?iv=0&showId=false&scid=mn1
 ```
 In the above, we have:
 
@@ -13,6 +13,6 @@ In the above, we have:
 
 Settings are optional, so the following are valid:
 ```
-/#/?scid=mn1
-/#/?scid=an2.1-10
+/scv/#/?scid=mn1
+/scv/#/?scid=an2.1-10
 ```
