@@ -4,3 +4,5 @@
 * streamlined screen reader handling of HTTP errors
 * added page footer with Settings icon for bottom of tab order 
 * link to SuttaCentral.net for any content not found on SC-Voice (e.g., SNP1.8)
+* MP3 download enabled on HTML audio widget (click on ellipsis button of audio control)
+* HTML audio slider enabled. You can now position to any point in the audio stream
