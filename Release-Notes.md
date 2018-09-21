@@ -3,3 +3,4 @@
 * rewrote scid to file mapping to fix inaccessible suttas (e.g., SN36.31)
 * streamlined screen reader handling of HTTP errors
 * added page footer with Settings icon for bottom of tab order 
+* link to SuttaCentral.net for any content not found on SC-Voice (e.g., SNP1.8)
