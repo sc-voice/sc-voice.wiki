@@ -1,4 +1,4 @@
-### v0.2.6 (production release)
+### v0.2.6 [production release](http://50.18.90.151/scv)
 * implemented [[URL Format]] to save application settings and state in URL
 * rewrote scid to file mapping to fix inaccessible suttas (e.g., SN36.31)
 * streamlined screen reader handling of HTTP errors
