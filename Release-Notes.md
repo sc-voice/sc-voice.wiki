@@ -1,5 +1,5 @@
 ### v0.2.6
 * implemented [[URL Format]] to save application settings and state in URL
-* rewrote scid to file mapping to fix inaccessible suttas
+* rewrote scid to file mapping to fix inaccessible suttas (e.g., SN36.31)
 * streamlined screen reader handling of HTTP errors
 * added page footer with Settings icon for bottom of tab order 
