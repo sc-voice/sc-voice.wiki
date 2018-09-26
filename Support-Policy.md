@@ -3,8 +3,8 @@ SuttaCentral Voice Assistant provides the following levels of support:
 ### Supported
 Supported content is actively maintained with priority given in descending order according to available resources:
 
-1. Semantic errors (e.g., "good" vs. "bad")
-1. Semantic misspellings (e.g. "felling" vs. "feeling")
+1. **Semantic errors** (e.g., "good" vs. "bad")
+1. **Semantic misspellings** (e.g. "felling" vs. "feeling")
 1. Phonetic errors (e.g., "un-wholesome" vs. "unwholesome" or "one lives" vs. "two lives")
 1. Spelling variants (e.g., "favorite" vs. "favourite")
 
