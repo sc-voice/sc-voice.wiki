@@ -8,7 +8,7 @@ Supported content is actively maintained with priority given to semantic errors.
 1. Phonetic errors (e.g., "un-wholesome" vs. "unwholesome" or "one lives" vs. "two lives")
 1. Spelling variants (e.g., "favorite" vs. "favourite")
 
-Please report errors at [SuttaCentral discussion forum under "Feedback"](https://discourse.suttacentral.net/). Errors can have multiple causes as well as remedies. For example, the phonetic error of "one lives" vs. "two lives" is actually a bug with Amazon Polly Web Service, it is not a bug in SuttaCentral. Problems reported in the discussion forum will be triaged and assigned to relevant Github issues or dealt with immediately.
+Please report errors at [SuttaCentral discussion forum under "Feedback"](https://discourse.suttacentral.net/). Errors can have multiple causes as well as remedies. For example, the [phonetic error](https://github.com/sc-voice/sc-voice/issues/1) of "one lives" vs. "two lives" is actually a bug with Amazon Polly Web Service, it is not a bug in SuttaCentral. Problems reported in the discussion forum will be triaged and assigned to relevant Github issues or dealt with immediately.
 
 ### Legacy
 Legacy content comprises historical document that are regularly added to SuttaCentral in order to provide historical context. Per Bhante Sujato:
