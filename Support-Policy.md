@@ -1,7 +1,7 @@
 SuttaCentral Voice Assistant provides the following levels of support:
 
 ### Supported
-Supported content is actively maintained with priority given in descending order according to available resources:
+Supported content is actively maintained with priority given to semantic errors. Priorities are used to allocate resources as available:
 
 1. **Semantic errors** (e.g., "good" vs. "bad")
 1. **Semantic misspellings** (e.g. "felling" vs. "feeling")
