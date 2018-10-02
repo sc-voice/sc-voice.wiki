@@ -4,5 +4,5 @@
 * [DN 1 The prime net](https://paliaudio.com//mn-34)
 
 ##### SuttaCentral Voice Assistant
-* [DN1 (Amy)](http://50.18.90.151/scv/#/?search=DN1&iVoice=0
-* [DN1 (Raveena)](http://50.18.90.151/scv/#/?search=DN1&iVoice=1
+* [DN1 (Amy)](http://50.18.90.151/scv/#/?search=DN1&iVoice=0)
+* [DN1 (Raveena)](http://50.18.90.151/scv/#/?search=DN1&iVoice=1)
