@@ -1,4 +1,4 @@
 Welcome to the sc-voice wiki!
 
-* [[Offline Listening]]
-* [[Release Notes]]
+* [[Offline Listening]] shows you how to listen to suttas on your phone
+* [[Release Notes]] details upcoming release features
