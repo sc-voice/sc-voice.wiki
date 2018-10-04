@@ -5,7 +5,7 @@ The SC-Voice URL path for a sutta web page specifies the sutta id and settings. 
 ```
 In the above, we have:
 
- | URL parameter | Description | Required | Values |
+ | Parameter | Description | Required | Values |
  | :---- | :---- | :---: | :---- |
  | **iVoice** | The voice index | -- | 0, 1 |
  | **lang** | Preferred langage | -- | `en` |
