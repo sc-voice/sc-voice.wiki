@@ -5,7 +5,7 @@ On a desktop computer, browse to the SuttaCentral Voice Assistant web page and s
 
 1. Open the **Other Resources** details
 1. Click the first link to download the MP3 audio file
-1. Copy the audio file to your phone (see below for iPhone instructiosn)
+1. Copy the audio file to your phone (see below for iPhone instructions)
 
 ![download link](https://github.com/sc-voice/sc-voice/blob/master/src/assets/download-mp3.png)
 
