@@ -1,0 +1,3 @@
+For offline listening with a phone, it is best to download an audio file from SuttaCentral Voice Assistant. A downloaded file can be loaded onto your phone for offline listening. The SuttaCentral Voice Assistant web page is not intended for mobile listening. Mobile devices are powerful, but using a web browser on a phone requires a lot of battery power. Instead of using a mobile web browser, listen directly to the downloaded audio file for offline listening. This is particularly important for iPhones, which place severe restrictions on HTML5 Audio elements.
+
+### Listening to Suttas on the iPhone
