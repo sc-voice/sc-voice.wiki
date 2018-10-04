@@ -1,4 +1,4 @@
-### Sutta Web Page (v0.2.6)
+### Sutta Web Page (v0.5.0)
 The SC-Voice URL path for a sutta web page specifies the sutta id and settings. The path has the following format:
 ```
 /scv/#/?iVoice=0&showId=false&search=mn1%2Fen%2Fsujato
