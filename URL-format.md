@@ -10,7 +10,7 @@ In the above, we have:
  | **iVoice** | The voice index | 0, 1 |
  | **showId** | Show SuttaCentral ID option | false, true |
  | **search** | SuttaCentral reference for a specific sutta | E.g., `mn1/en/sujato` |
- | **scid** | SuttaCentral ID of a sutta (DEPRECATED) | mn1, an2.1-10, ... |
+ | scid | SuttaCentral ID of a sutta (DEPRECATED) | mn1, an2.1-10, ... |
 
 Settings are optional, so the following are valid:
 ```
