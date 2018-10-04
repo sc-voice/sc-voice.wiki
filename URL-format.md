@@ -11,7 +11,7 @@ In the above, we have:
  | **lang** | Preferred langage | -- | `en` |
  | **showId** | Show SuttaCentral ID option | -- | false, true |
  | **search** | SuttaCentral reference for a specific sutta | yes | E.g., `mn1/en/sujato` |
- | scid | SuttaCentral ID of a sutta (DEPRECATED) | DEPRECATED | mn1, an2.1-10, ... |
+ | scid | SuttaCentral ID of a sutta | DEPRECATED | mn1, an2.1-10, ... |
 
 Most settings are optional, so the following are valid:
 ```
