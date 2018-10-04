@@ -18,4 +18,4 @@ To listen to an audio file on an iPhone:
 1. Your cloud service app should display the audio file you just uploaded
 1. Click to play
 
-Offline listening with a cloud service phone application uses minimal battery power and is the preferred way to listen on any mobile device.
+Offline listening with a cloud service phone application uses minimal battery power and is the preferred way to listen to entire suttas on any iPhone.
