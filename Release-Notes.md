@@ -4,4 +4,4 @@ Release notes for published releases are https://github.com/sc-karl/sc-voice/rel
 
 #### Mobile listening
 
-* The Other Resources section now contains a link to download an MP3 file for the entire sutta. See [[Offline Listening]]
+* The Other Resources section now contains a link to download an MP3 file for the entire sutta. See [Offline Listening](https://github.com/sc-voice/sc-voice/wiki/Offline-Listening)
