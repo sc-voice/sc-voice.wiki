@@ -12,10 +12,11 @@ The above notation is a SuttaCentral convention that is convenient for its terse
 * `MN 1/en/bodhi`
 * `Ds 1.1/en/sujato`
 
-The language and translator name can be omitted. The default language is English (i.e., 'en'). The default translator is inferred from the first Supported translation (see [[Support Policy]]):
+The language and translator name can be omitted. The default language is English (i.e., 'en'). The default translator is inferred from the first Supported translation (see [[Support Policy]]). A Legacy translation is only returned if there is no Supported translation and may contain mispronunciations or misspellings:
 
-* `MN 1` is equivalent to `mn1/en/sujato`
-* `ds1.1` is equivalent to `ds1.1/en/sujato`
+* `MN 1` is equivalent to `mn1/en/sujato` (Supported)
+* `ds1.1` is equivalent to `ds1.1/en/sujato` (Supported)
+* `Thag 2.1` is equivalent to `thag2.1/en/sujato` (Legacy)
 
 Sutta documents sometimes combine multiple short suttas into a single document. You can enter the specific sutta directly by number or use the entire range:
 
