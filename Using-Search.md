@@ -12,7 +12,7 @@ The above notation is a SuttaCentral convention that is convenient for its terse
 * `MN 1/en/bodhi`
 * `Ds 1.1/en/sujato`
 
-The language and translator name can be omitted. The default language is English (i.e., 'en'). The default translator is inferred from the first [Supported](Support Policy) translation:
+The language and translator name can be omitted. The default language is English (i.e., 'en'). The default translator is inferred from the first Supported translation (see [[Support Policy]]):
 
 * `MN 1` is equivalent to `mn1/en/sujato`
 * `ds1.1` is equivalent to `ds1.1/en/sujato`
