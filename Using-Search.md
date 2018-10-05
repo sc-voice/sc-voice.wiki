@@ -1,4 +1,4 @@
-SuttaCentral Voice Assistant search is different than SuttaCentral.net search. By design, SuttaCentral Voice Assistant search only shows immediately relevant results and will not show all the results shown by SuttaCentral.net search. This design prioritizes simple utility over exhaustive results to avoid overwhelming the user.
+SuttaCentral Voice Assistant search is different than SuttaCentral.net search. By design, SuttaCentral Voice Assistant search only shows immediately relevant results and will not show all the results shown by SuttaCentral.net search. This design prioritizes simple utility over exhaustive results to avoid overwhelming thea assisted user.
 
 ### Searching for a known sutta
 Suttas are uniquely identified by the combination of sutta_uid, language, translator. For example, following are designations for different documents:
