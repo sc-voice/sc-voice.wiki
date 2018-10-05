@@ -5,4 +5,4 @@ Release notes for published releases are https://github.com/sc-karl/sc-voice/rel
 #### Mobile listening
 
 * The Other Resources section now contains a link to download an MP3 file for the entire sutta. See [Offline Listening](https://github.com/sc-voice/sc-voice/wiki/Offline-Listening)
-* Formal sutta acronyms are now supported (e.g., Ds 1.1)
+* Formal sutta acronyms are now supported (e.g., Ds 1.1). See [Using Search]
