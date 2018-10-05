@@ -1,6 +1,7 @@
 Welcome to the sc-voice wiki!
 
 * [[Offline Listening]] shows you how to listen to suttas on your phone
+* [[Using Search]] gives you tips on finding the sutta(s) you want
+* [[Support Policy]] clarifies the distinction between Supported and Legacy content
 * [[Release Notes]] details upcoming release features
 * [[URL Format]] for external site links
-* [[Support Policy]] clarifies the distinction between Supported and Legacy content
