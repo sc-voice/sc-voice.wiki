@@ -6,7 +6,7 @@ SuttaCentral Voice search comprises different search strategies prioritized as f
 
 1. **Sutta Search:** if you enter the acronym for a sutta, it will be returned. E.g., `mn1`, `MN 1`
 1. **Phrase Search:** if you enter text that that is not an acronym for a sutta, that text is used for a verbatim phrase search. E.g., `blue, yellow`, `root of suffering`
-1. **Keyword Search:** if a verbatim search is unsuccesful, the search text will be broken up into "words" as separated by spaces. Suttas having ALL the words will be shown. E.g., 'blue yellow', `what is the root of suffering`
+1. **Keyword Search:** if a verbatim search is unsuccessful, the search text will be broken up into "words" as separated by spaces. Suttas having ALL the words will be shown. E.g., 'blue yellow', `what is the root of suffering`
 
 Since there are multiple search strategies, what you type affects your search results.
 Sutta search is fastest and keyword search is the slowest 
