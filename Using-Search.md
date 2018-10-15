@@ -1,4 +1,3 @@
-### Using search
 The simplest instruction for using search is "just type what you want."
 When that no longer suffices, this document may help.
 
