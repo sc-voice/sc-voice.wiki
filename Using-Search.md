@@ -69,7 +69,7 @@ This means that each segment typically has two _segment language lines_:
     pli: Nandī dukkhassa mūlan’ti—
 ```
 
-The relevance score is computes as the number of matching segment language lines in a sutta.
+The relevance score is computed as the number of matching segment language lines in a sutta.
 For example, when searching for "extinguishment", 
 the following segment only adds 1 to the relevance
 score even though "extinguishment" occurs twice:
@@ -89,6 +89,11 @@ Many people on SuttaCentral have been using `grep` for search.
 The `grep` program is very powerful and supports the ability to match 
 [regular expressions](https://www.google.com/search?q=grep+-E+option). 
 SuttaCentral Voice supports grep regular expressions (e.g., `root.*suffering`).
+
+#### Number of Search Results 
+The number of search results is constrained initially to 5. Limiting search results gives you something useful quickly. 
+If you need more search results, just change the maximum in 
+_Settings:Search settings_
 
 ### FAQ
 ##### Why are my results different than SuttaCentral.net search?
