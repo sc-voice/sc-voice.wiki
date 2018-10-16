@@ -4,4 +4,4 @@ Release notes for published releases are https://github.com/sc-karl/sc-voice/rel
 
 #### Search
 
-* You can now search for suttas by content. See [Using Search](https://github.com/sc-voice/sc-voice/wiki/Using-Search
+* You can now search for suttas by content. See [Using Search](https://github.com/sc-voice/sc-voice/wiki/Using-Search)
