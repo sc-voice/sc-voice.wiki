@@ -1,6 +1,6 @@
 Release notes for published releases are https://github.com/sc-karl/sc-voice/releases
 
-## v0.7.0
+## v0.7.0 (pending)
 
 #### DN33 Support
 
