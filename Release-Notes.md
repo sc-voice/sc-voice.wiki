@@ -1,7 +1,9 @@
 Release notes for published releases are https://github.com/sc-karl/sc-voice/releases
 
-## v0.6.0
+## v0.7.0
 
-#### Search
+#### DN33 Support
 
-* You can now search for suttas by content. See [Using Search](https://github.com/sc-voice/sc-voice/wiki/Using-Search)
+* At two hours spoken by Amy, DN33 exceeded SC-Voice internal limits. DN33 is now downloadable for offline listening
+* Mispronunciations: `ariyasaccan'ti, preoccupations, purifications, immeasurables, purities, staunchly`
+* Automatic sectioning: Suttas will be broken up into sections automatically. Section breaks are determined by text segment leading numbers as well as maximum segment length. Sectioning will help assisted voice navigation on long suttas such as DN33.
