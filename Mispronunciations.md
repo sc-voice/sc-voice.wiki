@@ -6,3 +6,4 @@ problems. Mispronounced homographs can only be fixed by Amazon.
 
 * content
 * learned
+* lives
