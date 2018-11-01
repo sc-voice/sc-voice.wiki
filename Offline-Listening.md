@@ -19,3 +19,6 @@ To listen to an audio file on an iPhone:
 1. Click to play
 
 Offline listening with a cloud service phone application uses minimal battery power and is the preferred way to listen to entire suttas on any iPhone.
+
+### Limitations
+Downloaded audio files are currently limited to translated text. Including Pali might be a future feature if it there is demand for it. 
