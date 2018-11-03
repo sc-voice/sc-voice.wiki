@@ -3,6 +3,7 @@ Release notes for published releases are https://github.com/sc-karl/sc-voice/rel
 ## V0.9.0 (pending)
 
 ####  Features
+* Search results now have a separate link to sutta. This makes it easy to copy/cut the translated quoted shown in the search.
 * Faster search. Search result audio is now on-demand vs. pre-computed.
 * Content display. Show Pali and/or translated text option in settings.
 * Aditi voice is now used for Pali audio. Aditi has full set of Hindi phonemes.
