@@ -8,6 +8,14 @@ Release notes for published releases are https://github.com/sc-karl/sc-voice/rel
 * Content display. Show Pali and/or translated text option in settings.
 * Aditi voice is now used for Pali audio. Aditi has full set of Hindi phonemes.
 * Chapter search (e.g., SN22) returns all suttas in a chapter
+* Chapter subrange search (e.g., SN22.1-23)
+* Sutta list search (e.g., SN22.1-23, MN44)
 * Play search results.
 
 #### Bugs
+
+## V1.0.0 (pending)
+
+#### Features
+* Download search results for offline MP3 listening (Pali and/or translated). 
+* Audio cache garbage collection to meet disk quota.
