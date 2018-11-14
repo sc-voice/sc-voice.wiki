@@ -17,5 +17,5 @@ Release notes for published releases are https://github.com/sc-karl/sc-voice/rel
 ## V1.0.0 (pending)
 
 #### Features
-* Download search results for offline MP3 listening (Pali and/or translated). 
+* Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated). 
 * Audio cache garbage collection to meet disk quota.
