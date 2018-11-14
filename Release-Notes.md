@@ -13,6 +13,7 @@ Release notes for published releases are https://github.com/sc-karl/sc-voice/rel
 * Play search results.
 
 #### Bugs
+* Search could not find "samditthi". Because I forgot to add ṭ to Pali pattern.
 
 ## V1.0.0 (pending)
 
