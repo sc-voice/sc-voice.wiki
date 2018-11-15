@@ -13,6 +13,9 @@ Release notes for published releases are https://github.com/sc-karl/sc-voice/rel
 * Chapter search (e.g., SN22) returns all suttas in a chapter
 * Play search results.
 
+#### Limitations
+* Aditi will not speak numbers (e.g., 42) in Pali (since the numbers will be spoken in translation). Aditi will speak numbers written out in Pali (e.g., Tayo)
+
 #### Bugs
 * Search could not find "samditthi". Because I forgot to add ṭ to Pali pattern.
 
