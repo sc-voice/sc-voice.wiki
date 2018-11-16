@@ -18,6 +18,8 @@ Release notes for published releases are https://github.com/sc-karl/sc-voice/rel
 
 #### Bugs
 * Search could not find "samditthi". Because I forgot to add ṭ to Pali pattern.
+* SuttaPlayer stops playing for untranslated segments.
+* SuttaPlayer cannot be paused when playing with Translated text only.
 
 ## V1.0.0 (pending)
 
