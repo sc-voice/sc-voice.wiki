@@ -7,7 +7,7 @@ Release notes for published releases are https://github.com/sc-karl/sc-voice/rel
 * Faster search. Search result audio is now on-demand vs. pre-computed.
 * Faster playback. Sutta Player audio is now on-demand vs. pre-computed.
 * Content display. Show Pali and/or translated text option in settings.
-* Aditi voice is now used for Pali audio. Aditi has full set of [Hindi phonemes](https://docs.aws.amazon.com/polly/latest/dg/ph-table-hindi.html).
+* [Aditi voice](https://github.com/sc-voice/sc-voice/wiki/Voices) is now used for Pali audio. Aditi has full set of [Hindi phonemes](https://docs.aws.amazon.com/polly/latest/dg/ph-table-hindi.html). Aditi's cadence is imprecise, with long vowels not being exactly twice as long as short vowels. Consult a human for chanting cadence.
 * Chapter subrange search (e.g., SN22.1-23)
 * Sutta list search (e.g., SN22.1-23, MN44)
 * Chapter search (e.g., SN22) returns all suttas in a chapter
