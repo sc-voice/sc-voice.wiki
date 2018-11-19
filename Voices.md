@@ -3,8 +3,11 @@ SuttaCentral Voice Assistant uses different voices depending on user preference 
 ### Amy (en-GB)
 Amy is a female British voice chosen for clarity and neutral emotional affect. Amy is the default voice for recitation. Amy's pronunciation of Pali is approximate, since Amy lacks appropriate phonemes.
 
+### Nicole (en-AU)
+Amy is a female Australian voice with a speed intermediate between Amy and Raveena. Nicole's pronunciation of Pali is approximate, since Nicole lacks appropriate phonemes.
+
 ### Raveena (en-IN)
-Raveena is a female Indian voice chosen for clarity and neutral emotional affect. Raveena is the alternate English voice. Raveena's pronunciation of Pali is more accurate than Amy's, but still lacks full phonemes.
+Raveena is a female Indian voice chosen for speed, clarity and neutral emotional affect. Raveena speaks at the fastest rate and is suited for review of familiar material. Raveena's pronunciation of Pali is more accurate than Amy's, but still lacks full phonemes.
 
 ### Aditi (hi-IN)
 Aditi is a female voice with full Hindi phonemes that are well-matched with Pali. However, Aditi's cadence is conversational and imprecise. In particular, Aditi's vowels aren't the proper length. Pali long vowels should be exactly twice the length of short vowels. This is critical because vowel length allows us to hear the difference between _ananda_ and _ānanda_ (ananda means unhappy; ānanda means very happy). Lastly, chanting should be resonant and immersive. Consult a human for proper chanting cadence. 
