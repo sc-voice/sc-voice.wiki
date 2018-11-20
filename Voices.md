@@ -3,8 +3,10 @@ SuttaCentral Voice Assistant uses different voices depending on user preference 
 ### Amy (en-GB)
 Amy is a female British voice chosen for clarity and neutral emotional affect. Amy is the default voice for recitation. Amy's pronunciation of Pali is approximate, since Amy lacks appropriate phonemes.
 
-### Nicole (en-AU)
-Amy is a female Australian voice with a speed intermediate between Amy and Raveena. Nicole's pronunciation of Pali is approximate, since Nicole lacks appropriate phonemes.
+### Russell (en-AU)
+For listeners with high-frequency hearing loss, a 
+[male voice may be more intelligible](https://www.ncbi.nlm.nih.gov/pubmed/15244027).
+Russell is a male Australian voice with a speed intermediate between Amy and Raveena. Russell's pronunciation of Pali is approximate, since Russell lacks appropriate phonemes.
 
 ### Raveena (en-IN)
 Raveena is a female Indian voice chosen for speed, clarity and neutral emotional affect. Raveena speaks at the fastest rate and is suited for review of familiar material. Raveena's pronunciation of Pali is more accurate than Amy's, but still lacks full phonemes.

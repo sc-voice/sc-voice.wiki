@@ -9,7 +9,7 @@ Release notes for published releases are https://github.com/sc-karl/sc-voice/rel
 * Faster playback. Sutta Player audio is now on-demand vs. pre-computed.
 * Content display. Show Pali and/or translated text option in settings.
 * [Aditi voice](https://github.com/sc-voice/sc-voice/wiki/Voices) is now used for Pali audio. Aditi has full set of [Hindi phonemes](https://docs.aws.amazon.com/polly/latest/dg/ph-table-hindi.html). Aditi's cadence is imprecise, with long vowels not being exactly twice as long as short vowels. Consult a human for chanting cadence.
-* [Nicole voice](https://github.com/sc-voice/sc-voice/wiki/Voices) is now available as a voice option for recitation. Nicole is intermediate in speed between Amy and Raveena.
+* [Russell voice](https://github.com/sc-voice/sc-voice/wiki/Voices) is now available as a voice option for recitation. Russell should be intelligible for persons with high-frequency hearing loss. Russell is intermediate in speed between Amy and Raveena.
 * Chapter subrange search (e.g., SN22.1-23)
 * Sutta list search (e.g., SN22.1-23, MN44)
 * Chapter search (e.g., SN22) returns all suttas in a chapter
