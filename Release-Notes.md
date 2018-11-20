@@ -14,6 +14,7 @@ Release notes for published releases are https://github.com/sc-karl/sc-voice/rel
 * Sutta list search (e.g., SN22.1-23, MN44)
 * Chapter search (e.g., SN22) returns all suttas in a chapter
 * Added link to Bhikkhu Jiv's AN10 recordings to sc-voice wiki
+* Sutta Player launch sound option.
 
 #### Limitations
 * Aditi will not speak numbers (e.g., 42) in Pali (since the numbers will be spoken in translation). Aditi will speak numbers written out in Pali (e.g., Tayo)
