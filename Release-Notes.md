@@ -10,6 +10,7 @@ Release notes for published releases are https://github.com/sc-karl/sc-voice/rel
 * Show and play thig5.8
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
 * Add blurb to spoken sutta.
+* Auto-play sutta after launch sound.
 
 #### Bugs
 * Untranslated segment causes playing to stop.
