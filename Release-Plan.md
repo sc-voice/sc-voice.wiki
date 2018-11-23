@@ -1,4 +1,6 @@
-Release notes for published releases are https://github.com/sc-karl/sc-voice/release
+This page documents planned features for SuttaVoice Voice Assistant
+
+NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voice/release
 
 ## V1.0.0 (pending)
 
@@ -16,5 +18,9 @@ Release notes for published releases are https://github.com/sc-karl/sc-voice/rel
 * Untranslated segment causes playing to stop.
 * The name Sabbamitta only occurs twice in the canon.
 * Amy pronounces “Jeta” with a short “e”, but it should be a long one.
+
+## Wish list
+* Show white background instead of dark
+* Show some example searches on a blank search page
 
 
