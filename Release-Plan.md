@@ -17,6 +17,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 #### Bugs
 * Untranslated segment causes playing to stop.
 * The name Sabbamitta only occurs twice in the canon.
+* [Another potential bug: *saṅkhāra" sounds like sakhāra—I can’t hear the ṅ at all.](https://github.com/sc-voice/sc-voice/commit/382bc237be791ff173c31247aa112f9a173b9cdf)
 * Amy pronounces “Jeta” with a short “e”, but it should be a long one.
 
 ## Wish list
