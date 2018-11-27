@@ -2,7 +2,9 @@ This page documents planned features for SuttaVoice Voice Assistant
 
 NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voice/release
 
-## V1.0.0 (pending; lists prioritized)
+## V1.0.0 (pending)
+
+Lists prioritized.
 
 #### Features
 * Auto-play sutta after launch sound.
