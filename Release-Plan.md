@@ -5,6 +5,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 ## V0.9.1 (pending)
 
 #### Features
+* Auto-play sutta after launch sound.
 * SCVoice dedication on blank search page provides examples of searches
 * Show SuttaPlayer time estimate
 
@@ -16,7 +17,6 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 ## V1.0.0 (pending)
 
 #### Features
-* Auto-play sutta after launch sound.
 * Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated). 
 * Audio cache garbage collection to meet disk quota.
 * "Play Sutta" button on each search result
