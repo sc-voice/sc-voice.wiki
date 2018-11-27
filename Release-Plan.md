@@ -8,6 +8,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Auto-play sutta after launch sound.
 * SCVoice dedication on blank search page provides examples of searches
 * Show SuttaPlayer time estimate
+* "Ask the Buddha" button
 
 #### Bugs
 * Untranslated segment causes playing to stop.
