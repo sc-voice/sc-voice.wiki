@@ -10,7 +10,6 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Bugs
 * Untranslated segment causes playing to stop.
-* Pali pronunciation errors:
 * [Another potential bug: *saṅkhāra" sounds like sakhāra—I can’t hear the ṅ at all.](https://github.com/sc-voice/sc-voice/commit/382bc237be791ff173c31247aa112f9a173b9cdf)
 * Handle ṁ, ṃ, ṅ with the same phoneme
 
