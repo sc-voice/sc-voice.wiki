@@ -11,7 +11,8 @@ Lists prioritized.
 * Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated). 
 * Audio cache garbage collection to meet disk quota.
 * "Play Sutta" button on each search result
-* (TBC) Show some example searches on a blank search page
+* SCVoice dedication on blank search page provides examples of searches
+* Show SuttaPlayer time estimate
 
 #### Bugs
 * Untranslated segment causes playing to stop.
