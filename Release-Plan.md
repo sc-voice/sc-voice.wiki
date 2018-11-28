@@ -30,6 +30,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * The name Sabbamitta only occurs twice in the canon.
 * Aditi MN 10, section 11, segment 3: is garbled 
 * thig5.8 should play, but doesn't.
+* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en).
 
 ## Wish list
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
