@@ -7,20 +7,22 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 #### Features
 * Auto-play sutta after launch sound.
 * SCVoice dedication on blank search page provides examples of searches
-* Show SuttaPlayer time estimate
 * "Ask the Buddha" button
+* "Play Sutta" button on each search result
+* Show SuttaPlayer time estimate
+
 
 #### Bugs
 * Untranslated segment causes playing to stop.
 * [Another potential bug: *saṅkhāra" sounds like sakhāra—I can’t hear the ṅ at all.](https://github.com/sc-voice/sc-voice/commit/382bc237be791ff173c31247aa112f9a173b9cdf)
 * Handle ṁ, ṃ, ṅ with the same phoneme
+* Searching for "AN 5.179" returns " No suttas found", while "AN5.179" (no space) finds the sutta.
 
 ## V1.0.0 (pending)
 
 #### Features
 * Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated). 
 * Audio cache garbage collection to meet disk quota.
-* "Play Sutta" button on each search result
 
 #### Bugs
 * Pali pronunciation errors from Bhante Sujato's table
