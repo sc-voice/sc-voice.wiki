@@ -35,6 +35,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
 * Option to auto-expand all details. Default is collapsed for the visually impaired.
 * Add blurb to spoken sutta.
+* Search history. 
 * Show white background instead of dark
 
 
