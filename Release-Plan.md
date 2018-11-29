@@ -7,8 +7,8 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 #### Features
 * :heavy_check_mark: Dedication on home page provides examples of searches
 * :heavy_check_mark: "Examples" button provides 3 random search links
-* Auto-play sutta after launch sound.
 * "Play Sutta" button on each search result
+* Auto-play sutta after launch sound.
 * Show SuttaPlayer time estimate
 
 #### Bugs
