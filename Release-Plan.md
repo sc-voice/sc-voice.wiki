@@ -5,17 +5,16 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 ## V0.9.1 (pending)
 
 #### Features
+* :heavy_check_mark: Dedication on home page provides examples of searches
+* :heavy_check_mark: "Examples" button provides 3 random search links
 * Auto-play sutta after launch sound.
-* SCVoice dedication on blank search page provides examples of searches
-* "Ask the Buddha" button
 * "Play Sutta" button on each search result
 * Show SuttaPlayer time estimate
 
-
 #### Bugs
+* :heavy_check_mark: Handle ṁ, ṃ, ṅ with the same phoneme
+* :heavy_check_mark: [Another potential bug: *saṅkhāra" sounds like sakhāra—I can’t hear the ṅ at all.](https://github.com/sc-voice/sc-voice/commit/382bc237be791ff173c31247aa112f9a173b9cdf)
 * Untranslated segment causes playing to stop.
-* [Another potential bug: *saṅkhāra" sounds like sakhāra—I can’t hear the ṅ at all.](https://github.com/sc-voice/sc-voice/commit/382bc237be791ff173c31247aa112f9a173b9cdf)
-* Handle ṁ, ṃ, ṅ with the same phoneme
 * Searching for "AN 5.179" returns " No suttas found", while "AN5.179" (no space) finds the sutta.
 * In MN 11 section 2 from segment 109 on there occurs a few times the phrase Kiṃnidānā kiṃsamudayā kiṃjātikā kiṃpabhavā?. In segments 109, 115, and 117 Aditi doesn’t manage to properly pronounce the kiṃ in kiṃsamudayā.
 
