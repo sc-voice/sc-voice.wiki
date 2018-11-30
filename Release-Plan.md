@@ -8,8 +8,8 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: Dedication on home page provides examples of searches
 * :heavy_check_mark: "Examples" button provides 3 random search links
 * :heavy_check_mark: "Play Sutta" button on each search result
+* :heavy_check_mark: Show SuttaPlayer time estimate
 * Auto-play sutta after launch sound.
-* Show SuttaPlayer time estimate
 
 #### Bugs
 * :heavy_check_mark: Handle ṁ, ṃ, ṅ with the same phoneme
