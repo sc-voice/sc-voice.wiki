@@ -14,8 +14,8 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 #### Bugs
 * :heavy_check_mark: Handle ṁ, ṃ, ṅ with the same phoneme
 * :heavy_check_mark: [Another potential bug: *saṅkhāra" sounds like sakhāra—I can’t hear the ṅ at all.](https://github.com/sc-voice/sc-voice/commit/382bc237be791ff173c31247aa112f9a173b9cdf)
-* Progress bar doesn't halt when playing search result quotes
-* Untranslated segment causes playing to stop.
+* :heavy_check_mark: Progress bar doesn't halt when playing search result quotes
+* :heavy_check_mark: Untranslated segment causes playing to stop.
 * Searching for "AN 5.179" returns " No suttas found", while "AN5.179" (no space) finds the sutta.
 * MN 12 section 2 segment 31: and 50-51 warbling, especially long segments
 * In MN 11 section 2 from segment 109 on there occurs a few times the phrase Kiṃnidānā kiṃsamudayā kiṃjātikā kiṃpabhavā?. In segments 109, 115, and 117 Aditi doesn’t manage to properly pronounce the kiṃ in kiṃsamudayā.
