@@ -17,6 +17,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: Progress bar doesn't halt when playing search result quotes
 * :heavy_check_mark: Untranslated segment causes playing to stop.
 * :heavy_check_mark: Searching for "AN 5.179" returns " No suttas found", while "AN5.179" (no space) finds the sutta.
+* :heavy_check_mark: In MN 12 section 2 segment 214 occurs the word naehibhaddantik
 * MN 12 section 2 segment 31: and 50-51 warbling, especially long segments
 * In MN 11 section 2 from segment 109 on there occurs a few times the phrase Kiṃnidānā kiṃsamudayā kiṃjātikā kiṃpabhavā?. In segments 109, 115, and 117 Aditi doesn’t manage to properly pronounce the kiṃ in kiṃsamudayā.
 
