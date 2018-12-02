@@ -40,9 +40,14 @@ The backlog documents items not committed to any release. Backlog items are prio
 #### Features
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
 * Option to auto-expand all details. Default is collapsed for the visually impaired.
-* Add blurb to spoken sutta.
+* (TBC) Add blurb to spoken sutta.
 * Search history. 
 * Show white background instead of dark
 
 #### Bugs
 * In MN 11 section 2 from segment 109 on there occurs a few times the phrase Kiṃnidānā kiṃsamudayā kiṃjātikā kiṃpabhavā?. In segments 109, 115, and 117 Aditi doesn’t manage to properly pronounce the kiṃ in kiṃsamudayā.
+
+
+#### Research
+
+* [German tester](https://discourse.suttacentral.net/t/german-sutta-test-listening-files/11412)
