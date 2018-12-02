@@ -35,6 +35,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * MN 12 section 2 segment 31: and 50-51 warbling, especially long segments (no <breaks>)
 
 ## Backlog
+The backlog documents items not committed to any release. Backlog items are prioritized in descending order within a category.
 
 #### Features
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
