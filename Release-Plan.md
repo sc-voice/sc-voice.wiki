@@ -18,8 +18,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: Untranslated segment causes playing to stop.
 * :heavy_check_mark: Searching for "AN 5.179" returns " No suttas found", while "AN5.179" (no space) finds the sutta.
 * :heavy_check_mark: In MN 12 section 2 segment 214 occurs the word naehibhaddantik
-
-## V1.0.0 (Jan 2019)
+* :heavy_check_mark: 2nd, 3rd, 4th Amy
 
 #### Features
 * Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated). 
