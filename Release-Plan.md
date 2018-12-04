@@ -2,23 +2,6 @@ This page documents planned features for SuttaVoice Voice Assistant
 
 NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voice/release
 
-## V0.9.1 (Dec. 3-7, 2018)
-
-#### Features
-* :heavy_check_mark: Dedication on home page provides examples of searches
-* :heavy_check_mark: "Examples" button provides 3 random search links
-* :heavy_check_mark: "Play Sutta" button on each search result
-* :heavy_check_mark: Show SuttaPlayer time estimate
-* Auto-play sutta after launch sound.
-
-#### Bugs
-* :heavy_check_mark: Handle ṁ, ṃ, ṅ with the same phoneme
-* :heavy_check_mark: [Another potential bug: *saṅkhāra" sounds like sakhāra—I can’t hear the ṅ at all.](https://github.com/sc-voice/sc-voice/commit/382bc237be791ff173c31247aa112f9a173b9cdf)
-* :heavy_check_mark: Progress bar doesn't halt when playing search result quotes
-* :heavy_check_mark: Untranslated segment causes playing to stop.
-* :heavy_check_mark: Searching for "AN 5.179" returns " No suttas found", while "AN5.179" (no space) finds the sutta.
-* :heavy_check_mark: In MN 12 section 2 segment 214 occurs the word naehibhaddantik
-
 ## V1.0.0 (Jan 2019)
 
 #### Features
