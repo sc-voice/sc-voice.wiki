@@ -1,6 +1,6 @@
 This page documents planned features for SuttaVoice Voice Assistant
 
-NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voice/release
+NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voice/releases
 
 ## V1.0.0 (Jan 2019)
 
