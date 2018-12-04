@@ -35,4 +35,6 @@ The backlog documents items not committed to any release. Backlog items are prio
 
 #### Research
 
-* [German tester](https://discourse.suttacentral.net/t/german-sutta-test-listening-files/11412)
+* English-speaking accessibility tester
+* [German accessibility tester](https://discourse.suttacentral.net/t/german-sutta-test-listening-files/11412)
+* Feedback from RNIB
