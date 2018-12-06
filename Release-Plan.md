@@ -37,6 +37,8 @@ The backlog documents items not committed to any release. Backlog items are prio
 * (TBC) Add blurb to spoken sutta.
 * Search history. 
 * Show white background instead of dark
+* Automate content update of sc-voices/suttas
+* Automate refresh of updated content on SCV server(s)
 
 #### Bugs
 * In MN 11 section 2 from segment 109 on there occurs a few times the phrase Kiṃnidānā kiṃsamudayā kiṃjātikā kiṃpabhavā?. In segments 109, 115, and 117 Aditi doesn’t manage to properly pronounce the kiṃ in kiṃsamudayā.
