@@ -19,6 +19,13 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * (pending estimation/discussion) The "Example" feature and home button lose user settings.
 * The name Sabbamitta only occurs twice in the canon.
 * (pending discussion) thig5.8 should play, but doesn't (new segmented thig and thag are expected reasonably soon).
+* Thig 13.5 only plays the introduction and then stops.
+* Thag 5.10 plays only the nice bell and then nothing at all. It shows “loading” for ages, but nothing happens.
+* (But probably we shouldn’t focus too much attention on those; they’re not part of the segmented texts and will change in the foreseeable future anyway.)
+* SN 22.59 section 2 segment 8 ‘evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosī’ti.: the mā is pronounced as māha. It is clearly distinct from the following ahosī, so it’s not the two words blending into one another. The same occurs repeatedly in this text.
+* SN 22.59 section 2 segment 33 ‘etaṃ mama, esohamasmi, eso me attā’”ti?: The letter “e” occurs in etaṃ, and twice in eso, and to my understanding it should be pronounced in the same way in both cases—but it isn’t. etaṃ sounds just as expected, but in eso the “e” sounds rather dull (I don’t know the right words to describe these things).
+* SN 22.59 section 2 segment 45 nesohamasmi, na meso attā’ti: same problem with the “e”, correct in neso, and otherwise in meso. Amazing: In segments 46, 48, and 49 she gets it all right!
+* SN 22.59 section 2 segment 45, English “So you should truly see any kind of form at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: <em>all</em> form—with right understanding: ‘This is not mine, I am not this, this is not my self.’”—the html code is visible in the text.  I’ve double checked on the main site, and there it’s not—but this may be one of the rare instances that indeed there is a word emphasized with italics in the text!  The same occurs again in segment 49.
 
 ## Backlog
 The backlog documents items not committed to any release. Backlog items are prioritized in descending order within a category.
