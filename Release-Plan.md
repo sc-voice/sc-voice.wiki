@@ -8,6 +8,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated). 
 * Audio cache garbage collection to meet disk quota.
 * Insert line brake between "Examples" and the dedication to give greater prominence/definition to both. 
+* Update sc-voice/suttas to include Thig/Thag segmented text from Bhante Sujato
 
 #### Bugs
 * :heavy_check_mark: (DEV) suppress HTTP header warning in express that was cluttering logs
