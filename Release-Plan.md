@@ -12,8 +12,8 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Bugs
 * :heavy_check_mark: (DEV) suppress HTTP header warning in express that was cluttering logs
+* :heavy_check_mark: Amy pronounces “Jeta” with a short “e”, but it should be a long one.
 * Pali pronunciation errors from Bhante Sujato's table
-* Amy pronounces “Jeta” with a short “e”, but it should be a long one.
 * Aditi MN 10, section 11, segment 3: is garbled 
 * The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en).
 * MN 12 section 2 segment 31: and 50-51 warbling, especially long segments (no <breaks>)
