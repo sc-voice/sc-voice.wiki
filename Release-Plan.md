@@ -9,10 +9,12 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Audio cache garbage collection to meet disk quota.
 * Insert line brake between "Examples" and the dedication to give greater prominence/definition to both. 
 * Update sc-voice/suttas to include Thig/Thag segmented text from Bhante Sujato
+* Expand SN12.23
 
 #### Bugs
 * :heavy_check_mark: (DEV) suppress HTTP header warning in express that was cluttering logs
 * :heavy_check_mark: Amy pronounces “Jeta” with a short “e”, but it should be a long one.
+* :heavy_check_mark: Amy pronounces “Gotama” with a short “o”, but it should be a dipthong.
 * Pali pronunciation errors from Bhante Sujato's table
 * Aditi MN 10, section 11, segment 3: is garbled 
 * The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en).
