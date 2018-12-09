@@ -8,32 +8,38 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated). 
 * Audio cache garbage collection to meet disk quota.
 * Insert line brake between "Examples" and the dedication to give greater prominence/definition to both. 
-* Update sc-voice/suttas to include Thig/Thag segmented text from Bhante Sujato
-* Expand SN12.23
+
 
 #### Bugs
+* Aditi MN 10, section 11, segment 3: is garbled 
+* HTML code show in text panel 
+	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en).
+	* SN 22.59 section 2 segment 45, English “So you should truly see any kind of form at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: <em>all</em> form—with right understanding: ‘This is not mine, I am not this, this is not my self.’”—the html code is visible in the text.  I’ve double checked on the main site, and there it’s not—but this may be one of the rare instances that indeed there is a word emphasized with italics in the text!  The same occurs again in segment 49.
+* MN 12 section 2 segment 31: and 50-51 warbling, especially long segments (no <breaks>)
+* (pending estimation/discussion) The "Example" feature and home button lose user settings.
+* The name Sabbamitta only occurs twice in the canon.
+
+
+## V0.9.2 (? 2018/9)
+
+#### Bugs
+
 * :heavy_check_mark: (DEV) suppress HTTP header warning in express that was cluttering logs
 * :heavy_check_mark: Amy pronounces “Jeta” with a short “e”, but it should be a long one.
 * :heavy_check_mark: Amy pronounces “Gotama” with a short “o”, but it should be a dipthong.
 * Pali pronunciation errors from Bhante Sujato's table
-* Aditi MN 10, section 11, segment 3: is garbled 
-* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en).
-* MN 12 section 2 segment 31: and 50-51 warbling, especially long segments (no <breaks>)
-* (pending estimation/discussion) The "Example" feature and home button lose user settings.
-* The name Sabbamitta only occurs twice in the canon.
-* (pending discussion) thig5.8 should play, but doesn't (new segmented thig and thag are expected reasonably soon).
-* Thig 13.5 only plays the introduction and then stops.
-* Thag 5.10 plays only the nice bell and then nothing at all. It shows “loading” for ages, but nothing happens.
-* (But probably we shouldn’t focus too much attention on those; they’re not part of the segmented texts and will change in the foreseeable future anyway.)
 * SN 22.59 section 2 segment 8 ‘evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosī’ti.: the mā is pronounced as māha. It is clearly distinct from the following ahosī, so it’s not the two words blending into one another. The same occurs repeatedly in this text.
 * SN 22.59 section 2 segment 33 ‘etaṃ mama, esohamasmi, eso me attā’”ti?: The letter “e” occurs in etaṃ, and twice in eso, and to my understanding it should be pronounced in the same way in both cases—but it isn’t. etaṃ sounds just as expected, but in eso the “e” sounds rather dull (I don’t know the right words to describe these things).
 * SN 22.59 section 2 segment 45 nesohamasmi, na meso attā’ti: same problem with the “e”, correct in neso, and otherwise in meso. Amazing: In segments 46, 48, and 49 she gets it all right!
-* SN 22.59 section 2 segment 45, English “So you should truly see any kind of form at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: <em>all</em> form—with right understanding: ‘This is not mine, I am not this, this is not my self.’”—the html code is visible in the text.  I’ve double checked on the main site, and there it’s not—but this may be one of the rare instances that indeed there is a word emphasized with italics in the text!  The same occurs again in segment 49.
+
 
 ## Backlog
+
 The backlog documents items not committed to any release. Backlog items are prioritized in descending order within a category.
 
 #### Features
+* Update sc-voice/suttas to include Thig/Thag segmented text from Bhante Sujato
+* Expand SN12.23
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
 * Option to auto-expand all details. Default is collapsed for the visually impaired.
 * (TBC) Add blurb to spoken sutta.
@@ -44,6 +50,9 @@ The backlog documents items not committed to any release. Backlog items are prio
 
 #### Bugs
 * In MN 11 section 2 from segment 109 on there occurs a few times the phrase Kiṃnidānā kiṃsamudayā kiṃjātikā kiṃpabhavā?. In segments 109, 115, and 117 Aditi doesn’t manage to properly pronounce the kiṃ in kiṃsamudayā.
+* (pending discussion) thig5.8 should play, but doesn't (new segmented thig and thag are expected reasonably soon).
+* Thig 13.5 only plays the introduction and then stops.
+* Thag 5.10 plays only the nice bell and then nothing at all. It shows “loading” for ages, but nothing happens.
 
 
 #### Research
