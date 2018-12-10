@@ -32,6 +32,10 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * (pending estimation/discussion) The "Example" feature and home button lose user settings.
 * The name Sabbamitta only occurs twice in the canon.
 
+## V1.1.0 (Feb 2019)
+
+#### Features
+* Download search results for multiple suttas as a multiple MP3s split by section to meet specified time limit
 
 
 ## Backlog
