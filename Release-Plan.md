@@ -2,6 +2,20 @@ This page documents planned features for SuttaVoice Voice Assistant
 
 NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voice/releases
 
+## V0.9.2 (? 2018/9)
+
+#### Bugs
+
+* :heavy_check_mark: (DEV) suppress HTTP header warning in express that was cluttering logs
+* :heavy_check_mark: Amy pronounces “Jeta” with a short “e”, but it should be a long one.
+* :heavy_check_mark: Amy pronounces “Gotama” with a short “o”, but it should be a dipthong.
+* “study”: It returns two results, Thig 9.1 (which contains the keyword), and SN 55.53—and in the latter I can’t see the word “study” anywhere.
+* Pali pronunciation errors from Bhante Sujato's table
+* Aditi MN 10, section 11, segment 3: is garbled 
+* SN 22.59 section 2 segment 8 ‘evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosī’ti.: the mā is pronounced as māha. It is clearly distinct from the following ahosī, so it’s not the two words blending into one another. The same occurs repeatedly in this text.
+* SN 22.59 section 2 segment 33 ‘etaṃ mama, esohamasmi, eso me attā’”ti?: The letter “e” occurs in etaṃ, and twice in eso, and to my understanding it should be pronounced in the same way in both cases—but it isn’t. etaṃ sounds just as expected, but in eso the “e” sounds rather dull (I don’t know the right words to describe these things).
+* SN 22.59 section 2 segment 45 nesohamasmi, na meso attā’ti: same problem with the “e”, correct in neso, and otherwise in meso. Amazing: In segments 46, 48, and 49 she gets it all right!
+
 ## V1.0.0 (Jan 2019)
 
 #### Features
@@ -18,19 +32,6 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * (pending estimation/discussion) The "Example" feature and home button lose user settings.
 * The name Sabbamitta only occurs twice in the canon.
 
-
-## V0.9.2 (? 2018/9)
-
-#### Bugs
-
-* :heavy_check_mark: (DEV) suppress HTTP header warning in express that was cluttering logs
-* :heavy_check_mark: Amy pronounces “Jeta” with a short “e”, but it should be a long one.
-* :heavy_check_mark: Amy pronounces “Gotama” with a short “o”, but it should be a dipthong.
-* Pali pronunciation errors from Bhante Sujato's table
-* Aditi MN 10, section 11, segment 3: is garbled 
-* SN 22.59 section 2 segment 8 ‘evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosī’ti.: the mā is pronounced as māha. It is clearly distinct from the following ahosī, so it’s not the two words blending into one another. The same occurs repeatedly in this text.
-* SN 22.59 section 2 segment 33 ‘etaṃ mama, esohamasmi, eso me attā’”ti?: The letter “e” occurs in etaṃ, and twice in eso, and to my understanding it should be pronounced in the same way in both cases—but it isn’t. etaṃ sounds just as expected, but in eso the “e” sounds rather dull (I don’t know the right words to describe these things).
-* SN 22.59 section 2 segment 45 nesohamasmi, na meso attā’ti: same problem with the “e”, correct in neso, and otherwise in meso. Amazing: In segments 46, 48, and 49 she gets it all right!
 
 
 ## Backlog
