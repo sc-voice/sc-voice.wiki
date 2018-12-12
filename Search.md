@@ -89,6 +89,18 @@ The `grep` program is very powerful and supports the ability to match
 [regular expressions](https://www.google.com/search?q=grep+-E+option). 
 SuttaCentral Voice supports grep regular expressions (e.g., `root.*suffering`).
 
+#### Alternate spellings
+Keyword searches are normally restrictive in that all keywords must be present 
+for a sutta to qualify as a search result.
+Sometimes however, one needs to search for all alternate spellings.
+For example, the search for "bodhisattva" and the search for "bodhisatta" both
+return results, but the search for "bodhisattva bodhisatta" returns nothing because
+no sutta uses both spellings.
+
+To search for all alternate spellings, use the vertical bar "|" to separate
+alternates. For example, searching for "bodhisattva|bodhisatta" returns
+all suttas with either spelling.
+
 #### Number of Search Results 
 The number of search results is constrained initially to 5. Limiting search results gives you something useful quickly. 
 If you need more search results, just change the maximum in 
