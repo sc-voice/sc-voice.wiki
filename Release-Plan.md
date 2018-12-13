@@ -42,7 +42,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 ## V1.1.0 (Feb 2019)
 
 #### Features
-* Download search results for multiple suttas as a multiple MP3s split by section to meet specified time limit
+
 
 
 ## Backlog
@@ -50,15 +50,17 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 The backlog documents items not committed to any release. Backlog items are prioritized in descending order within a category.
 
 #### Features
+* Automate content update of sc-voices/suttas
+* Automate refresh of updated content on SCV server(s)
 * Update sc-voice/suttas to include Thig/Thag segmented text from Bhante Sujato
+* (TBD) Option to auto-expand all details (or other click-reducing mechanism). Default is collapsed for the visually impaired.
+* (TBD) Download search results for multiple suttas as a multiple MP3s split by section to meet specified time limit
 * Expand SN12.23
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
-* Option to auto-expand all details. Default is collapsed for the visually impaired.
 * (TBC) Add blurb to spoken sutta.
 * Search history. 
 * Show white background instead of dark
-* Automate content update of sc-voices/suttas
-* Automate refresh of updated content on SCV server(s)
+
 
 #### Bugs
 * In MN 11 section 2 from segment 109 on there occurs a few times the phrase Kiṃnidānā kiṃsamudayā kiṃjātikā kiṃpabhavā?. In segments 109, 115, and 117 Aditi doesn’t manage to properly pronounce the kiṃ in kiṃsamudayā.
