@@ -39,12 +39,6 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * The name Sabbamitta only occurs twice in the canon.
 * numbers with periods embedded, like “1.4 million main wombs” in DN 2 section 6 segment 12.
 
-## V1.1.0 (Feb 2019)
-
-#### Features
-
-
-
 ## Backlog
 
 The backlog documents items not committed to any release. Backlog items are prioritized in descending order within a category.
