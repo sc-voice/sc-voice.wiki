@@ -61,6 +61,8 @@ The backlog documents items not committed to any release. Backlog items are prio
 * (pending discussion) thig5.8 should play, but doesn't (new segmented thig and thag are expected reasonably soon).
 * Thig 13.5 only plays the introduction and then stops.
 * Thag 5.10 plays only the nice bell and then nothing at all. It shows “loading” for ages, but nothing happens.
+* Pronunciations:
+  * AN 8.6 section 2 segment 61: "_mathenti_" Aditi pronounces a long e, but it should be short (the syllable still becomes long because it ends in a consonant). 
 
 
 #### Research
