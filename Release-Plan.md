@@ -37,6 +37,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * MN 12 section 2 segment 31: and 50-51 warbling, especially long segments (no <breaks>)
 * (pending estimation/discussion) The "Example" feature and home button lose user settings.
 * The name Sabbamitta only occurs twice in the canon.
+* numbers with periods embedded, like “1.4 million main wombs” in DN 2 section 6 segment 12.
 
 ## V1.1.0 (Feb 2019)
 
