@@ -14,7 +14,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: *Pūraṇa Kassapa:* The *u* in *Pūraṇa* is spoken short; can we make it longer? By contrast the end- *a* is spoken long and should be short—DN 2 section 2 segment 8
 * :heavy_check_mark: *Makkhali Gosāla:* The *o* in *Gosāla* could be treated the same way as in *Gotama* —DN 2 section 2 segment 13
 * “study”: It returns two results, Thig 9.1 (which contains the keyword), and SN 55.53—and in the latter I can’t see the word “study” anywhere.
-* 1,250 is mis-pronounced as 'one two hundred fifty'
+* :heavy_check_mark: 1,250 is mis-pronounced as 'one two hundred fifty'
 * Pali pronunciation errors from Bhante Sujato's table
 * Aditi MN 10, section 11, segment 3: is garbled 
 * SN 22.59 section 2 segment 8 ‘evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosī’ti.: the mā is pronounced as māha. It is clearly distinct from the following ahosī, so it’s not the two words blending into one another. The same occurs repeatedly in this text.
@@ -37,7 +37,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * MN 12 section 2 segment 31: and 50-51 warbling, especially long segments (no <breaks>)
 * (pending estimation/discussion) The "Example" feature and home button lose user settings.
 * The name Sabbamitta only occurs twice in the canon.
-* numbers with periods embedded, like “1.4 million main wombs” in DN 2 section 6 segment 12.
+* :heavy_check_mark: numbers with periods embedded, like “1.4 million main wombs” in DN 2 section 6 segment 12.
 
 ## Backlog
 
