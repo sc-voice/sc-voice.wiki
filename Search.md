@@ -115,3 +115,6 @@ You can listen to the suttas listed in the search results. Just click Play All.
 ### FAQ
 ##### Why are my results different than SuttaCentral.net search?
 SuttaCentral Voice Assistant search is different than SuttaCentral.net search. By design, SuttaCentral Voice Assistant search only shows immediately relevant results and will not show all the results shown by SuttaCentral.net search. Since visual scanning of search results is difficult or impossible for the assisted user, the design prioritizes simple utility over exhaustive results to avoid overwhelming the user.
+
+##### Why can't I find the search term in one of my search results?
+SuttaCentral Voice Assistant searches sutta text as well as annotational text (i.e., "blurbs") attached to the sutta. For example, searching for "study" returns SN55.53, which has "study" only in the editorial annotation.
