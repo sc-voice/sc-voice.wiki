@@ -14,12 +14,12 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: *Pūraṇa Kassapa:* The *u* in *Pūraṇa* is spoken short; can we make it longer? By contrast the end- *a* is spoken long and should be short—DN 2 section 2 segment 8
 * :heavy_check_mark: *Makkhali Gosāla:* The *o* in *Gosāla* could be treated the same way as in *Gotama* —DN 2 section 2 segment 13
 * :heavy_check_mark: 1,250 is mis-pronounced as 'one two hundred fifty'
-* “study”: It returns two results, Thig 9.1 (which contains the keyword), and SN 55.53—and in the latter I can’t see the word “study” anywhere.
+* :heavy_check_mark: “study”: It returns two results, Thig 9.1 (which contains the keyword), and SN 55.53—and in the latter I can’t see the word “study” anywhere. (documented feature)
+* :heavy_check_mark: Aditi MN 10, section 11, segment 3: is garbled 
+* :heavy_check_mark: SN 22.59 section 2 segment 33 ‘etaṃ mama, esohamasmi, eso me attā’”ti?: The letter “e” occurs in etaṃ, and twice in eso, and to my understanding it should be pronounced in the same way in both cases—but it isn’t. etaṃ sounds just as expected, but in eso the “e” sounds rather dull (I don’t know the right words to describe these things).
+* :heavy_check_mark: SN 22.59 section 2 segment 45 nesohamasmi, na meso attā’ti: same problem with the “e”, correct in neso, and otherwise in meso. Amazing: In segments 46, 48, and 49 she gets it all right!
 * Pali pronunciation errors from Bhante Sujato's table
-* Aditi MN 10, section 11, segment 3: is garbled 
 * SN 22.59 section 2 segment 8 ‘evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosī’ti.: the mā is pronounced as māha. It is clearly distinct from the following ahosī, so it’s not the two words blending into one another. The same occurs repeatedly in this text.
-* SN 22.59 section 2 segment 33 ‘etaṃ mama, esohamasmi, eso me attā’”ti?: The letter “e” occurs in etaṃ, and twice in eso, and to my understanding it should be pronounced in the same way in both cases—but it isn’t. etaṃ sounds just as expected, but in eso the “e” sounds rather dull (I don’t know the right words to describe these things).
-* SN 22.59 section 2 segment 45 nesohamasmi, na meso attā’ti: same problem with the “e”, correct in neso, and otherwise in meso. Amazing: In segments 46, 48, and 49 she gets it all right!
 
 ## V1.0.0 (Jan 2019)
 
