@@ -13,6 +13,6 @@ problems. Mispronounced homographs can only be fixed by Amazon.
 * unfueled (see AN 10.61 section 2 segment 3)
 * perfumes
 
-### English other mispronunciations
+### English other mispronunciations (Amy)
 * Kosala (like Gotama)
 * Pasenadi (similar to Jeta)
