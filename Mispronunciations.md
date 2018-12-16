@@ -11,3 +11,8 @@ problems. Mispronounced homographs can only be fixed by Amazon.
 * learned
 * lives
 * unfueled (see AN 10.61 section 2 segment 3)
+* perfumes
+
+### English other mispronunciations
+* Kosala (like Gotama)
+* Pasenadi (similar to Jeta)
