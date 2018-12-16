@@ -39,6 +39,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * (pending estimation/discussion) The "Example" feature and home button lose user settings.
 * The name Sabbamitta only occurs twice in the canon.
 * :heavy_check_mark: numbers with periods embedded, like “1.4 million main wombs” in DN 2 section 6 segment 12.
+* Raveena: keeping what they’ve learned. (says "earned")
 
 ## Backlog
 
