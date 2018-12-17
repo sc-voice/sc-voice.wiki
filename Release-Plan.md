@@ -19,8 +19,8 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: SN 22.59 section 2 segment 33 ‘etaṃ mama, esohamasmi, eso me attā’”ti?: The letter “e” occurs in etaṃ, and twice in eso, and to my understanding it should be pronounced in the same way in both cases—but it isn’t. etaṃ sounds just as expected, but in eso the “e” sounds rather dull (I don’t know the right words to describe these things).
 * :heavy_check_mark: SN 22.59 section 2 segment 45 nesohamasmi, na meso attā’ti: same problem with the “e”, correct in neso, and otherwise in meso. Amazing: In segments 46, 48, and 49 she gets it all right!
 * :heavy_check_mark: Amy mispronounces "unfueled"
+* :heavy_check_mark: SN 22.59 section 2 segment 8 ‘evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosī’ti.: the mā is pronounced as māha. It is clearly distinct from the following ahosī, so it’s not the two words blending into one another. The same occurs repeatedly in this text.
 * Pali pronunciation errors from Bhante Sujato's table
-* SN 22.59 section 2 segment 8 ‘evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosī’ti.: the mā is pronounced as māha. It is clearly distinct from the following ahosī, so it’s not the two words blending into one another. The same occurs repeatedly in this text.
 
 ## V1.0.0 (Jan 2019)
 
