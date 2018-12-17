@@ -63,7 +63,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * (pending discussion) thig5.8 should play, but doesn't (new segmented thig and thag are expected reasonably soon).
 * Thig 13.5 only plays the introduction and then stops.
 * Thag 5.10 plays only the nice bell and then nothing at all. It shows “loading” for ages, but nothing happens.
-* DN 2 section 6 segment 12: Aditi speaks the whole segment as one word - hardly understandable (long segment, "AI in pain")
+* DN 2 section 6 segment 12: Aditi speaks the whole segment as one word - hardly understandable (long segment, "AI in pain"); similar in section 35 segment 3 (not quite as bad).
 * AN 8.6 section 2 segment 7: Aditi raises pitch at "viseso"
 * Pronunciations issues ([updated on an on-going basis here](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations))
 
