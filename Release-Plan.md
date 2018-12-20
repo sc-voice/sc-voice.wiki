@@ -20,7 +20,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: SN 22.59 section 2 segment 45 nesohamasmi, na meso attā’ti: same problem with the “e”, correct in neso, and otherwise in meso. Amazing: In segments 46, 48, and 49 she gets it all right!
 * :heavy_check_mark: Amy mispronounces "unfueled"
 * :heavy_check_mark: SN 22.59 section 2 segment 8 ‘evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosī’ti.: the mā is pronounced as māha. It is clearly distinct from the following ahosī, so it’s not the two words blending into one another. The same occurs repeatedly in this text.
-* :heavy_check_mark: Pali pronunciation errors from Bhante Sujato's table
+* :heavy_check_mark: Pali pronunciation errors from Bhante Sujato's table. [See aditi.js](https://github.com/sc-voice/sc-voice/blob/master/test/aditi.js)
 
 ## V1.0.0 (Jan 2019)
 
