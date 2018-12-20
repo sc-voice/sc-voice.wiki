@@ -20,7 +20,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: SN 22.59 section 2 segment 45 nesohamasmi, na meso attā’ti: same problem with the “e”, correct in neso, and otherwise in meso. Amazing: In segments 46, 48, and 49 she gets it all right!
 * :heavy_check_mark: Amy mispronounces "unfueled"
 * :heavy_check_mark: SN 22.59 section 2 segment 8 ‘evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosī’ti.: the mā is pronounced as māha. It is clearly distinct from the following ahosī, so it’s not the two words blending into one another. The same occurs repeatedly in this text.
-* Pali pronunciation errors from Bhante Sujato's table
+* :heavy_check_mark: Pali pronunciation errors from Bhante Sujato's table
 
 ## V1.0.0 (Jan 2019)
 
@@ -40,6 +40,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * The name Sabbamitta only occurs twice in the canon.
 * :heavy_check_mark: numbers with periods embedded, like “1.4 million main wombs” in DN 2 section 6 segment 12.
 * Raveena: keeping what they’ve learned. (says "earned")
+* Search for DA21 returns AN1.992-1151
 
 ## Backlog
 
