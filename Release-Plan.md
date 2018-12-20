@@ -21,6 +21,8 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: Amy mispronounces "unfueled"
 * :heavy_check_mark: SN 22.59 section 2 segment 8 ‘evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosī’ti.: the mā is pronounced as māha. It is clearly distinct from the following ahosī, so it’s not the two words blending into one another. The same occurs repeatedly in this text.
 * :heavy_check_mark: Pali pronunciation errors from Bhante Sujato's table. [See aditi.js](https://github.com/sc-voice/sc-voice/blob/master/test/aditi.js)
+* :heavy_check_mark: DN34:1.2.33 "2." Aditi speaks "." as "dot"
+* :heavy_check_mark: DN34:1.3.1 Aditi mispronounces visesabhāgiyā, because of preceding comma
 
 ## V1.0.0 (Jan 2019)
 
