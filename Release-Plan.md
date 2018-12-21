@@ -30,9 +30,9 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Audio cache garbage collection to meet disk quota.
 * Autoplay from SC.
 * Autoplay option on SCV. 
+* SCV preferences in cookies.
 ---------
 * Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated).
-* SCV preferences in cookies.
 * Add 1/4inch space between "Examples" and the dedication to give greater prominence/definition to both. 
 * Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma
 
