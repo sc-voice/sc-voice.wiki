@@ -57,6 +57,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 The backlog documents items not committed to any release. Backlog items are prioritized in descending order within a category.
 
 #### Features
+* Offline SCV capability.
 * Automate content update of sc-voices/suttas
 * Automate refresh of updated content on SCV server(s)
 * Update sc-voice/suttas to include Thig/Thag segmented text from Bhante Sujato
