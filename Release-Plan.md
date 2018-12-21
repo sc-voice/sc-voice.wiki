@@ -35,6 +35,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated).
 * Add 1/4inch space between "Examples" and the dedication to give greater prominence/definition to both. 
 * Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma
+* Add material from https://suttacentral.net/introduction (and therein linked introductions)
 
 
 #### Bugs
@@ -51,7 +52,8 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 ## V1.1.0 (22-31 Jan 2019)
 * Update segmented texts.
-* Add sutta introductions
+* Automate refresh of updated content on SCV server(s)
+* Automate content update of sc-voices/suttas
 
 ## Backlog
 
@@ -59,17 +61,16 @@ The backlog documents items not committed to any release. Backlog items are prio
 
 #### Features
 * Offline SCV capability.
-* Automate content update of sc-voices/suttas
-* Automate refresh of updated content on SCV server(s)
 * Update sc-voice/suttas to include Thig/Thag segmented text from Bhante Sujato
-* (TBD) Option to auto-expand all details (or other click-reducing mechanism). Default is collapsed for the visually impaired.
+* [s](TBD) Option to auto-expand all details (or other click-reducing mechanism). Default is collapsed for the visually impaired.[/s] (should be redundant with release one). 
 * (TBD) Download search results for multiple suttas as a multiple MP3s split by section to meet specified time limit
 * Expand SN12.23
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
 * (TBC) Add blurb to spoken sutta.
 * Search history. 
 * Show white background instead of dark
-* Adding segmented Vinaya to SCV
+* Adding segmented Vinaya to SCV (as available)
+* Adding new Nikaya introductions (as available).
 
 
 #### Bugs
