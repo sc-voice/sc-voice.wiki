@@ -24,7 +24,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: DN34:1.2.33 "2." Aditi speaks "." as "dot"
 * :heavy_check_mark: DN34:1.3.1 Aditi mispronounces visesabhāgiyā, because of preceding comma
 
-## V1.0.0 (Jan 2019)
+## V1.0.0 (15 Jan 2019)
 
 #### Features
 * Audio cache garbage collection to meet disk quota.
@@ -49,7 +49,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Raveena mispronounces "unfueled"
 * Amy pronounces "Buddha" in an Americanized way. 
 
-## V1.0.1 
+## V1.1.0 (22 Jan 2019)
 * Update segmented texts.
 
 ## Backlog
