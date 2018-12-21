@@ -50,6 +50,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Amy pronounces "Buddha" in an Americanized way. 
 
 ## V1.0.1 
+* Update segmented texts.
 
 ## Backlog
 
