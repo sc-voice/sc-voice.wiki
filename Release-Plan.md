@@ -55,6 +55,11 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Automate refresh of updated content on SCV server(s)
 * Automate content update of sc-voices/suttas
 
+## (TBD) V1.2.0 (Feb 2019)
+* Include explanatory & introductory content
+  * Explaining SCV & SC
+  * Adding new Nikaya introductions (as available). 
+
 ## Backlog
 
 The backlog documents items not committed to any release. Backlog items are prioritized in descending order within a category.
@@ -62,7 +67,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 #### Features
 * Offline SCV capability.
 * Update sc-voice/suttas to include Thig/Thag segmented text from Bhante Sujato
-* [s](TBD) Option to auto-expand all details (or other click-reducing mechanism). Default is collapsed for the visually impaired.[/s] (should be redundant with release one). 
+* [s] (TBD) Option to auto-expand all details (or other click-reducing mechanism). Default is collapsed for the visually impaired.[/s] (should be redundant with release one). 
 * (TBD) Download search results for multiple suttas as a multiple MP3s split by section to meet specified time limit
 * Expand SN12.23
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
@@ -70,7 +75,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * Search history. 
 * Show white background instead of dark
 * Adding segmented Vinaya to SCV (as available)
-* Adding new Nikaya introductions (as available).
+
 
 
 #### Bugs
