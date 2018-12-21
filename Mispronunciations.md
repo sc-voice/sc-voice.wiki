@@ -16,3 +16,4 @@ problems. Mispronounced homographs can only be fixed by Amazon.
 ### English other mispronunciations (Amy)
 * Kosala (like Gotama)
 * Pasenadi (similar to Jeta)
+* In AN 8.6, the two words anurujjhati and paṭivirujjhati occur in several segments. Each time Aditi has trouble pronouncing the "jj" in anurujjhati, but does it well in paṭivirujjhati.
