@@ -1,5 +1,6 @@
 ### Pali
 * AN 8.6 section 2 segment 61: "_mathenti_" Aditi pronounces a long e, but it should be short (the syllable still becomes long because it ends in a consonant). 
+* AN 7.1 section 1 segment 2: "_Dhanavagga_"—the "_h_" is not pronounced.
 
 ### English homographs
 The pronunciation of the following words is determined by grammatical context.
