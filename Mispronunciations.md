@@ -12,7 +12,7 @@ problems. Mispronounced homographs can only be fixed by Amazon.
 * lives
 * unfueled (see AN 10.61 section 2 segment 3)
 * perfumes
-* desires (see AN 7.1 section 2 segment 9)
+* desires (see AN 7.1 section 2 segment 9, 2x)
 
 ### English other mispronunciations (Amy)
 * Kosala (like Gotama)
