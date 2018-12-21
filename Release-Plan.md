@@ -31,7 +31,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Autoplay from SC.
 * Autoplay option on SCV. 
 * SCV preferences in cookies.
----------
+- - - -
 * Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated).
 * Add 1/4inch space between "Examples" and the dedication to give greater prominence/definition to both. 
 * Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma
@@ -51,6 +51,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 ## V1.1.0 (22-31 Jan 2019)
 * Update segmented texts.
+* Add sutta introductions
 
 ## Backlog
 
