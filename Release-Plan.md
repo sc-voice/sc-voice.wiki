@@ -49,7 +49,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Raveena mispronounces "unfueled"
 * Amy pronounces "Buddha" in an Americanized way. 
 
-## V1.1.0 (22 Jan 2019)
+## V1.1.0 (22-31 Jan 2019)
 * Update segmented texts.
 
 ## Backlog
