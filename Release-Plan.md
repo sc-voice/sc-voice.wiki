@@ -67,6 +67,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * (TBC) Add blurb to spoken sutta.
 * Search history. 
 * Show white background instead of dark
+* Adding segmented Vinaya to SCV
 
 
 #### Bugs
