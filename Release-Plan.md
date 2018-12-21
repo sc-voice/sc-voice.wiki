@@ -56,7 +56,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Automate content update of sc-voices/suttas
 
 ## (TBD) V1.2.0 (Feb 2019)
-* Include explanatory & introductory content
+* Include explanatory & introductory (non-sutta) content
   * Explaining SCV & SC
   * Adding new Nikaya introductions (as available). 
 
