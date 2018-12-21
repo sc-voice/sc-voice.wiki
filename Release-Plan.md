@@ -56,9 +56,10 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Automate content update of sc-voices/suttas
 
 ## (TBD) V1.2.0 (Feb 2019)
-* Include explanatory & introductory (non-sutta) content
+* Include explanatory, introductory and other "non-sutta" content:
   * Explaining SCV & SC
   * Adding new Nikaya introductions (as available). 
+  * Add blurb material.
 
 ## Backlog
 
@@ -71,7 +72,6 @@ The backlog documents items not committed to any release. Backlog items are prio
 * (TBD) Download search results for multiple suttas as a multiple MP3s split by section to meet specified time limit
 * Expand SN12.23
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
-* (TBC) Add blurb to spoken sutta.
 * Search history. 
 * Show white background instead of dark
 * Adding segmented Vinaya to SCV (as available)
