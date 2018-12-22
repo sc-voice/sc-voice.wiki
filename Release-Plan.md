@@ -4,6 +4,13 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 ## V0.9.2 (31 Dec 2018)
 
+#### Features
+
+- Modal dialogue box for introducing SCV
+   - Mock-text (supplied by ABL)
+   - To include expandable ToC
+
+
 #### Bugs
 
 * :heavy_check_mark: (DEV) suppress HTTP header warning in express that was cluttering logs
@@ -23,6 +30,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: Pali pronunciation errors from Bhante Sujato's table. [See aditi.js](https://github.com/sc-voice/sc-voice/blob/master/test/aditi.js)
 * :heavy_check_mark: DN34:1.2.33 "2." Aditi speaks "." as "dot"
 * :heavy_check_mark: DN34:1.3.1 Aditi mispronounces visesabhāgiyā, because of preceding comma
+* :heavy_check_mark: numbers with periods embedded, like “1.4 million main wombs” in DN 2 section 6 segment 12.
 
 ## V1.0.0 (15 Jan 2019)
 
@@ -44,13 +52,16 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 	* SN 22.59 section 2 segment 45, English “So you should truly see any kind of form at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: <em>all</em> form—with right understanding: ‘This is not mine, I am not this, this is not my self.’”—the html code is visible in the text.  I’ve double checked on the main site, and there it’s not—but this may be one of the rare instances that indeed there is a word emphasized with italics in the text!  The same occurs again in segment 49.
 * MN 12 section 2 segment 31: and 50-51 warbling, especially long segments (no <breaks>)
 * The name Sabbamitta only occurs twice in the canon.
-* :heavy_check_mark: numbers with periods embedded, like “1.4 million main wombs” in DN 2 section 6 segment 12.
 * Raveena: keeping what they’ve learned. (says "earned")
 * Search for DA21 returns AN1.992-1151
 * Raveena mispronounces "unfueled"
 * Amy pronounces "Buddha" in an Americanized way. 
 
 ## V1.1.0 (22-31 Jan 2019)
+
+#### Features
+
+* Russell reads current SC intro pages as per suttacentral.net/introduction
 * Update segmented texts.
 * Automate refresh of updated content on SCV server(s)
 * Automate content update of sc-voices/suttas
