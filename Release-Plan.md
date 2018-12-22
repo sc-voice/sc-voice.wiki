@@ -13,6 +13,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Bugs
 
+* Android css issues. Screenshots [here](https://discourse.suttacentral.net/t/sc-voice-the-road-to-v1/11426/159?u=aminah) (shift to v1 if labour intensive)
 * :heavy_check_mark: (DEV) suppress HTTP header warning in express that was cluttering logs
 * :heavy_check_mark: Amy pronounces “Jeta” with a short “e”, but it should be a long one.
 * :heavy_check_mark: Amy pronounces “Gotama” with a short “o”, but it should be a dipthong.
