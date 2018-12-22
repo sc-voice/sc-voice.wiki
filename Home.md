@@ -33,5 +33,5 @@ SuttaCentral has published several rich guides to the Pali texts which can help 
 * [See here for more information about SuttaCentral](https://github.com/suttacentral/suttacentral/blob/master/client/localization/elements/static_introduction-page/en.json)
 * [See here for more information about SuttaCentral Voice](https://github.com/sc-voice/sc-voice/wiki)
 
-If you have any feedback please write to [scvfeedback@37e.uk](mailto:scvfeedback@37e.uk).
+If you have any feedback please email.
 
