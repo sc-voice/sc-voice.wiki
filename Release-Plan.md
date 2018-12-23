@@ -9,7 +9,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 - Modal dialogue box for introducing SCV
    - Mock-text (supplied by ABL)
    - To include expandable ToC
-- (TBD) UI layout.
+- New SCV page layout from [Aminah](https://discourse.suttacentral.net/t/a-little-help/11566/30) 
 
 
 #### Bugs
@@ -35,8 +35,6 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: numbers with periods embedded, like “1.4 million main wombs” in DN 2 section 6 segment 12.
 * :heavy_check_mark: 1st as ist instead of first here?
 * :heavy_check_mark: add slight pause between sections for emphasis
-* New SCV page layout from [Aminah](https://discourse.suttacentral.net/t/a-little-help/11566/30) 
-
 ## V1.0.0 (15 Jan 2019)
 
 #### Features
