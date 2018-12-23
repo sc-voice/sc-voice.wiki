@@ -7,8 +7,6 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 #### Features
 
 - Modal dialogue box for introducing SCV
-   - Mock-text (supplied by ABL)
-   - To include expandable ToC
 - New SCV page layout from [Aminah](https://discourse.suttacentral.net/t/a-little-help/11566/30) 
 
 
