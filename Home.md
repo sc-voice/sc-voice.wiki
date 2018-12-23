@@ -4,11 +4,13 @@ SuttaCentral Voice is a companion to SuttaCentral; a website dedicated to making
 
 <details>
 <summary>More information about SuttaCentral</summary>
+
 * [Introduction to SuttaCentral](https://suttacentral.net/introduction) 
 * [SuttaCentral's methodology](https://suttacentral.net/methodology)
 * [SuttaCentral's numbering system](https://suttacentral.net/numbering)
 * [Abbreviations used on SuttaCentral](https://suttacentral.net/abbreviations)
 * [Acknowledgments](https://suttacentral.net/acknowledgments)
+
 </details>
 
 ### Using SuttaCentral Voice
