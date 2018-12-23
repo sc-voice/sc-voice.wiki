@@ -15,7 +15,7 @@ SuttaCentral Voice is a companion to SuttaCentral; a website dedicated to making
 
 ### Using SuttaCentral Voice
 
-To get started with SuttaCentral Voice, just enter a subject name, or phrase you’d like to learn more about into the search field. If you know the name, or reference number of particular discourse (or “sutta” in Pali) enter that into the search field; you can even search for several suttas at once separating them with a comma (for example, “an8.71, mn32, dn21”). If you’d like to have some suttas suggested to you click on the “Examples” button. You can change the reading voice and other settings via the gear icon and download individual suttas through the "Other Resources" menu on each sutta page. 
+To get started with SuttaCentral Voice, just enter a subject name, or phrase you’d like to hear a discourse (or “sutta” in Pali) about into the search field. If you know the name, or reference number of particular sutta enter that into the search field; you can even search for several suttas at once separating them with a comma (for example, “an8.71, mn32, dn21”). If you’d like to have some suttas suggested to you click on the “Examples” button. You can change the reading voice and other settings via the gear icon and download individual suttas through the "Other Resources" menu on each sutta page. 
 
 <details>
 <summary>Navigating the texts</summary>
