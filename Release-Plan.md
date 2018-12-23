@@ -9,6 +9,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 - Modal dialogue box for introducing SCV
    - Mock-text (supplied by ABL)
    - To include expandable ToC
+- (TBD) UI layout.
 
 
 #### Bugs
@@ -81,6 +82,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 
 #### Features
 * Offline SCV capability.
+* Mobile app. 
 * Update sc-voice/suttas to include Thig/Thag segmented text from Bhante Sujato
 * [s]Option to auto-expand all details (or other click-reducing mechanism). Default is collapsed for the visually impaired.[/s] (should be redundant with release one). 
 * (TBD) Download search results for multiple suttas as a multiple MP3s split by section to meet specified time limit
