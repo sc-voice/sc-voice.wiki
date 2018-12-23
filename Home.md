@@ -37,6 +37,8 @@ The following indexes and list of terms may also help you to find what you're lo
 
 </details>
 
+<br> 
+
 See [here](https://github.com/sc-voice/sc-voice/wiki/ToC) for more about using SuttaCentral Voice and the development of the app.
 
 
