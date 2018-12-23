@@ -14,7 +14,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Bugs
 
-* Android css issues. Screenshots [here](https://discourse.suttacentral.net/t/sc-voice-the-road-to-v1/11426/159?u=aminah). (shift to v1 if labour intensive)
+* :heavy_check_mark: Android css issues. Screenshots [here](https://discourse.suttacentral.net/t/sc-voice-the-road-to-v1/11426/159?u=aminah). (shift to v1 if labour intensive)
 * :heavy_check_mark: (DEV) suppress HTTP header warning in express that was cluttering logs
 * :heavy_check_mark: Amy pronounces “Jeta” with a short “e”, but it should be a long one.
 * :heavy_check_mark: Amy pronounces “Gotama” with a short “o”, but it should be a dipthong.
@@ -34,8 +34,8 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: DN34:1.3.1 Aditi mispronounces visesabhāgiyā, because of preceding comma
 * :heavy_check_mark: numbers with periods embedded, like “1.4 million main wombs” in DN 2 section 6 segment 12.
 * :heavy_check_mark: 1st as ist instead of first here?
-* :heavy_check_mark: SCV fields and controls are off mobile screen
 * :heavy_check_mark: add slight pause between sections for emphasis
+* New SCV page layout from [Aminah](https://discourse.suttacentral.net/t/a-little-help/11566/30) 
 
 ## V1.0.0 (15 Jan 2019)
 
