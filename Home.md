@@ -1,37 +1,40 @@
 ### About
 
-SuttaCentral Voice is a companion to SuttaCentral; a website dedicated to making a vast ocean of ancient texts that preserve the wisdom of the Buddha freely available. SuttaCentral Voice brings the main body of Pali language scripture and their English translations published by SuttaCentral even closer to those wishing to hear the words of The Buddha through a audio reader fine tuned to these texts in serval voices.
+SuttaCentral Voice is a companion to SuttaCentral; a website dedicated to making a vast ocean of ancient texts that preserve the wisdom of the Buddha freely available. SuttaCentral Voice brings the main body of Pali language scripture and their English translations published by SuttaCentral even closer to those wishing to hear the words of The Buddha through a audio reader fine tuned for these texts.
 
 ### Using SuttaCentral Voice
 
-To get started with SuttaCentral Voice, just enter a subject name, or phrase you’d like to learn more about into the search field. If you know the name or reference number of particular discourse (or “sutta” in Pali) enter that into the search feild; you can even search for several suttas at once separating them with a comma (for example, “an8.71, mn32, dn21”). Alternatively, to have some suttas suggested to you, you can click on the “Examples” button. If you’d like to have suttas read to you in a different voice you can change it via the settings menu.
+To get started with SuttaCentral Voice, just enter a subject name, or phrase you’d like to learn more about into the search field. If you know the name, or reference number of particular discourse (or “sutta” in Pali) enter that into the search field; you can even search for several suttas at once separating them with a comma (for example, “an8.71, mn32, dn21”). If you’d like to have some suttas suggested to you click on the “Examples” button. You can change the reading voice and other settings via the gear icon and download individual suttas through the "Other Resources" menu on each sutta page. See [here](https://github.com/sc-voice/sc-voice/wiki/ToC) for more about using SuttaCentral Voice and the development of the app.
 
-* [Mispronunciations](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations) lists words that may be mispronounced by Amy and or Raveena
-* [Offline Listening](https://github.com/sc-voice/sc-voice/wiki/Offline-Listening) shows you how to listen to suttas on your phone
-* [Release Plan](https://github.com/sc-voice/sc-voice/wiki/Release-Plan) details upcoming release features
-* [Search](https://github.com/sc-voice/sc-voice/wiki/Search) gives you tips on finding the sutta(s) you want
-* [Settings](https://github.com/sc-voice/sc-voice/wiki/Settings) describes the available settings
-* [Support Policy](https://github.com/sc-voice/sc-voice/wiki/Support-Policy) clarifies the distinction between Supported and Legacy content
-* [Sutta Player](https://github.com/sc-voice/sc-voice/wiki/Sutta-Player) offers bi-lingual segment-by-segment audio playback of any sutta
-* [URL Format](https://github.com/sc-voice/sc-voice/wiki/URL-Format) for external site links
-* [Voices](https://github.com/sc-voice/sc-voice/wiki/Voices) describes the various voices used by SuttaCentral Voice Assistant
+<details>
+<summary>Navigating the texts</summary>
 
-### Guides to the texts
-SuttaCentral has published several rich guides to the Pali texts which can help students of the Buddha’s teaching to explore the the texts and discover their subtlties:
+SuttaCentral has published several rich guides to the Pali texts which can help students of the Buddha’s teaching to explore the the texts and discover their subtleties:
 
-* [Intro to the Discourse](https://github.com/suttacentral/suttacentral/blob/master/client/localization/elements/static_discourses-page/en.json)
-* [Intro to the 4 Nikays](Pending)
+* [Intro to the Discourse](https://suttacentral.net/discourses)
+* [Intro to the 4 Nikayas](Pending)
 * [Intro to the DN](Pending)
 * [Intro to the MN](Pending)
 * [Intro to the AN](Pending)
 * [Intro to the SN](Pending)
-* [Intro to the Vinaya](https://github.com/suttacentral/suttacentral/blob/master/client/localization/elements/static_vinaya-page/en.json)
+* [Intro to the Vinaya](https://suttacentral.net/vinaya)
 * [?Possibly pending Vinay intros](Pending)
 
-### More information
+The following indexes and list of terms may also help you to find what you're looking for. 
+* [Index of Subjects](https://suttacentral.net/subjects)
+* [Index of Similes](https://suttacentral.net/similes)
+* [Index of Names](https://suttacentral.net/names)
+* [Basic Pali Terminology](https://suttacentral.net/terminology)
 
-* [See here for more information about SuttaCentral](https://github.com/suttacentral/suttacentral/blob/master/client/localization/elements/static_introduction-page/en.json)
-* [See here for more information about SuttaCentral Voice](https://github.com/sc-voice/sc-voice/wiki)
+</details>
 
-If you have any feedback please email.
+<details>
+<summary>More information about SuttaCentral</summary>
+* [Introduction to SuttaCentral](https://suttacentral.net/introduction) 
+* [SuttaCentral's methodology](https://suttacentral.net/methodology)
+* [SuttaCentral's numbering system](https://suttacentral.net/numbering)
+* [Abbreviations used on SuttaCentral](https://suttacentral.net/abbreviations)
+* [Acknowledgments](https://suttacentral.net/acknowledgments)
+</details>
+
 
