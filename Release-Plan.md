@@ -33,6 +33,8 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: numbers with periods embedded, like “1.4 million main wombs” in DN 2 section 6 segment 12.
 * :heavy_check_mark: 1st as ist instead of first here?
 * :heavy_check_mark: add slight pause between sections for emphasis
+* :heavy_check_mark: "aa" is mispronounced as single "a". Each "a" should belong to a separate syllable.
+
 ## V1.0.0 (15 Jan 2019)
 
 #### Features
