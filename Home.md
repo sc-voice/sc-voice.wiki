@@ -1,4 +1,5 @@
-### About
+
+Welcome to SuttaCentral Voice! SuttaCentral Voice is designed specifically for use with screenreaders such as ChromeVox, however it is also intended for sighted users interested in hearing the suttas.
 
 SuttaCentral Voice is a companion to SuttaCentral; a website dedicated to making a vast ocean of ancient texts that preserve the wisdom of the Buddha freely available. SuttaCentral Voice brings the main body of Pali language scripture and their English translations published by SuttaCentral even closer to those wishing to hear the words of The Buddha through a audio reader fine tuned for these texts.
 
