@@ -101,6 +101,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * MN 10 section 11 segment 3, Pali: varying pitch, no breaks between words, doesn't pronounce all letters, reads "opening parentheses" and "closing parentheses" (long segment).
 * AN 8.6 section 2 segment 7: Aditi raises pitch at "viseso"; in segment 54 the word occurs again: here she doesn't raise pitch, but speaks a short "e" instead of a long.
 * MN 11 section 2 segment 29: Aditi raises pitch at "viseso".
+* SN 56.11 section 2 segment 17: Aditi raises pitch at "asesavirāganirodho".
 * MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body"—after "in" and "out" could be a short pause.
 * MN 11 At the beginning of section two the introductory gong is ringing again for a short moment.
 * Pronunciations issues ([updated on an on-going basis here](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations))
