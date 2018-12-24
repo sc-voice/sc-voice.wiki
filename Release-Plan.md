@@ -2,39 +2,6 @@ This page documents planned features for SuttaVoice Voice Assistant
 
 NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voice/releases
 
-## V0.9.2 (31 Dec 2018)
-
-#### Features
-
-- :heavy_check_mark: Modal dialogue box for introducing SCV
-- :heavy_check_mark: New SCV page layout from [Aminah](https://discourse.suttacentral.net/t/a-little-help/11566/30) 
-
-
-#### Bugs
-
-* :heavy_check_mark: Android css issues. Screenshots [here](https://discourse.suttacentral.net/t/sc-voice-the-road-to-v1/11426/159?u=aminah). (shift to v1 if labour intensive)
-* :heavy_check_mark: (DEV) suppress HTTP header warning in express that was cluttering logs
-* :heavy_check_mark: Amy pronounces “Jeta” with a short “e”, but it should be a long one.
-* :heavy_check_mark: Amy pronounces “Gotama” with a short “o”, but it should be a dipthong.
-* :heavy_check_mark: *Ajātasattu Vedehiputta:* The two *e* ’s in *Vedehiputta* could maybe do with the same dipthong as *Jeta’s Grove* —DN 2 section 2 segment 3
-* :heavy_check_mark: *Ajita Kesakambala:* For the *e* in *Kesakambala* as above—DN 2 section 2 segment 18
-* :heavy_check_mark: *Pūraṇa Kassapa:* The *u* in *Pūraṇa* is spoken short; can we make it longer? By contrast the end- *a* is spoken long and should be short—DN 2 section 2 segment 8
-* :heavy_check_mark: *Makkhali Gosāla:* The *o* in *Gosāla* could be treated the same way as in *Gotama* —DN 2 section 2 segment 13
-* :heavy_check_mark: 1,250 is mis-pronounced as 'one two hundred fifty'
-* :heavy_check_mark: “study”: It returns two results, Thig 9.1 (which contains the keyword), and SN 55.53—and in the latter I can’t see the word “study” anywhere. (documented feature)
-* :heavy_check_mark: Aditi MN 10, section 11, segment 3: is garbled 
-* :heavy_check_mark: SN 22.59 section 2 segment 33 ‘etaṃ mama, esohamasmi, eso me attā’”ti?: The letter “e” occurs in etaṃ, and twice in eso, and to my understanding it should be pronounced in the same way in both cases—but it isn’t. etaṃ sounds just as expected, but in eso the “e” sounds rather dull (I don’t know the right words to describe these things).
-* :heavy_check_mark: SN 22.59 section 2 segment 45 nesohamasmi, na meso attā’ti: same problem with the “e”, correct in neso, and otherwise in meso. Amazing: In segments 46, 48, and 49 she gets it all right!
-* :heavy_check_mark: Amy mispronounces "unfueled"
-* :heavy_check_mark: SN 22.59 section 2 segment 8 ‘evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosī’ti.: the mā is pronounced as māha. It is clearly distinct from the following ahosī, so it’s not the two words blending into one another. The same occurs repeatedly in this text.
-* :heavy_check_mark: Pali pronunciation errors from Bhante Sujato's table. [See aditi.js](https://github.com/sc-voice/sc-voice/blob/master/test/aditi.js)
-* :heavy_check_mark: DN34:1.2.33 "2." Aditi speaks "." as "dot"
-* :heavy_check_mark: DN34:1.3.1 Aditi mispronounces visesabhāgiyā, because of preceding comma
-* :heavy_check_mark: numbers with periods embedded, like “1.4 million main wombs” in DN 2 section 6 segment 12.
-* :heavy_check_mark: 1st as ist instead of first here?
-* :heavy_check_mark: add slight pause between sections for emphasis
-* :heavy_check_mark: "aa" is mispronounced as single "a". Each "a" should belong to a separate syllable.
-
 ## V1.0.0 (15 Jan 2019)
 
 #### Features
