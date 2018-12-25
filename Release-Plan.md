@@ -9,6 +9,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Autoplay from SC.
 * Autoplay option on SCV. 
 * SCV preferences in cookies.
+* Home button be the default focus for the page
 - - - -
 * Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated).
 * Add 1/4inch space between "Examples" and the dedication to give greater prominence/definition to both. 
