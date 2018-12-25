@@ -27,7 +27,6 @@ SuttaCentral has published several rich guides to the Pali texts which can help 
 * [Intro to the Discourse](https://suttacentral.net/discourses)
 * [Intro to the Vinaya](https://suttacentral.net/vinaya)
 
-
 The following indexes and list of terms may also help you to find what you're looking for. 
 
 * [Index of Subjects](https://suttacentral.net/subjects)
