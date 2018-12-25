@@ -25,23 +25,17 @@ To get started with SuttaCentral Voice, just enter a subject name, or phrase you
 SuttaCentral has published several rich guides to the Pali texts which can help students of the Buddha’s teaching to explore the the texts and discover their subtleties:
 
 * [Intro to the Discourse](https://suttacentral.net/discourses)
-* [Intro to the 4 Nikayas](Pending) [Pending]
-* [Intro to the DN](Pending) [Pending]
-* [Intro to the MN](Pending) [Pending]
-* [Intro to the AN](Pending) [Pending]
-* [Intro to the SN](Pending) [Pending]
 * [Intro to the Vinaya](https://suttacentral.net/vinaya)
-* [?Possibly pending Vinay intros](Pending)
+
 
 The following indexes and list of terms may also help you to find what you're looking for. 
+
 * [Index of Subjects](https://suttacentral.net/subjects)
 * [Index of Similes](https://suttacentral.net/similes)
 * [Index of Names](https://suttacentral.net/names)
 * [Basic Pali Terminology](https://suttacentral.net/terminology)
 
 </details>
-
-<br> 
 
 See [here](https://github.com/sc-voice/sc-voice/wiki/ToC) for more about using SuttaCentral Voice and the development of the app.
 
