@@ -1,9 +1,12 @@
-* [Mispronunciations](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations) lists words that may be mispronounced by Amy and or Raveena
+### Using SuttaCentral Voice Assistant
 * [Offline Listening](https://github.com/sc-voice/sc-voice/wiki/Offline-Listening) shows you how to listen to suttas on your phone
-* [Release Plan](https://github.com/sc-voice/sc-voice/wiki/Release-Plan) details upcoming release features
 * [Search](https://github.com/sc-voice/sc-voice/wiki/Search) gives you tips on finding the sutta(s) you want
 * [Settings](https://github.com/sc-voice/sc-voice/wiki/Settings) describes the available settings
 * [Support Policy](https://github.com/sc-voice/sc-voice/wiki/Support-Policy) clarifies the distinction between Supported and Legacy content
 * [Sutta Player](https://github.com/sc-voice/sc-voice/wiki/Sutta-Player) offers bi-lingual segment-by-segment audio playback of any sutta
-* [URL Format](https://github.com/sc-voice/sc-voice/wiki/URL-Format) for external site links
 * [Voices](https://github.com/sc-voice/sc-voice/wiki/Voices) describes the various voices used by SuttaCentral Voice Assistant
+
+### Engineering and Development
+* [Mispronunciations](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations) lists words that may be mispronounced by Amy and or Raveena
+* [Release Plan](https://github.com/sc-voice/sc-voice/wiki/Release-Plan) details upcoming release features
+* [URL Format](https://github.com/sc-voice/sc-voice/wiki/URL-Format) for external site links
