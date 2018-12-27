@@ -10,6 +10,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Autoplay option on SCV. 
 * SCV preferences in cookies.
 * :heavy_check_mark: Home button be the default focus for the page
+* :heavy_check_mark: About & Help is too wide on desktop
 - - - -
 * Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated).
 * :heavy_check_mark: Add 1/4inch space between "Examples" and the dedication to give greater prominence/definition to both. 
