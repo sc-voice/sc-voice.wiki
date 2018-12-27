@@ -9,16 +9,16 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Autoplay from SC.
 * Autoplay option on SCV. 
 * SCV preferences in cookies.
-* Home button be the default focus for the page
+* :heavy_check_mark: Home button be the default focus for the page
 - - - -
 * Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated).
-* Add 1/4inch space between "Examples" and the dedication to give greater prominence/definition to both. 
+* :heavy_check_mark: Add 1/4inch space between "Examples" and the dedication to give greater prominence/definition to both. 
 * Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma
 
 
 #### Bugs
 * Multiple-section suttas (eg. mn1) stop playing after first section when played a from a "several results" search results page.
-* "instructions of the buddhas" does not find DN33
+* :heavy_check_mark: "instructions of the buddhas" does not find DN33 (scv-suttas content updated)
 ----
 * HTML code show in text panel 
 	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en). The same in SN 3.21 section 2 segment 5.
