@@ -17,7 +17,7 @@ SuttaCentral Voice allows people to hear the Buddha's words through an audio rea
 
 ### Using SuttaCentral Voice
 
-To get started with SuttaCentral Voice, just enter a subject name, or phrase you’d like to hear a discourse (or “sutta” in Pali) about into the search field. If you know the name, or reference number of particular sutta enter that into the search field; you can even search for several suttas at once separating them with a comma (for example, “an8.71, mn32, dn21”). If you’d like to have some suttas suggested to you click on the “Examples” button. You can change the reading voice and other settings via the gear icon and download individual suttas through the "Other Resources" menu on each sutta page. 
+To get started with SuttaCentral Voice, just enter a subject name, or phrase you’d like to hear a discourse (or “sutta” in Pali) about into the search field. If you know the name, or reference number of particular sutta enter that into the search field; you can even search for several suttas at once separating them with a comma (for example, “an8.71, mn32, dn21”). If you’d like to have some suttas suggested to you click on the “Examples” button. You can change the reading voice and other settings via the gear icon and download individual suttas through the "Other Resources" menu on each sutta page. [(more...)](https://github.com/sc-voice/sc-voice/wiki/ToC#using-suttacentral-voice-assistant)
 
 <details>
 <summary>Navigating the texts</summary>
@@ -36,6 +36,6 @@ The following indexes and list of terms may also help you to find what you're lo
 
 </details>
 
-See [here](https://github.com/sc-voice/sc-voice/wiki/ToC) for more about using SuttaCentral Voice and the development of the app.
-
+### Other
+* [Engineering and Development](https://github.com/sc-voice/sc-voice/wiki/ToC#engineering-and-development)
 
