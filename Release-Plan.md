@@ -28,8 +28,9 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * The name Sabbamitta only occurs twice in the canon.
 * Raveena: keeping what they’ve learned. (says "earned")
 * Search for DA21 returns AN1.992-1151
-* Raveena mispronounces "unfueled"
+* :heavy_check_mark: Raveena mispronounces "unfueled"
 * Amy pronounces "Buddha" in an Americanized way. 
+* :heavy_check_mark: paccavekkhananimittam is not found but paccavekkhananimittam is found
 
 ## V1.1.0 (22-31 Jan 2019)
 
