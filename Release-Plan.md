@@ -8,7 +8,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Audio cache garbage collection to meet disk quota.
 * Autoplay from SC.
 * Autoplay option on SCV. 
-* SCV preferences in cookies.
+* :heavy_check_mark: SCV preferences in cookies.
 * :heavy_check_mark: Home button be the default focus for the page
 * :heavy_check_mark: About & Help is too wide on desktop
 - - - -
