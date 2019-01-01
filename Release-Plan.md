@@ -15,6 +15,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated).
 * :heavy_check_mark: Add 1/4inch space between "Examples" and the dedication to give greater prominence/definition to both. 
 * Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma
+* Add translated sutta titles to search results
 
 
 #### Bugs
