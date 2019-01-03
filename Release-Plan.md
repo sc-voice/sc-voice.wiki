@@ -41,6 +41,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Update segmented texts.
 * Automate refresh of updated content on SCV server(s)
 * Automate content update of sc-voices/suttas
+* Search box at previous width on lager screens (pending solution). 
 
 ## (TBD) V1.2.0 (Feb 2019)
 * Include explanatory, introductory and other "non-sutta" content:
@@ -61,6 +62,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * Expand SN12.23
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
 * Search history. 
+* "Take a break" / "Long read" sutta filter. 
 * Show white background instead of dark
 * Adding segmented Vinaya to SCV (as available)
 
