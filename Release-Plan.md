@@ -5,7 +5,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 ## V1.0.0 (15 Jan 2019)
 
 #### Features
-* Audio cache garbage collection to meet disk quota.
+* :heavy_check_mark: Audio cache garbage collection to meet disk quota.
 * Autoplay from SC.
 * Autoplay option on SCV. 
 * :heavy_check_mark: SCV preferences in cookies.
