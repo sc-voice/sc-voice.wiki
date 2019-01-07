@@ -22,6 +22,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 #### Bugs
 * Multiple-section suttas (eg. mn1) stop playing after first section when played a from a "several results" search results page.
 * :heavy_check_mark: "instructions of the buddhas" does not find DN33 (scv-suttas content updated)
+* :heavy_check_mark: fix github vulnerabilities
 ----
 * HTML code show in text panel 
 	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en). The same in SN 3.21 section 2 segment 5.
