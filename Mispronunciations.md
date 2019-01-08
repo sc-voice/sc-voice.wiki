@@ -5,6 +5,7 @@
 * MN 10 section 2 segments 9 ff "_abhijjhādomanassaṃ_": "_jj_" is pronounced as "_dz_".
 * MN 10 section 7 segment 4: "_paccavekkheyya_" is mispronounced.
 * MN 10 section 16 all segments "_Dhammānupassanābojjhaṅgapabba_": in "_bojjhaṅga_" in all its grammatical forms, "_jj_" is pronounced as "_sj_" (some exceptions though where it sounds correct).
+* AN 5.27 section 2 segments 1, 2, 9, and 10: the *ṁ* in *Samādhiṃ* is pronounced like *m*.
 
 ### English homographs
 The pronunciation of the following words is determined by grammatical context.
