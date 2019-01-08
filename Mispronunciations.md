@@ -24,3 +24,4 @@ problems. Mispronounced homographs can only be fixed by Amazon.
 * Kosala (like Gotama)
 * Pasenadi (similar to Jeta)
 * AN 7.1 section 1 segment 3: Amy pronounces "1st" as "ist".
+* MN 14 section 2 segments 114 and 118: Amy pronounces *Gotama* stressing the second syllable.
