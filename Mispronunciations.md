@@ -6,6 +6,8 @@
 * MN 10 section 7 segment 4: "_paccavekkheyya_" is mispronounced.
 * MN 10 section 16 all segments "_Dhammānupassanābojjhaṅgapabba_": in "_bojjhaṅga_" in all its grammatical forms, "_jj_" is pronounced as "_sj_" (some exceptions though where it sounds correct).
 * AN 5.27 section 2 segments 1, 2, 9, and 10: the *ṁ* in *Samādhiṃ* is pronounced like *m*.
+* MN 15 section 2 segments 8 & 60: in *maṁ* the *ṁ* is pronounced as *m*.
+* MN 15 section 2 in many segments between 163 and 249 occurs the word *tesaṃyeva*, and Adit omits the *ṁ* here. The same in *sabbasaṁyeva* in segments 252 & 257.
 
 ### English homographs
 The pronunciation of the following words is determined by grammatical context.
