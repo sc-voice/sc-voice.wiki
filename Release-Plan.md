@@ -17,6 +17,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma
 * Add translated sutta titles to search results
 * Add link to Google search for searches with no results.
+* Pronounce translator names fully in downloads.
 
 
 #### Bugs
