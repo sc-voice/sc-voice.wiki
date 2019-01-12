@@ -5,7 +5,6 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 #### Legend
 * :heavy_check_mark: completed
 * :construction: in progress
-* :question: unknown and not yet started
 
 ## V1.0.0 (19 Jan 2019)
 
@@ -22,7 +21,6 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 
 #### Bugs
-* :question: Multiple-section suttas (eg. mn1) stop playing after first section when played a from a "several results" search results page.
 * :heavy_check_mark: "instructions of the buddhas" does not find DN33 (scv-suttas content updated)
 * :heavy_check_mark: fix github vulnerabilities
 * :heavy_check_mark: Raveena mispronounces "unfueled"
