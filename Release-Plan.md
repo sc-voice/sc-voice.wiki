@@ -5,7 +5,6 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 #### Legend
 * :heavy_check_mark: completed
 * :construction: in progress
-* :x: cannot complete this release
 * :question: unknown and not yet started
 
 ## V1.0.0 (19 Jan 2019)
@@ -17,32 +16,19 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: SCV preferences in cookies.
 * :heavy_check_mark: Home button be the default focus for the page
 * :heavy_check_mark: About & Help is too wide on desktop
-- - - -
 * :construction: Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated).
 * :heavy_check_mark: Add 1/4inch space between "Examples" and the dedication to give greater prominence/definition to both. 
-* :x: Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma
-* :x: Add translated sutta titles to search results
-* :x: Add link to Google search for searches with no results.
-* :x: Pronounce translator names fully in downloads.
+
 
 
 #### Bugs
 * :question: Multiple-section suttas (eg. mn1) stop playing after first section when played a from a "several results" search results page.
 * :heavy_check_mark: "instructions of the buddhas" does not find DN33 (scv-suttas content updated)
 * :heavy_check_mark: fix github vulnerabilities
-----
-* :x: HTML code show in text panel 
-	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en). The same in SN 3.21 section 2 segment 5.
-	* SN 22.59 section 2 segment 45, English “So you should truly see any kind of form at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: <em>all</em> form—with right understanding: ‘This is not mine, I am not this, this is not my self.’”—the html code is visible in the text.  I’ve double checked on the main site, and there it’s not—but this may be one of the rare instances that indeed there is a word emphasized with italics in the text!  The same occurs again in segment 49.
-* :x: MN 12 section 2 segment 31: and 50-51 warbling, especially long segments (no <breaks>)
-* :x: The name Sabbamitta only occurs twice in the canon.
-* :x: Raveena: keeping what they’ve learned. (says "earned")
-* :x: Search for DA21 returns AN1.992-1151
 * :heavy_check_mark: Raveena mispronounces "unfueled"
-* :x: Amy pronounces "Buddha" in an Americanized way. 
 * :heavy_check_mark: paccavekkhananimittam is not found but paccavekkhananimittam is found
 
-## V1.1.0 (22-31 Jan 2019)
+## V1.1.0 (Feb 2019) - TBD
 
 #### Features
 
@@ -50,7 +36,23 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Update segmented texts.
 * Automate refresh of updated content on SCV server(s)
 * Automate content update of sc-voices/suttas
-* Search box at previous width on lager screens (pending solution). 
+* Search box at previous width on lager screens (pending solution).
+* Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma
+* Add translated sutta titles to search results
+* Add link to Google search for searches with no results.
+* Pronounce translator names fully in downloads.
+
+#### Bugs
+
+* HTML code show in text panel 
+	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en). The same in SN 3.21 section 2 segment 5.
+	* SN 22.59 section 2 segment 45, English “So you should truly see any kind of form at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: <em>all</em> form—with right understanding: ‘This is not mine, I am not this, this is not my self.’”—the html code is visible in the text.  I’ve double checked on the main site, and there it’s not—but this may be one of the rare instances that indeed there is a word emphasized with italics in the text!  The same occurs again in segment 49.
+* MN 12 section 2 segment 31: and 50-51 warbling, especially long segments (no <breaks>)
+* The name Sabbamitta only occurs twice in the canon.
+* Raveena: keeping what they’ve learned. (says "earned")
+* Search for DA21 returns AN1.992-1151
+* Amy pronounces "Buddha" in an Americanized way. 
+ 
 
 ## (TBD) V1.2.0 (Feb 2019)
 * Include explanatory, introductory and other "non-sutta" content:
