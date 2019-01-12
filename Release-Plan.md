@@ -21,7 +21,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 
 #### Bugs
-* Multiple-section suttas (eg. mn1) stop playing after first section when played a from a "several results" search results page.
+* :question: Multiple-section suttas (eg. mn1) stop playing after first section when played a from a "several results" search results page.
 * :heavy_check_mark: "instructions of the buddhas" does not find DN33 (scv-suttas content updated)
 * :heavy_check_mark: fix github vulnerabilities
 ----
