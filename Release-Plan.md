@@ -28,7 +28,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: Raveena mispronounces "unfueled"
 * :heavy_check_mark: paccavekkhananimittam is not found but paccavekkhananimittam is found
 
-## V1.1.0 (Feb 2019) - TBD
+## V1.1.0 (Jan/Feb 2019) - TBD
 
 #### Features
 
@@ -54,7 +54,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Amy pronounces "Buddha" in an Americanized way. 
  
 
-## (TBD) V1.2.0 (Feb 2019)
+## V1.2.0 (mid/late Feb 2019) - TBD
 * Include explanatory, introductory and other "non-sutta" content:
   * Explaining SCV & SC
   * Adding new Nikaya introductions (as available). 
