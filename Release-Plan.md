@@ -8,7 +8,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :x: cannot complete this release
 * :question: unknown and not yet started
 
-## V1.0.0 (15 Jan 2019)
+## V1.0.0 (19 Jan 2019)
 
 #### Features
 * :heavy_check_mark: Audio cache garbage collection to meet disk quota.
