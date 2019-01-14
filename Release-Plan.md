@@ -88,7 +88,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * MN 11 section 2 segment 29: Aditi raises pitch at "viseso".
 * SN 56.11 section 2 segment 17: Aditi raises pitch at "asesavirāganirodho".
 * MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body"—after "in" and "out" could be a short pause.
-* MN 11 At the beginning of section two the introductory gong is ringing again for a short moment.
+* MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
 * Pronunciations issues ([updated on an on-going basis here](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations))
 
 
