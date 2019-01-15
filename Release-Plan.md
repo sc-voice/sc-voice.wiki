@@ -10,21 +10,20 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Features
 * :heavy_check_mark: Audio cache garbage collection to meet disk quota.
-* :construction: Playlist view UI improvements 
+* :heavy_check_mark: Playlist view UI improvements 
 * :construction: Individual sutta view UI improvements to include "play sutta" button immediately below search box (further detail TBD).
 * :heavy_check_mark: SCV preferences in cookies.
 * :heavy_check_mark: Home button be the default focus for the page
 * :heavy_check_mark: About & Help is too wide on desktop
-* :construction: Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated).
+* :heavy_check_mark: Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated).
 * :heavy_check_mark: Add 1/4inch space between "Examples" and the dedication to give greater prominence/definition to both. 
-
-
 
 #### Bugs
 * :heavy_check_mark: "instructions of the buddhas" does not find DN33 (scv-suttas content updated)
 * :heavy_check_mark: fix github vulnerabilities
 * :heavy_check_mark: Raveena mispronounces "unfueled"
 * :heavy_check_mark: paccavekkhananimittam is not found but paccavekkhananimittam is found
+* :heavy_check_mark: corrected screen reader pronunciation of sutta acronyms in search results
 
 ## V1.1.0 (early/mid Feb 2019) - TBD
 
