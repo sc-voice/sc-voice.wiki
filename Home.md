@@ -1,4 +1,4 @@
-### Welcome to <span aria-label="Soota Central" aria-hidden="true">SuttaCentral</span> Voice! 
+### Welcome to <span aria-label="Soota Central">&#200b;</span><span aria-hidden="true">SuttaCentral</span> Voice! 
 
 This app has been designed for use with screen readers such as ChromeVox, however, sighted users may also find it offers a helpful tool for exploring the teachings of the Buddha. 
 
