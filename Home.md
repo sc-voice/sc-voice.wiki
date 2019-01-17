@@ -28,8 +28,8 @@ To get started with SuttaCentral Voice,
 just enter some text into the search field.
 You can enter a phrase or several keywords.
 To find a particular sutta such as MN1, just enter "mn1" in the search field.
-To find multiple suttas at one, separate the sutta references with a comma
-(for example, “an8.71, mn32, dn21”).
+To find multiple suttas at once, separate the sutta references with a comma
+(for example, “an8.71<span aria-label="comma">,</span> mn32<span aria-label="comma">,</span> dn21”).
 If you’d like to have some suttas suggested to you click on the “Examples” button.
 You can change the reading voice and other settings via the gear icon and download individual suttas through the "Other Resources" menu on each sutta page.
 [(more...)](https://github.com/sc-voice/sc-voice/wiki/ToC#using-suttacentral-voice-assistant)
