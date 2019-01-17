@@ -11,7 +11,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 #### Features
 * :heavy_check_mark: Audio cache garbage collection to meet disk quota.
 * :heavy_check_mark: Playlist view UI improvements 
-* :construction: Individual sutta view UI improvements to include "play sutta" button immediately below search box (further detail TBD).
+* :heavy_check_mark: Individual sutta view UI improvements to include "play sutta" button immediately below search box 
 * :heavy_check_mark: SCV preferences in cookies.
 * :heavy_check_mark: Home button be the default focus for the page
 * :heavy_check_mark: About & Help is too wide on desktop
