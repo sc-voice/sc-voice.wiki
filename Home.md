@@ -1,6 +1,6 @@
 ### Welcome to SuttaCentral Voice! 
 
-This app has been designed for use with screenreaders such as ChromeVox, however, sighted users may also find it offers a helpful tool for exploring the teachings of the Buddha. 
+This app has been designed for use with screen readers such as ChromeVox, however, sighted users may also find it offers a helpful tool for exploring the teachings of the Buddha. 
 
 SuttaCentral Voice allows people to hear the Buddha's words through an audio reader fine tuned to the texts that preserve them. The app is a companion to SuttaCentral; a website dedicated to making a vast ocean of Early Buddhist Texts freely available. The four main collections of Pali language discourses—about which you can find out more below—and their English translations published by SuttaCentral are the primary focus of SuttaCentral Voice.
 
