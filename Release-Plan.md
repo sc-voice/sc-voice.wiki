@@ -24,6 +24,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: Raveena mispronounces "unfueled"
 * :heavy_check_mark: paccavekkhananimittam is not found but paccavekkhananimittam is found
 * :heavy_check_mark: corrected screen reader pronunciation of sutta acronyms in search results
+* :heavy_check_mark: Corrected pronunciation of "sutta" for Chromevox for aria-wiki content
 
 ## V1.1.0 (early/mid Feb 2019) - TBD
 
