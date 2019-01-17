@@ -1,20 +1,20 @@
-### Welcome to <span aria-label="Soota Central"/><span aria-hidden="true">SuttaCentral</span> Voice! 
+### Welcome to SuttaCentral Voice! 
 
 This app has been designed for use with screen readers such as ChromeVox, however, sighted users may also find it offers a helpful tool for exploring the teachings of the Buddha. 
 
-<span aria-label="Soota Central" aria-hidden="true">SuttaCentral</span> 
+SuttaCentral 
 Voice allows people to hear the Buddha's words through an audio reader fine tuned to the texts that preserve them. The app is a companion to 
-<span aria-label="Soota Central" aria-hidden="true">SuttaCentral</span>;
+SuttaCentral;
 a website dedicated to making a vast ocean of Early Buddhist Texts freely available. The four main collections of Pali language discourses—about which you can find out more below—and their English translations published by 
-<span aria-label="Soota Central" aria-hidden="true">SuttaCentral</span> 
+SuttaCentral 
 are the primary focus of 
-<span aria-label="Soota Central" aria-hidden="true">SuttaCentral</span> 
+SuttaCentral 
 Voice.
 
 <details>
 <summary>More information about SuttaCentral</summary>
 
-* [Introduction to <span aria-label="Soota Central" aria-hidden="true">SuttaCentral</span>](https://suttacentral.net/introduction) 
+* [Introduction to SuttaCentral](https://suttacentral.net/introduction) 
 * [SuttaCentral's methodology](https://suttacentral.net/methodology)
 * [SuttaCentral's numbering system](https://suttacentral.net/numbering)
 * [Abbreviations used on SuttaCentral](https://suttacentral.net/abbreviations)
