@@ -33,6 +33,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Raveena: keeping what they’ve learned. (says "earned")
 * Search for DA21 returns AN1.992-1151
 * Amy pronounces "Buddha" in an Americanized way. 
+* Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
  
 
 ## V1.2.0 (Feb/Mar 2019) - TBD
