@@ -6,30 +6,11 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: completed
 * :construction: in progress
 
-## V1.0.0 (19 Jan 2019)
-
-#### Features
-* :heavy_check_mark: Audio cache garbage collection to meet disk quota.
-* :heavy_check_mark: Playlist view UI improvements 
-* :heavy_check_mark: Individual sutta view UI improvements to include "play sutta" button immediately below search box 
-* :heavy_check_mark: SCV preferences in cookies.
-* :heavy_check_mark: Home button be the default focus for the page
-* :heavy_check_mark: About & Help is too wide on desktop
-* :heavy_check_mark: Download search results for multiple suttas as a single MP3 for offline listening (Pali and/or translated).
-* :heavy_check_mark: Add 1/4inch space between "Examples" and the dedication to give greater prominence/definition to both. 
-
-#### Bugs
-* :heavy_check_mark: "instructions of the buddhas" does not find DN33 (scv-suttas content updated)
-* :heavy_check_mark: fix github vulnerabilities
-* :heavy_check_mark: Raveena mispronounces "unfueled"
-* :heavy_check_mark: paccavekkhananimittam is not found but paccavekkhananimittam is found
-* :heavy_check_mark: corrected screen reader pronunciation of sutta acronyms in search results
-* :heavy_check_mark: Corrected pronunciation of "sutta" for Chromevox for aria-wiki content
-
 ## V1.1.0 (early/mid Feb 2019) - TBD
 
 #### Features
 
+* Update SCV to include Bhante Sujato's Thig/Thag translations
 * Russell reads current SC intro pages as per suttacentral.net/introduction
 * Update segmented texts.
 * Automate refresh of updated content on SCV server(s)
@@ -42,6 +23,8 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Bugs
 
+* Remove nodejs load screen.
+* Correct the spelling of "sutta" on search results pages
 * HTML code show in text panel 
 	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en). The same in SN 3.21 section 2 segment 5.
 	* SN 22.59 section 2 segment 45, English “So you should truly see any kind of form at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: <em>all</em> form—with right understanding: ‘This is not mine, I am not this, this is not my self.’”—the html code is visible in the text.  I’ve double checked on the main site, and there it’s not—but this may be one of the rare instances that indeed there is a word emphasized with italics in the text!  The same occurs again in segment 49.
@@ -65,7 +48,6 @@ The backlog documents items not committed to any release. Backlog items are prio
 #### Features
 * Offline SCV capability.
 * Mobile app. 
-* Update sc-voice/suttas to include Thig/Thag segmented text from Bhante Sujato
 * [s]Option to auto-expand all details (or other click-reducing mechanism). Default is collapsed for the visually impaired.[/s] (should be redundant with release one). 
 * (TBD) Download search results for multiple suttas as a multiple MP3s split by section to meet specified time limit
 * Expand SN12.23
