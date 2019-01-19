@@ -20,6 +20,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * The "Example" feature resets user preferences
 * The Indian Bell sound cuts off abruptly at the end
 * Request latency
+* :heavy_check_mark: vueRoot shows up in URL
 
 
 ## V1.1.0 (early/mid Feb 2019) - TBD
