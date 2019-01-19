@@ -18,6 +18,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Remove nodejs load screen.
 * Correct the spelling of "sutta" on search results pages
 * The "Example" feature resets user preferences
+* The Indian Bell sound cuts off abruptly at the end
 
 
 ## V1.1.0 (early/mid Feb 2019) - TBD
