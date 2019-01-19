@@ -17,6 +17,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Request latency (fixing delay between reading of segments)
 * Sutta IDs are not displayed on search results page when a word search is entered 
 * Sutta IDs display in lower case on search results page when a sutta section is search for by ID (eg. "sn17")
+* :heavy_check_mark: Cookies should expire in 10 years
 
 
 ## V1.1.1 (early/mid Feb 2019) - TBD
