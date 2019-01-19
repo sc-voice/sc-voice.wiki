@@ -18,7 +18,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: Remove nodejs load screen.
 * :heavy_check_mark: Correct the spelling of "soota" on search results pages
 * The "Example" feature resets user preferences
-* The Indian Bell sound cuts off abruptly at the end
+* :heavy_check_mark: The Indian Bell sound cuts off abruptly at the end
 * Request latency
 * :heavy_check_mark: vueRoot shows up in URL
 
