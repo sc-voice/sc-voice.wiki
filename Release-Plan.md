@@ -6,7 +6,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: completed
 * :construction: in progress
 
-## V1.0.1 (25 Jan 2019)
+## V1.1.1 (25 Jan 2019)
 
 #### Features
 
@@ -14,18 +14,10 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Bugs
 
-* Issues with settings cookie:
-   * The "Example" feature resets user preferences
-   * :heavy_check_mark: Home button resets preferences (delete code to restoring default, "Home" should only clear the search string)
-   * Computer reboot resets user preferences
 * Request latency (fixing delay between reading of segments)
-* :heavy_check_mark: Remove nodejs load screen.
-* :heavy_check_mark: Correct the spelling of "soota" on search results pages
-* :heavy_check_mark: The Indian Bell sound cuts off abruptly at the end
-* :heavy_check_mark: vueRoot shows up in URL
 
 
-## V1.1.0 (early/mid Feb 2019) - TBD
+## V1.1.1 (early/mid Feb 2019) - TBD
 
 #### Features
 
@@ -40,6 +32,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Pronounce translator names fully in downloads.
 
 #### Bugs
+
 
 * HTML code show in text panel 
 	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en). The same in SN 3.21 section 2 segment 5.
