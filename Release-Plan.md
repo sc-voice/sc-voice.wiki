@@ -6,11 +6,23 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: completed
 * :construction: in progress
 
-## V1.1.0 (early/mid Feb 2019) - TBD
+## V1.0.1 (25 Jan 2019)
 
 #### Features
 
 * Update SCV to include Bhante Sujato's Thig/Thag translations
+
+#### Bugs
+
+* Settings cookie does not work.
+* Remove nodejs load screen.
+* Correct the spelling of "sutta" on search results pages
+
+
+## V1.1.0 (early/mid Feb 2019) - TBD
+
+#### Features
+
 * Russell reads current SC intro pages as per suttacentral.net/introduction
 * Update segmented texts.
 * Automate refresh of updated content on SCV server(s)
@@ -23,8 +35,6 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Bugs
 
-* Remove nodejs load screen.
-* Correct the spelling of "sutta" on search results pages
 * HTML code show in text panel 
 	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en). The same in SN 3.21 section 2 segment 5.
 	* SN 22.59 section 2 segment 45, English “So you should truly see any kind of form at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: <em>all</em> form—with right understanding: ‘This is not mine, I am not this, this is not my self.’”—the html code is visible in the text.  I’ve double checked on the main site, and there it’s not—but this may be one of the rare instances that indeed there is a word emphasized with italics in the text!  The same occurs again in segment 49.
