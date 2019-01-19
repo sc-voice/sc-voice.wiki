@@ -61,7 +61,6 @@ The backlog documents items not committed to any release. Backlog items are prio
 #### Features
 * Offline SCV capability.
 * Mobile app. 
-* [s]Option to auto-expand all details (or other click-reducing mechanism). Default is collapsed for the visually impaired.[/s] (should be redundant with release one). 
 * (TBD) Download search results for multiple suttas as a multiple MP3s split by section to meet specified time limit
 * Expand SN12.23
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
