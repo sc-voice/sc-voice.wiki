@@ -14,10 +14,12 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Bugs
 
-* Settings cookie does not work.
+* Issues with settings cookie does not work.
+   * The "Example" feature resets user preferences
+   * Home button resets preferences (delete code to restoring default, "Home" should only clear the search string)
+   * Computer reboot resets user preferences
 * :heavy_check_mark: Remove nodejs load screen.
 * :heavy_check_mark: Correct the spelling of "soota" on search results pages
-* The "Example" feature resets user preferences
 * :heavy_check_mark: The Indian Bell sound cuts off abruptly at the end
 * Request latency
 * :heavy_check_mark: vueRoot shows up in URL
