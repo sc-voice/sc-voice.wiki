@@ -15,8 +15,8 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 #### Bugs
 
 * Settings cookie does not work.
-* Remove nodejs load screen.
-* Correct the spelling of "soota" on search results pages
+* :heavy_check_mark: Remove nodejs load screen.
+* :heavy_check_mark: Correct the spelling of "soota" on search results pages
 * The "Example" feature resets user preferences
 * The Indian Bell sound cuts off abruptly at the end
 
