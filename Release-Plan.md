@@ -45,7 +45,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Raveena: keeping what they’ve learned. (says "earned")
 * Search for DA21 returns AN1.992-1151
 * Amy pronounces "Buddha" in an Americanized way. 
-* Adjust Amy's pronunciation of _Gotamī_.
+* Adjust Amy's pronunciation of _Gotamī_ and _Kosala_ (like Gotama).
 * Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
  
 
@@ -93,6 +93,9 @@ The backlog documents items not committed to any release. Backlog items are prio
 * AN 5.27 section 2 segments 1, 2, 9, and 10 Pali: the *ṁ* in *Samādhiṃ* is pronounced like *m*.
 * MN 15 section 2 segments 8 & 60 Pali: in *maṁ* the *ṁ* is pronounced as *m*.
 * MN 15 section 2 (Pali) in many segments between 163 and 249 occurs the word *tesaṃyeva*, and Adit omits the *ṁ* here. The same in *sabbasaṁyeva* in segments 252 & 257.
+* Amy: Pasenadi (similar to Jeta)
+* AN 7.1 section 1 segment 3: Amy pronounces "1st" as "ist".
+* MN 14 section 2 segments 114 and 118: Amy pronounces *Gotama* stressing the second syllable.
 * Pronunciations issues ([updated on an on-going basis here](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations))
 
 
