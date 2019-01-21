@@ -94,7 +94,6 @@ The backlog documents items not committed to any release. Backlog items are prio
 * SN 56.11 section 2 segment 17: Aditi raises pitch at "asesavirāganirodho".
 * Amy: Pasenadi (similar to Jeta)
 * MN 14 section 2 segments 114 and 118: Amy pronounces *Gotama* stressing the second syllable.
-
 * AN 8.6 section 2 segment 61: "_mathenti_" Aditi pronounces a long e, but it should be short (the syllable still becomes long because it ends in a consonant). 
 * AN 7.1 section 1 segment 2, Pali: "_Dhanavagga_"—the "_h_" is not pronounced.
 * In AN 8.6, the two words _anurujjhati_ and _paṭivirujjhati_ occur in several segments. Each time Aditi has trouble pronouncing the "_jj_" in _anurujjhati_ (sounds like "_dz_"), but does it well in _paṭivirujjhati_.
