@@ -83,7 +83,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 #### Pronunciation corrections
 
 * MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body": Amy slightly lowers pitch on the second syllable of *breathing*, then speaks *in experiencing* as belonging closely together, which gives the sentence quite a different meaning. Maybe add a short pause after "in" and "out"?
-* MN 17 section 2 segment 49: *And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...* Amy pronounces "dot—dot—dot" at the end of the segment.
+* MN 17 section 2 segment 49: "*And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...*" Amy pronounces "dot—dot—dot" at the end of the segment.
 * DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
 * MN 11 section 2 segments 117, 119, 121: Aditi mispronounces *kiṃsamudayaṃ*.
 * AN 8.6 section 2 segment 7: Aditi raises pitch at "viseso"; in segment 54 the word occurs again: here she doesn't raise pitch, but speaks a short "e" instead of a long.
