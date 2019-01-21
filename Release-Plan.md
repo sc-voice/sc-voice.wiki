@@ -72,7 +72,6 @@ The backlog documents items not committed to any release. Backlog items are prio
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
 * Search history. 
 * "Take a break" / "Long read" sutta filter. 
-* Show white background instead of dark
 * Adding segmented Vinaya to SCV (as available)
 * Paste in arbitrary Buddhist text for downloading MP3's.
 
