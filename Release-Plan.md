@@ -44,12 +44,12 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 	* SN 22.59 section 2 segment 45, English “So you should truly see any kind of form at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: <em>all</em> form—with right understanding: ‘This is not mine, I am not this, this is not my self.’”—the html code is visible in the text.  I’ve double checked on the main site, and there it’s not—but this may be one of the rare instances that indeed there is a word emphasized with italics in the text!  The same occurs again in segment 49.
 * MN 12 section 2 segment 31: and 50-51 warbling, especially long segments (no <breaks>)
 * The name Sabbamitta only occurs twice in the canon.
-* Raveena: keeping what they’ve learned. (says "earned")
 * Search for DA21 returns AN1.992-1151
 * Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
 
 #### Pronunciation corrections
 
+* Raveena: keeping what they’ve learned. (says "earned")
 * Amy pronounces "Buddha" in an Americanized way. 
 * Adjust Amy's pronunciation of _Gotamī_ and _Kosala_ (like Gotama).
 
@@ -78,13 +78,13 @@ The backlog documents items not committed to any release. Backlog items are prio
 
 
 #### Bugs
-* In MN 11 section 2 from segment 109 on there occurs a few times the phrase Kiṃnidānā kiṃsamudayā kiṃjātikā kiṃpabhavā?. In segments 109, 115, and 117 Aditi doesn’t manage to properly pronounce the kiṃ in kiṃsamudayā.
 * MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
 
 
 #### Pronunciation corrections
 
 * [Temporarily suspended, except for English homographs] Pronunciations issues ([updated on an on-going basis here](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations))
+* In MN 11 section 2 from segment 109 on there occurs a few times the phrase Kiṃnidānā kiṃsamudayā kiṃjātikā kiṃpabhavā?. In segments 109, 115, and 117 Aditi doesn’t manage to properly pronounce the kiṃ in kiṃsamudayā.
 * MN 17 section 2 segment 49: *And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...* Amy pronounces "dot—dot—dot" at the end of the segment.
 * DN 2 section 6 segment 12: Aditi speaks the whole segment as one word - hardly understandable (long segment, "AI in pain"); similar in section 35 segments 3 & 6 (not quite as bad).
 * MN 10 section 11 segment 3, Pali: varying pitch, no breaks between words, doesn't pronounce all letters, reads "opening parentheses" and "closing parentheses" (long segment).
