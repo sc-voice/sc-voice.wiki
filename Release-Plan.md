@@ -11,7 +11,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Features
 
-* :exclamation: adding SSL
+* :exclamation: add SSL
 * Update SCV to include Bhante Sujato's Thig/Thag translations
 
 #### Bugs
