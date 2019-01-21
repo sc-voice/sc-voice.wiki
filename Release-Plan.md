@@ -80,6 +80,11 @@ The backlog documents items not committed to any release. Backlog items are prio
 #### Bugs
 * MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
 
+#### Research
+
+* English-speaking accessibility tester
+* [German accessibility tester](https://discourse.suttacentral.net/t/german-sutta-test-listening-files/11412)
+* Feedback from RNIB
 
 #### Pronunciation corrections
 
@@ -108,8 +113,4 @@ The backlog documents items not committed to any release. Backlog items are prio
 
 
 
-#### Research
 
-* English-speaking accessibility tester
-* [German accessibility tester](https://discourse.suttacentral.net/t/german-sutta-test-listening-files/11412)
-* Feedback from RNIB
