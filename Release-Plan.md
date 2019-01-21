@@ -105,7 +105,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * MN 14 section 2 segments 114 and 118: Amy pronounces *Gotama* stressing the second syllable.
 * DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
 
-#### Research
+## Research
 
 Once research items have matured sufficiently they/aspects of them will be converted into backlog items.
 
