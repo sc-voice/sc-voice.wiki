@@ -80,12 +80,6 @@ The backlog documents items not committed to any release. Backlog items are prio
 #### Bugs
 * MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
 
-#### Research
-
-* English-speaking accessibility tester
-* [German accessibility tester](https://discourse.suttacentral.net/t/german-sutta-test-listening-files/11412)
-* Feedback from RNIB
-
 #### Pronunciation corrections
 
 * [Temporarily suspended, except for English homographs] Pronunciations issues ([updated on an on-going basis here](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations))
@@ -111,6 +105,12 @@ The backlog documents items not committed to any release. Backlog items are prio
 * MN 14 section 2 segments 114 and 118: Amy pronounces *Gotama* stressing the second syllable.
 * DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
 
+#### Research
 
+Once research items have matured sufficiently they/aspects of them will be converted into backlog items.
+
+* English-speaking accessibility tester
+* [German accessibility tester](https://discourse.suttacentral.net/t/german-sutta-test-listening-files/11412)
+* Feedback from RNIB
 
 
