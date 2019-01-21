@@ -5,11 +5,13 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 #### Legend
 * :heavy_check_mark: completed
 * :construction: in progress
+* :exclamation: drop-everything-else-highest-priority
 
 ## V1.1.0 (25 Jan 2019)
 
 #### Features
 
+* :exclamation: adding SSL
 * Update SCV to include Bhante Sujato's Thig/Thag translations
 
 #### Bugs
@@ -44,10 +46,13 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * The name Sabbamitta only occurs twice in the canon.
 * Raveena: keeping what they’ve learned. (says "earned")
 * Search for DA21 returns AN1.992-1151
+* Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
+
+#### Pronunciation corrections
+
 * Amy pronounces "Buddha" in an Americanized way. 
 * Adjust Amy's pronunciation of _Gotamī_ and _Kosala_ (like Gotama).
-* Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
- 
+
 
 ## V1.2.0 (Feb/Mar 2019) - TBD
 * Include explanatory, introductory and other "non-sutta" content:
@@ -74,16 +79,19 @@ The backlog documents items not committed to any release. Backlog items are prio
 
 #### Bugs
 * In MN 11 section 2 from segment 109 on there occurs a few times the phrase Kiṃnidānā kiṃsamudayā kiṃjātikā kiṃpabhavā?. In segments 109, 115, and 117 Aditi doesn’t manage to properly pronounce the kiṃ in kiṃsamudayā.
-* (pending discussion) thig5.8 should play, but doesn't (new segmented thig and thag are expected reasonably soon).
-* Thig 13.5 only plays the introduction and then stops.
-* Thag 5.10 plays only the nice bell and then nothing at all. It shows “loading” for ages, but nothing happens.
+* MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
+
+
+#### Pronunciation corrections
+
+* [Temporarily suspended] Pronunciations issues ([updated on an on-going basis here](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations))
+* MN 17 section 2 segment 49: *And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...* Amy pronounces "dot—dot—dot" at the end of the segment.
 * DN 2 section 6 segment 12: Aditi speaks the whole segment as one word - hardly understandable (long segment, "AI in pain"); similar in section 35 segments 3 & 6 (not quite as bad).
 * MN 10 section 11 segment 3, Pali: varying pitch, no breaks between words, doesn't pronounce all letters, reads "opening parentheses" and "closing parentheses" (long segment).
 * AN 8.6 section 2 segment 7: Aditi raises pitch at "viseso"; in segment 54 the word occurs again: here she doesn't raise pitch, but speaks a short "e" instead of a long.
 * MN 11 section 2 segment 29: Aditi raises pitch at "viseso".
 * SN 56.11 section 2 segment 17: Aditi raises pitch at "asesavirāganirodho".
 * MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body"—after "in" and "out" could be a short pause.
-* MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
 * AN 8.6 section 2 segment 61: "_mathenti_" Aditi pronounces a long e, but it should be short (the syllable still becomes long because it ends in a consonant). 
 * AN 7.1 section 1 segment 2, Pali: "_Dhanavagga_"—the "_h_" is not pronounced.
 * In AN 8.6, the two words _anurujjhati_ and _paṭivirujjhati_ occur in several segments. Each time Aditi has trouble pronouncing the "_jj_" in _anurujjhati_ (sounds like "_dz_"), but does it well in _paṭivirujjhati_.
@@ -97,8 +105,6 @@ The backlog documents items not committed to any release. Backlog items are prio
 * AN 7.1 section 1 segment 3: Amy pronounces "1st" as "ist".
 * MN 14 section 2 segments 114 and 118: Amy pronounces *Gotama* stressing the second syllable.
 * DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
-* MN 17 section 2 segment 49: *And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...* Amy pronounces "dot—dot—dot" at the end of the segment.
-* Pronunciations issues ([updated on an on-going basis here](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations))
 
 
 
