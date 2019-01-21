@@ -85,8 +85,8 @@ The backlog documents items not committed to any release. Backlog items are prio
 * [Temporarily suspended, except for English homographs] Pronunciations issues ([updated on an on-going basis here](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations))
 * MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body": Amy slightly lowers pitch on the second syllable of *breathing*, then speaks *in experiencing* as belonging closely together, which gives the sentence quite a different meaning. Maybe add a short pause after "in" and "out"?
 * MN 17 section 2 segment 49: *And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...* Amy pronounces "dot—dot—dot" at the end of the segment.
-* :white_check_mark: DN 2 section 6 segment 12: Aditi speaks the whole segment as one word - hardly understandable (long segment, "AI in pain"); similar in section 35 segments 3 & 6 (not quite as bad).
-* :white_check_mark: MN 10 section 11 segment 3, Pali: varying pitch, no breaks between words, doesn't pronounce all letters, reads "opening parentheses" and "closing parentheses" (long segment).
+* :heavy_check_mark: DN 2 section 6 segment 12: Aditi speaks the whole segment as one word - hardly understandable (long segment, "AI in pain"); similar in section 35 segments 3 & 6 (not quite as bad).
+* :heavy_check_mark: MN 10 section 11 segment 3, Pali: varying pitch, no breaks between words, doesn't pronounce all letters, reads "opening parentheses" and "closing parentheses" (long segment).
 * DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
 * MN 11 section 2 segments 117, 119, 121: Aditi mispronounces *kiṃsamudayaṃ*.
 * AN 8.6 section 2 segment 7: Aditi raises pitch at "viseso"; in segment 54 the word occurs again: here she doesn't raise pitch, but speaks a short "e" instead of a long.
@@ -104,7 +104,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * AN 5.27 section 2 segments 1, 2, 9, and 10 Pali: the *ṁ* in *Samādhiṃ* is pronounced like *m*.
 * MN 15 section 2 segments 8 & 60 Pali: in *maṁ* the *ṁ* is pronounced as *m*.
 * MN 15 section 2 (Pali) in many segments between 163 and 249 occurs the word *tesaṃyeva*, and Adit omits the *ṁ* here. The same in *sabbasaṁyeva* in segments 252 & 257.
-* :white_check_mark: AN 7.1 section 1 segment 3: Amy pronounces "1st" as "ist".
+* :heavy_check_mark: AN 7.1 section 1 segment 3: Amy pronounces "1st" as "ist".
 
 ## Research
 
