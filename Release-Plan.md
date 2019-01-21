@@ -84,7 +84,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 
 #### Pronunciation corrections
 
-* [Temporarily suspended except for English homographs] Pronunciations issues ([updated on an on-going basis here](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations))
+* [Temporarily suspended, except for English homographs] Pronunciations issues ([updated on an on-going basis here](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations))
 * MN 17 section 2 segment 49: *And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...* Amy pronounces "dot—dot—dot" at the end of the segment.
 * DN 2 section 6 segment 12: Aditi speaks the whole segment as one word - hardly understandable (long segment, "AI in pain"); similar in section 35 segments 3 & 6 (not quite as bad).
 * MN 10 section 11 segment 3, Pali: varying pitch, no breaks between words, doesn't pronounce all letters, reads "opening parentheses" and "closing parentheses" (long segment).
