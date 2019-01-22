@@ -42,7 +42,6 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * HTML code show in text panel 
 	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en). The same in SN 3.21 section 2 segment 5.
 	* SN 22.59 section 2 segment 45, English “So you should truly see any kind of form at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: <em>all</em> form—with right understanding: ‘This is not mine, I am not this, this is not my self.’”—the html code is visible in the text.  I’ve double checked on the main site, and there it’s not—but this may be one of the rare instances that indeed there is a word emphasized with italics in the text!  The same occurs again in segment 49.
-* :heavy_check_mark: MN 12 section 2 segment 31: and 50-51 warbling, especially long segments (no breaks)
 * The name Sabbamitta only occurs twice in the canon.
 * Search for DA21 returns AN1.992-1151
 * Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
