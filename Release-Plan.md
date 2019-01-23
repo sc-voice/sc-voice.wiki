@@ -8,11 +8,11 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :exclamation: drop-everything-else-highest-priority
 * :x: deferred 
 
-## V1.1.0 (25 Jan 2019)
+## V1.1.1 (25 Jan 2019)
 
 #### Features
 
-* :exclamation: :construction: add SSL
+* :heavy_check_mark: add SSL
 * :x: Update SCV to include Bhante Sujato's Thig/Thag translations
 * :heavy_check_mark: incorporate typo fixes from staging.suttacentral.net
 
@@ -25,7 +25,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: "rearise" is mispronounced in DN1
 
 
-## V1.1.1 (early/mid Feb 2019) - TBD
+## V1.2.0 (early/mid Feb 2019) - TBD
 
 #### Features
 
