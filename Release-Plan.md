@@ -18,7 +18,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Bugs
 
-* Sutta IDs are not displayed on search results page when a word search is entered 
+* :heavy_check_mark: Sutta IDs are not displayed on search results page when a word search is entered 
 * :heavy_check_mark: Sutta IDs display in lower case on search results page when a sutta section is search for by ID (eg. "sn17")
 * :heavy_check_mark: Cookies should expire in 10 years
 * :heavy_check_mark: "rearise" is mispronounced in DN1
