@@ -1,4 +1,4 @@
-This page documents planned features for SuttaVoice Voice Assistant
+This page documents planned features for SuttaCentral Voice Assistant
 
 NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voice/releases
 
@@ -13,12 +13,10 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 #### Features
 
 * :heavy_check_mark: add SSL
-* :x: Update SCV to include Bhante Sujato's Thig/Thag translations
 * :heavy_check_mark: incorporate typo fixes from staging.suttacentral.net
 
 #### Bugs
 
-* :x: Request latency (fixing delay between reading of segments)
 * :heavy_check_mark: Sutta IDs are not displayed on search results page when a word search is entered 
 * :heavy_check_mark: Sutta IDs display in lower case on search results page when a sutta section is search for by ID (eg. "sn17")
 * :heavy_check_mark: Cookies should expire in 10 years
@@ -29,6 +27,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Features
 
+* Update SCV to include Bhante Sujato's Thig/Thag translations
 * Russell reads current SC intro pages as per suttacentral.net/introduction
 * Update segmented texts.
 * Automate refresh of updated content on SCV server(s)
@@ -41,10 +40,10 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Bugs
 
-
+* Request latency (fixing delay between reading of segments)
 * HTML code show in text panel 
 	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en). The same in SN 3.21 section 2 segment 5.
-	* SN 22.59 section 2 segment 45, English “So you should truly see any kind of form at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: <em>all</em> form—with right understanding: ‘This is not mine, I am not this, this is not my self.’”—the html code is visible in the text.  I’ve double checked on the main site, and there it’s not—but this may be one of the rare instances that indeed there is a word emphasized with italics in the text!  The same occurs again in segment 49.
+	* SN 22.59 section 2 segment 45 (English).
 * The name Sabbamitta only occurs twice in the canon.
 * Search for DA21 returns AN1.992-1151
 * Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
@@ -85,7 +84,10 @@ The backlog documents items not committed to any release. Backlog items are prio
 
 * MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body": Amy slightly lowers pitch on the second syllable of *breathing*, then speaks *in experiencing* as belonging closely together, which gives the sentence quite a different meaning. Maybe add a short pause after "in" and "out"?
 * MN 17 section 2 segment 49: "*And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...*" Amy pronounces "dot—dot—dot" at the end of the segment.
+* Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
 * DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
+* MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
+* MN 18: *phassapaññattiyā* occurs repeatedly in that sutta, and Aditi omits the *a* following *ss*; the same for *papañcasaññāsaṅkhā*, the *a* following *papañc*; *uṭṭhāyāsanā*, the *a* following the *s*.
 * MN 11 section 2 segments 117, 119, 121: Aditi mispronounces *kiṃsamudayaṃ*.
 * AN 8.6 section 2 segment 7: Aditi raises pitch at "viseso"; in segment 54 the word occurs again: here she doesn't raise pitch, but speaks a short "e" instead of a long.
 * MN 11 section 2 segment 29: Aditi raises pitch at "viseso".
