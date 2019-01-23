@@ -13,12 +13,12 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 #### Features
 
 * :exclamation: :construction: add SSL
-* :x: Update SCV to include Bhante Sujato's Thig/Thag translations
+* :heavy_check_mark: Incorporate typo fixes from staging.suttacentral.net
 
 
 #### Bugs
 
-* :heavy_check_mark: Sutta IDs are not displayed on search results page when a word search is entered 
+* Sutta IDs are not displayed on search results page when a word search is entered 
 * :heavy_check_mark: Sutta IDs display in lower case on search results page when a sutta section is search for by ID (eg. "sn17")
 * :heavy_check_mark: Cookies should expire in 10 years
 * :heavy_check_mark: "rearise" is mispronounced in DN1
@@ -28,7 +28,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Features
 
-* Incorporate typo fixes from staging.suttacentral.net
+* Update SCV to include Bhante Sujato's Thig/Thag translations
 * Russell reads current SC intro pages as per suttacentral.net/introduction
 * Update segmented texts.
 * Automate refresh of updated content on SCV server(s)
