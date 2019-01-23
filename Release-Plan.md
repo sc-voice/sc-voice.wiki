@@ -33,6 +33,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 * Automate refresh of updated content on SCV server(s)
 * Automate content update of sc-voices/suttas
+* Adjust UI to make other resources more prominent. 
 * Search box at previous width on lager screens (pending solution).
 * Add translated sutta titles to search results
 * Pronounce translator names fully in downloads.
