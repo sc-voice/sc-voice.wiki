@@ -6,20 +6,23 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :heavy_check_mark: completed
 * :construction: in progress
 * :exclamation: drop-everything-else-highest-priority
+* :x: deferred 
 
 ## V1.1.0 (25 Jan 2019)
 
 #### Features
 
-* :exclamation: add SSL
-* Update SCV to include Bhante Sujato's Thig/Thag translations
+* :exclamation: :construction: add SSL
+* :x: Update SCV to include Bhante Sujato's Thig/Thag translations
+* :heavy_check_mark: incorporate typo fixes from staging.suttacentral.net
 
 #### Bugs
 
-* Request latency (fixing delay between reading of segments)
-* Sutta IDs are not displayed on search results page when a word search is entered 
-* Sutta IDs display in lower case on search results page when a sutta section is search for by ID (eg. "sn17")
+* :x: Request latency (fixing delay between reading of segments)
+* :heavy_check_mark: Sutta IDs are not displayed on search results page when a word search is entered 
+* :heavy_check_mark: Sutta IDs display in lower case on search results page when a sutta section is search for by ID (eg. "sn17")
 * :heavy_check_mark: Cookies should expire in 10 years
+* :heavy_check_mark: "rearise" is mispronounced in DN1
 
 
 ## V1.1.1 (early/mid Feb 2019) - TBD
