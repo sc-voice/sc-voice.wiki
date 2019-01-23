@@ -9,24 +9,36 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :x: deferred 
 
 
-## V1.2.0 (early/mid Feb 2019) - TBD
+## V1.1.2 (31 Jan 2019)
 
 #### Features
 
 * Update SCV to include Bhante Sujato's Thig/Thag translations
-* Russell reads current SC intro pages as per suttacentral.net/introduction
-* Update segmented texts.
-* Automate refresh of updated content on SCV server(s)
-* Automate content update of sc-voices/suttas
-* Search box at previous width on lager screens (pending solution).
-* Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma
-* Add translated sutta titles to search results
-* Add link to Google search for searches with no results.
-* Pronounce translator names fully in downloads.
 
 #### Bugs
 
 * Request latency (fixing delay between reading of segments)
+
+#### Pronunciation corrections
+
+* Raveena: keeping what they’ve learned. (says "earned")
+* Amy pronounces "Buddha" in an Americanized way. 
+* Adjust Amy's pronunciation of _Gotamī_ and _Kosala_ (like Gotama).
+
+
+
+## V1.2.0 (mid/late Feb 2019) - TBD
+
+#### Features
+
+* Automate refresh of updated content on SCV server(s)
+* Automate content update of sc-voices/suttas
+* Search box at previous width on lager screens (pending solution).
+* Add translated sutta titles to search results
+* Pronounce translator names fully in downloads.
+
+#### Bugs
+
 * HTML code show in text panel 
 	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en). The same in SN 3.21 section 2 segment 5.
 	* SN 22.59 section 2 segment 45 (English).
@@ -36,28 +48,27 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Pronunciation corrections
 
-* Raveena: keeping what they’ve learned. (says "earned")
-* Amy pronounces "Buddha" in an Americanized way. 
-* Adjust Amy's pronunciation of _Gotamī_ and _Kosala_ (like Gotama).
+* MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body": Amy slightly lowers pitch on the second syllable of *breathing*, then speaks *in experiencing* as belonging closely together, which gives the sentence quite a different meaning. Maybe add a short pause after "in" and "out"?
+* MN 17 section 2 segment 49: "*And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...*" Amy pronounces "dot—dot—dot" at the end of the segment.
 
 
-## V1.2.0 (Feb/Mar 2019) - TBD
-* Include explanatory, introductory and other "non-sutta" content:
-  * Explaining SCV & SC
-  * Adding new Nikaya introductions (as available). 
-  * Add blurb material.
+
 
 ## Backlog
 
 The backlog documents items not committed to any release. Backlog items are prioritized in descending order within a category.
 
 #### Features
+* Adding new Nikaya introductions. 
+* Update About/Help page. 
+* Add link to Google search for searches with no results.
 * Offline SCV capability.
 * Mobile app. 
 * (TBD) Download search results for multiple suttas as a multiple MP3s split by section to meet specified time limit
 * Expand SN12.23
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
 * Search history. 
+* Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma
 * "Take a break" / "Long read" sutta filter. 
 * Adding segmented Vinaya to SCV (as available)
 * Paste in arbitrary Buddhist text for downloading MP3's.
@@ -68,8 +79,6 @@ The backlog documents items not committed to any release. Backlog items are prio
 
 #### Pronunciation corrections
 
-* MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body": Amy slightly lowers pitch on the second syllable of *breathing*, then speaks *in experiencing* as belonging closely together, which gives the sentence quite a different meaning. Maybe add a short pause after "in" and "out"?
-* MN 17 section 2 segment 49: "*And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...*" Amy pronounces "dot—dot—dot" at the end of the segment.
 * Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
 * DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
 * MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
