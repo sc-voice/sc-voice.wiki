@@ -25,7 +25,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Raveena: keeping what they’ve learned. (says "earned")
 * Amy pronounces "Buddha" in an Americanized way. 
 * Adjust Amy's pronunciation of _Gotamī_ and _Kosala_ (like Gotama).
-* DN14 large numbers mispronounced. Search for "and one of". Amy.
+* DN14 large numbers mispronounced. Search for "lived for", "one of", "—", "crowd of", "Saṅgha of". "84,000" occurs still a number of times. Amy.
 
 
 ## V1.2.0 (mid/late Feb 2019) - TBD
