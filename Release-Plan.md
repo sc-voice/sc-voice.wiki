@@ -23,9 +23,9 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 * Raveena: keeping what they’ve learned. (says "earned")
 * Amy pronounces "Buddha" in an Americanized way. 
-* Adjust Amy's pronunciation of _Gotamī_ and _Kosala_ (like Gotama).
+* :heavy_check_mark: Adjust Amy's pronunciation of _Gotamī_ and _Kosala_ (like Gotama).
 * DN14 large numbers mispronounced. Search for "and one of". Amy.
-* https://voice.suttacentral.net should redirect to https://voice.suttacentral.net/scv
+* :x: https://voice.suttacentral.net should redirect to https://voice.suttacentral.net/scv (Blake and Karl do not know how to fix)
 
 ## V1.2.0 (mid/late Feb 2019) - TBD
 
