@@ -37,7 +37,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Adjust UI to make other resources more prominent. 
 * Search box at previous width on lager screens (pending solution).
 * Add translated sutta titles to search results
-* Pronounce translator names fully in downloads.
+* Pronounce translator names fully in downloads. (Add introductory section again; has disappeared after release of v1.0.0.)
 
 #### Bugs
 
