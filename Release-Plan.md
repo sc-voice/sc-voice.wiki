@@ -18,7 +18,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 #### Bugs
 
 * Request latency (fixing delay between reading of segments)
-* :heavy_check_mark: https://voice.suttacentral.net should redirect to https://voice.suttacentral.net/scv 
+* :heavy_check_mark: https://voice.suttacentral.net should redirect to https://voice.suttacentral.net/scv (Thanks, Blake!)
 
 #### Pronunciation corrections
 
