@@ -23,7 +23,6 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 #### Pronunciation corrections
 
 * Raveena: keeping what they’ve learned. (says "earned")
-* Amy pronounces "Buddha" in an Americanized way. 
 * :heavy_check_mark: Adjust Amy's pronunciation of _Gotamī_ and _Kosala_ (like Gotama).
 * DN14 large numbers mispronounced. Search for "and one of". Amy.
 
