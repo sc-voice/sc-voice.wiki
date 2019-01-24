@@ -85,6 +85,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
 * MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
 * MN 18: *phassapaññattiyā* occurs repeatedly in that sutta, and Aditi omits the *a* following *ss*; the same for *papañcasaññāsaṅkhā*, the *a* following *papañc*; *uṭṭhāyāsanā*, the *a* following the *s*.
+* AN 4.192, Aditi: *manasikarotā* sounds like *mansikarotā*.
 * MN 11 section 2 segments 117, 119, 121: Aditi mispronounces *kiṃsamudayaṃ*.
 * AN 8.6 section 2 segment 7: Aditi raises pitch at "viseso"; in segment 54 the word occurs again: here she doesn't raise pitch, but speaks a short "e" instead of a long.
 * MN 11 section 2 segment 29: Aditi raises pitch at "viseso".
