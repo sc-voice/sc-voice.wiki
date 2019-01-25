@@ -18,7 +18,6 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Bugs
 
-* Request latency (fixing delay between reading of segments)
 * :heavy_check_mark: https://voice.suttacentral.net should redirect to https://voice.suttacentral.net/scv (Thanks, Blake!)
 
 #### Pronunciation corrections
@@ -31,6 +30,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Features
 
+* Request latency (fixing delay between reading of segments)
 * Automate refresh of updated content on SCV server(s)
 * Automate content update of sc-voices/suttas
 * Adjust UI to make other resources more prominent. 
