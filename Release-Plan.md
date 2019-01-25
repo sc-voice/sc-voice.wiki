@@ -13,7 +13,8 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Features
 
-* Update SCV to include Bhante Sujato's Thig/Thag translations
+* :construction: Update SCV to include Bhante Sujato's Thig/Thag translations (requires staging content in production)
+* :heavy_check_mark: Mid-range Singing Bell by Coemgenu
 
 #### Bugs
 
