@@ -87,6 +87,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 
 #### Pronunciation corrections
 
+* *desires*, Amy. While it may be a homograph, I can't think of any instance where it should be pronounced the way it is f.i. in AN 8.53.
 * Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
 * DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
 * MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
@@ -107,7 +108,6 @@ The backlog documents items not committed to any release. Backlog items are prio
 * MN 15 section 2 segments 8 & 60 Pali: in *maṁ* the *ṁ* is pronounced as *m*.
 * MN 11 section 2 segments 117, 119, 121: Aditi mispronounces *kiṃsamudayaṃ*.
 * MN 15 section 2 in many segments between 163 and 249 occurs the word *tesaṃyeva*, and Adit omits the *ṁ* here. The same in *sabbasaṁyeva* in segments 252 & 257.
-* *desires*, Amy. While it may be a homograph, I can't think of any instance where it should be pronounced the way it is f.i. in AN 8.53.
 
 ## Research
 
