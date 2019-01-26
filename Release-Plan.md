@@ -73,7 +73,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * Expand SN12.23
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
 * Search history. 
-* Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma. Also: ānāpānassati / anapanasati / anapana.
+* Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma. Also: anapanassati / anapanasati / anapana.
 * "Take a break" / "Long read" sutta filter. 
 * Adding segmented Vinaya to SCV (as available)
 * Paste in arbitrary Buddhist text for downloading MP3's.
