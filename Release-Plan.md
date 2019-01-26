@@ -41,6 +41,10 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * Add translated sutta titles to search results
 * Pronounce translator names fully in downloads. (Add introductory section again; has disappeared after release of v1.0.0.)
 
+----
+
+* Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma. Also: anapanassati / anapanasati / anapana.
+
 #### Bugs
 
 * HTML code show in text panel 
@@ -73,7 +77,6 @@ The backlog documents items not committed to any release. Backlog items are prio
 * Expand SN12.23
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
 * Search history. 
-* Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma. Also: anapanassati / anapanasati / anapana.
 * "Take a break" / "Long read" sutta filter. 
 * Adding segmented Vinaya to SCV (as available)
 * Paste in arbitrary Buddhist text for downloading MP3's.
