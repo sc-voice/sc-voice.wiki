@@ -17,3 +17,4 @@ problems. Mispronounced homographs can only be fixed by Amazon.
 
 
 ### English other mispronunciations (Amy)
+* DN 24 #SC 1.18.20: Amy mispronounces *shameless* (quite noticeably pronouncing the “e” in the middle of the word).
