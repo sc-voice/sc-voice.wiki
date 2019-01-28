@@ -19,14 +19,15 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 #### Bugs
 
 * :heavy_check_mark: https://voice.suttacentral.net should redirect to https://voice.suttacentral.net/scv (Thanks, Blake!)
+* :heavy_check_mark: Pali/Translation speech settings are ignored for search result quotes
 
 #### Pronunciation corrections
 
 * Raveena: keeping what they’ve learned. (says "earned")
 * :heavy_check_mark: Adjust Amy's pronunciation of _Gotamī_ and _Kosala_ (like Gotama).
 * DN14 large numbers mispronounced. Search for "and one of". Amy.
-* DN17:2.5.13 Reading error for 8,400,000,000
-* DN18 2,400,000 not reading correctly
+* :heavy_check_mark: DN17:2.5.13 Reading error for 8,400,000,000
+* :heavy_check_mark: DN18 2,400,000 not reading correctly
 * :heavy_check_mark: DN18 it appears “Vessavaṇa” read incorrectly.
 * :heavy_check_mark: DN 20.8.1 Amy says "Vettamittā" instead of “Vessamittā”.
 ## V1.2.0 (mid/late Feb 2019) - TBD
@@ -50,6 +51,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * HTML code show in text panel 
 	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en). The same in SN 3.21 section 2 segment 5. AN 4.163 section 2 segment 3 (list tags, EN).
 	* SN 22.59 section 2 segment 45 (English).
+    * DN28
 * The name Sabbamitta only occurs twice in the canon.
 * Search for DA21 returns AN1.992-1151
 * Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
