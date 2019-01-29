@@ -6,7 +6,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 #### Legend
 
 | emoji | meaning |
-| +---+ | +------ |
+| :---: | :------ |
 | :heavy_check_mark: | completed |
 | :construction: | in progress |
 | :exclamation: | drop-everything-else-highest-priority |
