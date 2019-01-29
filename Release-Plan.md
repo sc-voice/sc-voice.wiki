@@ -60,6 +60,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
 * Search for paticcasamuppa finds nothing
 * Search results for DN should be sorted
+* Search results for AN10.1-50 and AN10.50-100 are wrong
 
 #### Pronunciation corrections
 
