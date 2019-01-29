@@ -1,6 +1,5 @@
-This page documents planned features for SuttaCentral Voice Assistant
-
-NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voice/releases
+This page documents planned features for `voice.suttacentral.net`.
+See also [release notes for published releases](are https://github.com/sc-karl/sc-voice/releases).
 
 | Emoji | Meaning |
 | :---: | :------ |
