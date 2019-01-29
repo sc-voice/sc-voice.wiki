@@ -2,9 +2,6 @@ This page documents planned features for SuttaCentral Voice Assistant
 
 NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voice/releases
 
-
-#### Legend
-
 | emoji | meaning |
 | :---: | :------ |
 | :heavy_check_mark: | completed |
