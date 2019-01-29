@@ -2,12 +2,16 @@ This page documents planned features for SuttaCentral Voice Assistant
 
 NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voice/releases
 
+
 #### Legend
-* :heavy_check_mark: completed
-* :construction: in progress
-* :exclamation: drop-everything-else-highest-priority
-* :x: deferred 
-* :question: not reproducible. Possibly already fixed by software or content change.
+
+| emoji | meaning |
+| +---+ | +------ |
+| :heavy_check_mark: | completed |
+| :construction: | in progress |
+| :exclamation: | drop-everything-else-highest-priority |
+| :cry: | deferred  |
+| :question: | not reproducible. Possibly already fixed by software or content change. |
 
 
 ## V1.1.2 (31 Jan 2019)
