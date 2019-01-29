@@ -2,7 +2,7 @@ This page documents planned features for SuttaCentral Voice Assistant
 
 NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voice/releases
 
-| emoji | meaning |
+| Emoji | Meaning |
 | :---: | :------ |
 | :heavy_check_mark: | completed |
 | :construction: | in progress |
