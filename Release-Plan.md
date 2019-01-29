@@ -7,6 +7,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 * :construction: in progress
 * :exclamation: drop-everything-else-highest-priority
 * :x: deferred 
+* :question: not reproducible. Possibly already fixed by software or content change.
 
 
 ## V1.1.2 (31 Jan 2019)
@@ -23,7 +24,7 @@ NOTE: Release notes for published releases are https://github.com/sc-karl/sc-voi
 
 #### Pronunciation corrections
 
-* Raveena: keeping what they’ve learned. (says "earned")
+* :question: Raveena: keeping what they’ve learned. (says "earned")
 * :heavy_check_mark: Adjust Amy's pronunciation of _Gotamī_ and _Kosala_ (like Gotama).
 * :heavy_check_mark: DN14 large numbers mispronounced. Search for "and one of". Amy.
 * :heavy_check_mark: DN17:2.5.13 Reading error for 8,400,000,000
