@@ -24,7 +24,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 
 #### Pronunciation corrections
 
-* :cry: Raveena: keeping what they’ve learned. (says "earned") *This is an AWS bug with no current resolution*
+* :cry: Raveena: keeping what they’ve learned. (says "earned") *This is an [AWS bug](https://forums.aws.amazon.com/thread.jspa?threadID=297531) with no current resolution*
 * :heavy_check_mark: Adjust Amy's pronunciation of _Gotamī_ and _Kosala_ (like Gotama).
 * :heavy_check_mark: DN14 large numbers mispronounced. Search for "and one of". Amy.
 * :heavy_check_mark: DN17:2.5.13 Reading error for 8,400,000,000
@@ -59,7 +59,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * Search for DA21 returns AN1.992-1151
 * Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
 * Search for paticcasamuppa finds nothing
-* Search results for DN1 should be sorted
+* Search results for DN should be sorted
 
 #### Pronunciation corrections
 
