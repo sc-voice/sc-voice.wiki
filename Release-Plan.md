@@ -1,5 +1,5 @@
 This page documents planned features for [voice.suttacentral.net](https://voice/suttacentral.net).
-See also [release notes for published releases](are https://github.com/sc-karl/sc-voice/releases).
+See also [release notes for published releases](https://github.com/sc-karl/sc-voice/releases).
 
 | Emoji | Meaning |
 | :---: | :------ |
