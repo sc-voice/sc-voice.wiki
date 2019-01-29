@@ -58,7 +58,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * The name Sabbamitta only occurs twice in the canon.
 * Search for DA21 returns AN1.992-1151
 * Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
-* Search for paticcasamuppa finds nothing
+* Search for paticcasamuppa finds nothing; so does search for *anathapindika*.
 * Search results for DN should be sorted
 
 #### Pronunciation corrections
