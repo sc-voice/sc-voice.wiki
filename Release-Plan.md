@@ -24,7 +24,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 
 #### Pronunciation corrections
 
-* :question: Raveena: keeping what they’ve learned. (says "earned")
+* :cry: Raveena: keeping what they’ve learned. (says "earned") *This is an AWS bug with no current resolution*
 * :heavy_check_mark: Adjust Amy's pronunciation of _Gotamī_ and _Kosala_ (like Gotama).
 * :heavy_check_mark: DN14 large numbers mispronounced. Search for "and one of". Amy.
 * :heavy_check_mark: DN17:2.5.13 Reading error for 8,400,000,000
