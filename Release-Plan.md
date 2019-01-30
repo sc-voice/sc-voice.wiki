@@ -115,7 +115,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * MN 15 section 2 segments 8 & 60 Pali: in *maṁ* the *ṁ* is pronounced as *m*.
 * MN 11 section 2 segments 117, 119, 121: Aditi mispronounces *kiṃsamudayaṃ*.
 * MN 15 section 2 in many segments between 163 and 249 occurs the word *tesaṃyeva*, and Adit omits the *ṁ* here. The same in *sabbasaṁyeva* in segments 252 & 257.
-* Amy mispronounces *Godhika* (like Gotama), for ex. in SN 4.23.
+* Amy mispronounces *Godhika* (for ex. in SN 4.23) and *Anopama* (Thig 6.5)—like Gotama.
 
 ## Research
 
