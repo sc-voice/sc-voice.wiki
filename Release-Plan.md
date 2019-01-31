@@ -30,10 +30,10 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
   * Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
   * Search for paticcasamuppa finds nothing; so does search for *anathapindika*.
   * Search results for AN10.1-50 and AN10.50-100 are wrong
-* Search results order 
+* Search results order: 
   * DN should be sorted
   * Thig/Thag funky ordering
-* Display Thig/Thag sutta IDs in Title case. 
+* Display Thig/Thag sutta IDs in title case. 
 
 #### Pronunciation corrections
 
