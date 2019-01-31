@@ -10,7 +10,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 | :question: | not reproducible. Possibly already fixed by software or content change. |
 
 
-## V1.2.0 (mid Feb 2019) - TBD
+## V1.1.4 (mid Feb 2019) - TBD
 
 #### Features
 
@@ -42,7 +42,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * Amy: Pasenadi (similar to Jeta)
 
 
-## V1.2.0 (Feb/Mar 2019) - TBD
+## V1.1.5 (Feb/Mar 2019) - TBD
 
 #### Features
 
