@@ -2,14 +2,7 @@
 
 This app has been designed for use with screen readers such as ChromeVox, however, sighted users may also find it offers a helpful tool for exploring the teachings of the Buddha. 
 
-SuttaCentral 
-Voice allows people to hear the Buddha's words through an audio reader fine tuned to the texts that preserve them. The app is a companion to 
-SuttaCentral;
-a website dedicated to making a vast ocean of Early Buddhist Texts freely available. The four main collections of Pali language discourses—about which you can find out more below—and their English translations published by 
-SuttaCentral 
-are the primary focus of 
-SuttaCentral 
-Voice.
+SuttaCentral Voice allows people to hear the Buddha's words through an audio reader fine tuned to the texts that preserve them. The app is a companion to SuttaCentral; a website dedicated to making a vast ocean of Early Buddhist Texts freely available. The four main collections of Pali language discourses—about which you can find out more below—and their English translations published by SuttaCentral are the primary focus of SuttaCentral Voice.
 
 <details>
 <summary>More information about SuttaCentral</summary>
@@ -24,29 +17,26 @@ Voice.
 
 ### Using SuttaCentral Voice
 
-To get started with SuttaCentral Voice, 
-just enter some text into the search field.
-You can enter a phrase or several keywords.
-To find a particular sutta such as MN1, just enter "mn1" in the search field.
-To find multiple suttas at once, separate the sutta references with a comma
-(for example, “an8.71
-<span aria-label="comma"> </span><span aria-hidden="true">,</span> 
-mn32
-<span aria-label="comma"> </span><span aria-hidden="true">,</span> 
-dn21”).
-If you’d like to have some suttas suggested to you click on the “Examples” button.
-You can change the reading voice and other settings via the gear icon and download individual suttas through the "Other Resources" menu on each sutta page.
+To get started with SuttaCentral Voice, just enter some text into the search field.You can enter a phrase or several keywords. To find a particular sutta such as MN1, just enter "mn1" in the search field. To find multiple suttas at once, separate the sutta references with a comma (for example, “an8.71 <span aria-label="comma"> </span><span aria-hidden="true">,</span> mn32 <span aria-label="comma"> </span><span aria-hidden="true">,</span> dn21”). If you’d like to have some suttas suggested to you click on the “Examples” button. You can change the reading voice and other settings via the gear icon and download individual suttas through the "Other Resources" menu on each sutta page.
 [(more...)](https://github.com/sc-voice/sc-voice/wiki/ToC#using-suttacentral-voice-assistant)
 
 <details>
 <summary>Navigating the texts</summary>
 
-SuttaCentral has published several rich guides to the Pali texts which can help students of the Buddha’s teaching to explore the the texts and discover their subtleties:
+You can read general introductions to the two sections of the Pali canon that record the Buddha's teaching on SuttaCentral: 
 
-* [Intro to the Discourse](https://suttacentral.net/discourses)
-* [Intro to the Vinaya](https://suttacentral.net/vinaya)
+* [Introduction to the Discourse](https://suttacentral.net/discourses)
+* [Introduction to the Vinaya (Monastic Code)](https://suttacentral.net/vinaya)
 
-The following indexes and list of terms may also help you to find what you're looking for. 
+SuttaCentral has also published rich guides to the Pali suttas that explore there details and subtleties in-depth:
+
+* [A Reader’s Guide to the Pali Suttas](https://suttacentral.net/general-guide-sujato)
+* [The Long Discourses: Dhamma as literature and compilation](https://suttacentral.net/dn-guide-sujato)
+* [The Middle Discourses: conversations on matters of deep truth](https://suttacentral.net/mn-guide-sujato)
+* [The Linked Discourses: the blueprint for Buddhist philosophy](https://suttacentral.net/sn-guide-sujato)
+* [The Numbered Discourses: things that are useful every day](https://suttacentral.net/an-guide-sujato)
+
+The following indexes and list of terms may also help you to find what you're looking for: 
 
 * [Index of Subjects](https://suttacentral.net/subjects)
 * [Index of Similes](https://suttacentral.net/similes)
