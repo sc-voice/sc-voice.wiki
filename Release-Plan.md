@@ -10,29 +10,6 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 | :question: | not reproducible. Possibly already fixed by software or content change. |
 
 
-## V1.1.2 (31 Jan 2019)
-
-#### Features
-
-* :heavy_check_mark: Update SCV to include Bhante Sujato's Thig/Thag translations (requires staging content in production)
-* :heavy_check_mark: Mid-range Singing Bell by Coemgenu
-
-#### Bugs
-
-* :heavy_check_mark: https://voice.suttacentral.net should redirect to https://voice.suttacentral.net/scv (Thanks, Blake!)
-* :heavy_check_mark: Pali/Translation speech settings are ignored for search result quotes
-
-#### Pronunciation corrections
-
-* :cry: Raveena: keeping what they’ve learned. (says "earned") *This is an [AWS bug](https://forums.aws.amazon.com/thread.jspa?threadID=297531) with no current resolution*
-* :heavy_check_mark: Adjust Amy's pronunciation of _Gotamī_ and _Kosala_ (like Gotama).
-* :heavy_check_mark: DN14 large numbers mispronounced. Search for "and one of". Amy.
-* :heavy_check_mark: DN17:2.5.13 Reading error for 8,400,000,000
-* :heavy_check_mark: DN18 2,400,000 not reading correctly
-* :heavy_check_mark: DN18 it appears “Vessavaṇa” read incorrectly.
-* :heavy_check_mark: DN 20.8.1 Amy says "Vettamittā" instead of “Vessamittā”.
-
-
 ## V1.2.0 (mid/late Feb 2019) - TBD
 
 #### Features
@@ -57,6 +34,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
     * DN28
 * The name Sabbamitta only occurs twice in the canon.
 * Search for DA21 returns AN1.992-1151
+* Search for Snp1.8 returns S​N​56.131
 * Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
 * Search for paticcasamuppa finds nothing; so does search for *anathapindika*.
 * Search results for DN should be sorted
