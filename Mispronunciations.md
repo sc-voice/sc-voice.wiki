@@ -21,6 +21,7 @@ problems. Mispronounced homographs can only be fixed by Amazon.
 
 ### English other mispronunciations (Raveena)
 
+* "keeping what they’ve learned" - says "earned". *This is an [AWS bug](https://forums.aws.amazon.com/thread.jspa?threadID=297531) with no current resolution*
 * "marriages"; ([example](http://50.18.90.151/scv/index.html?r=0.5104102643327937#/?showId=false&iVoice=2&showLang=0&search=dn1%2Fen%2Fbodhi&maxResults=5&ips=3&lang=en): DN1, Bodhi, 6/21, 61/94).
 * Hilariously, `:)` (as per: `(He recalls:) ‘Then I…` ) is read as "smile"; ([example](http://50.18.90.151/scv/index.html?r=0.5104102643327937#/?showId=false&iVoice=2&showLang=0&search=dn1%2Fen%2Fbodhi&maxResults=5&ips=3&lang=en): DN1, Bodhi, 7/21, 7/20).
 * "Almighty"; ([example](http://50.18.90.151/scv/index.html?r=0.5104102643327937#/?showId=false&iVoice=2&showLang=0&search=dn1%2Fen%2Fbodhi&maxResults=5&ips=3&lang=en): DN1, Bodhi, 8/21, 7/25).
