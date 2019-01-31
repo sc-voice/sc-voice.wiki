@@ -24,15 +24,15 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 #### Bugs
 
 * Search results erros: 
-		* Search for DA21 returns AN1.992-1151
-		* Search for Snp1.8 returns S​N​56.131
-		* Search for Kp9 finds DN34
-		* Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
-		* Search for paticcasamuppa finds nothing; so does search for *anathapindika*.
-		* Search results for AN10.1-50 and AN10.50-100 are wrong
+  * Search for DA21 returns AN1.992-1151
+  * Search for Snp1.8 returns S​N​56.131
+  * Search for Kp9 finds DN34
+  * Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
+  * Search for paticcasamuppa finds nothing; so does search for *anathapindika*.
+  * Search results for AN10.1-50 and AN10.50-100 are wrong
 * Search results order 
-		* DN should be sorted
-		* Thig/Thag funky ordering
+  * DN should be sorted
+  * Thig/Thag funky ordering
 * Display Thig/Thag sutta IDs in Title case. 
 
 #### Pronunciation corrections
