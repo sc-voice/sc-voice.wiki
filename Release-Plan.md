@@ -59,6 +59,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en). The same in SN 3.21 section 2 segment 5. AN 4.163 section 2 segment 3 (list tags, EN). DN 28.
 	* SN 22.59 section 2 segment 45 (English).
     * DN28
+    * MN22 SC27.1
 * The name Sabbamitta only occurs twice in the canon.
 
 
