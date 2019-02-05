@@ -10,62 +10,14 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 | :question: | not reproducible. Possibly already fixed by software or content change. |
 
 
-## V1.1.4 (mid Feb 2019) - TBD
+## V1.1.4 (mid Feb 2019)
 
 #### Features
 
-* Request latency (fixing delay between reading of segments)
-* SCV Admin
+* Pre-cache sutta sounds
+* SCV Admin user login 
 * Search box at previous width on lager screens (A-SC: pending solution).
 * Add translated sutta titles to search results
-
-
-#### Bugs
-
-* Search results erros: 
-  * Search for DA21 returns AN1.992-1151
-  * Search for Snp1.8 returns S​N​56.131
-  * Search for Kp9 finds DN34
-  * Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
-  * Search for paticcasamuppa finds nothing; so does search for *anathapindika*.
-  * Search results for AN10.1-50 and AN10.50-100 are wrong
-* Search results order: 
-  * DN should be sorted
-  * Thig/Thag funky ordering
-* Display Thig/Thag sutta IDs in title case. 
-
-#### Pronunciation corrections
-
-* MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body": Amy slightly lowers pitch on the second syllable of *breathing*, then speaks *in experiencing* as belonging closely together, which gives the sentence quite a different meaning. Maybe add a short pause after "in" and "out"?
-* MN 17 section 2 segment 49: "*And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...*" Amy pronounces "dot—dot—dot" at the end of the segment.
-   * The same in DN 34 section 10 segment 53 and other places in that sutta.
-   * MN 17 #SC 23.3
-* Amy: Pasenadi (similar to Jeta)
-
-
-## V1.1.5 (Feb/Mar 2019) - TBD
-
-#### Features
-
-* Adjust UI to make other resources more prominent. 
-* Pronounce translator names fully in downloads. (Add introductory section again; has disappeared after release of v1.0.0.)
-* Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma. Also: anapanassati / anapanasati / anapana.
-
-#### Bugs
-
-* HTML code show in text panel 
-	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en). The same in SN 3.21 section 2 segment 5. AN 4.163 section 2 segment 3 (list tags, EN).
-	* SN 22.59 section 2 segment 45 (English).
-    * DN28
-    * MN22 SC27.1, 27.5
-* The name Sabbamitta only occurs twice in the canon.
-
-
-#### Pronunciation corrections
-
-* Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
-* DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
-* MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
 
 
 ## Backlog
@@ -73,6 +25,9 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 The backlog documents items not committed to any release. Backlog items are prioritized in descending order within a category.
 
 #### Features
+* Adjust UI to make other resources more prominent. 
+* Pronounce translator names fully in downloads. (Add introductory section again; has disappeared after release of v1.0.0.)
+* Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma. Also: anapanassati / anapanasati / anapana.
 * Adding new Nikaya introductions. 
 * Update About/Help page. 
 * Add link to Google search for searches with no results.
@@ -88,10 +43,36 @@ The backlog documents items not committed to any release. Backlog items are prio
 
 
 #### Bugs
+
+* Search results erros: 
+  * Search for DA21 returns AN1.992-1151
+  * Search for Snp1.8 returns S​N​56.131
+  * Search for Kp9 finds DN34
+  * Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
+  * Search for paticcasamuppa finds nothing; so does search for *anathapindika*.
+  * Search results for AN10.1-50 and AN10.50-100 are wrong
+* Search results order: 
+  * DN should be sorted
+  * Thig/Thag funky ordering
+* Display Thig/Thag sutta IDs in title case. 
+* HTML code show in text panel 
+	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en). The same in SN 3.21 section 2 segment 5. AN 4.163 section 2 segment 3 (list tags, EN).
+	* SN 22.59 section 2 segment 45 (English).
+    * DN28
+    * MN22 SC27.1, 27.5
+* The name Sabbamitta only occurs twice in the canon.
 * MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
 
 #### Pronunciation corrections
 
+* MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body": Amy slightly lowers pitch on the second syllable of *breathing*, then speaks *in experiencing* as belonging closely together, which gives the sentence quite a different meaning. Maybe add a short pause after "in" and "out"?
+* MN 17 section 2 segment 49: "*And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...*" Amy pronounces "dot—dot—dot" at the end of the segment.
+   * The same in DN 34 section 10 segment 53 and other places in that sutta.
+   * MN 17 #SC 23.3
+* Amy: Pasenadi (similar to Jeta)
+* Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
+* DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
+* MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
 * *desires*, Amy. While it may be a homograph, I can't think of any instance where it should be pronounced the way it is f.i. in AN 8.53.
 * MN 18: *phassapaññattiyā* occurs repeatedly in that sutta, and Aditi omits the *a* following *ss*; the same for *papañcasaññāsaṅkhā*, the *a* following *papañc*; *uṭṭhāyāsanā*, the *a* following the *s*.
 * AN 4.192, Aditi: *manasikarotā* sounds like *mansikarotā*.
