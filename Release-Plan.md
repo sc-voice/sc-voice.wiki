@@ -10,7 +10,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 | :question: | not reproducible. Possibly already fixed by software or content change. |
 
 
-## V1.1.4 (mid Feb 2019)
+## V1.1.4 (26 Feb 2019)
 
 #### Features
 
