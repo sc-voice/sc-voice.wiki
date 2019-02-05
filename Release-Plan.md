@@ -15,9 +15,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 #### Features
 
 * Request latency (fixing delay between reading of segments)
-* Automate refresh of updated content on SCV server(s)
 * SCV Admin
-* Automate content update of sc-voices/suttas
 * Search box at previous width on lager screens (A-SC: pending solution).
 * Add translated sutta titles to search results
 
