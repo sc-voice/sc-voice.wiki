@@ -69,6 +69,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * MN 17 section 2 segment 49: "*And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...*" Amy pronounces "dot—dot—dot" at the end of the segment.
    * The same in DN 34 section 10 segment 53 and other places in that sutta.
    * MN 17 #SC 23.3
+   * MN 23 section 2 segments 65, 67, 69: "dot" is pronounced in the Pali. 
 * Amy: Pasenadi (similar to Jeta)
 * Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
 * DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
