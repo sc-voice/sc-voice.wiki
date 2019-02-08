@@ -93,6 +93,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * MN 11 section 2 segments 117, 119, 121: Aditi mispronounces *kiṃsamudayaṃ*.
 * MN 15 section 2 in many segments between 163 and 249 occurs the word *tesaṃyeva*, and Adit omits the *ṁ* here. The same in *sabbasaṁyeva* in segments 252 & 257.
 * Amy mispronounces *Godhika* (for ex. in SN 4.23) and *Anopama* (Thig 6.5)—like Gotama.
+* MN 31 SC 5.8: Amy mispronounces *We're*.
 * [Ones just for the record](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations)
 
 ## Research
