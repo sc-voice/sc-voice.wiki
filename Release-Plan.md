@@ -45,7 +45,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 #### Bugs
 
 * Search results erros: 
-  * Search for 'MN 1-50' or 'MN 1-10' returns "No suttas found".
+  * Search for 'MN 1-50' or 'MN 1-10' returns "No suttas found"; and [other problems](https://discourse.suttacentral.net/t/suttacentral-voice-v1-0-0-released/11844/341?u=sabbamitta).
   * Search for DA21 returns AN1.992-1151
   * Search for Snp1.8 returns S​N​56.131
   * Search for Kp9 finds DN34
