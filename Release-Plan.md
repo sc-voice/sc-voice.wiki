@@ -15,8 +15,8 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 #### Features
 
 * Pre-cache sutta sounds
-* SCV Admin user login 
-:cry: Search box at previous width on lager screens (A-SC: pending solution).
+* SCV Admin user login
+* :cry: Search box at previous width on lager screens (A-SC: pending solution).
 * Add translated sutta titles to search results
 
 
