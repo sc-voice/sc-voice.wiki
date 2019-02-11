@@ -17,9 +17,8 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * Pre-cache sutta sounds
 * :heavy_check_mark: SCV Admin/Translator/Editor login 
 * :heavy_check_mark: SCV change password, add user, delete user
-* Search box at previous width on lager screens (A-SC: pending solution).
+* :cry: Search box at previous width on lager screens (A-SC: pending solution).
 * :heavy_check_mark: Add translated sutta titles to search results
-
 
 ## Backlog
 
@@ -28,7 +27,6 @@ The backlog documents items not committed to any release. Backlog items are prio
 #### Features
 * Adjust UI to make other resources more prominent. 
 * Pronounce translator names fully in downloads. (Add introductory section again; has disappeared after release of v1.0.0.)
-* Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma. Also: anapanassati / anapanasati / anapana.
 * Adding new Nikaya introductions. 
 * Update About/Help page. 
 * Add link to Google search for searches with no results.
@@ -37,21 +35,25 @@ The backlog documents items not committed to any release. Backlog items are prio
 * (TBD) Download search results for multiple suttas as a multiple MP3s split by section to meet specified time limit
 * Expand SN12.23
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
+* Search improvements: Search for 'MN 1-50' or 'MN 1-10' returns "No suttas found"; and [other problems](https://discourse.suttacentral.net/t/suttacentral-voice-v1-0-0-released/11844/341?u=sabbamitta).
+* Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma. Also: anapanassati / anapanasati / anapana.
 * Search history. 
 * "Take a break" / "Long read" sutta filter. 
 * Adding segmented Vinaya to SCV (as available)
 * Paste in arbitrary Buddhist text for downloading MP3's.
+* Integrate SCV search as an SC search option
 
 
 #### Bugs
 
 * Search results erros: 
-  * Search for DA21 returns AN1.992-1151
-  * Search for Snp1.8 returns S​N​56.131
-  * Search for Kp9 finds DN34
-  * Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
-  * Search for paticcasamuppa finds nothing; so does search for *anathapindika*.
-  * Search results for AN10.1-50 and AN10.50-100 are wrong
+  * "DA21" returns AN1.992-1151
+  * "Snp1.8" returns S​N​56.131
+  * "Kp9" finds DN34
+  * "Sagathavaggasamyutta" does not show SN11.25 in Section 1 title
+  * "paticcasamuppa" finds nothing; so does search for *anathapindika*.
+  * results for "AN10.1-50" and "AN10.50-100" are wrong
+  * "majjhimanikaya1-50" (with or without capital) brings results, namely 50 times DN 34!
 * Search results order: 
   * DN should be sorted
   * Thig/Thag funky ordering
@@ -61,6 +63,8 @@ The backlog documents items not committed to any release. Backlog items are prio
 	* SN 22.59 section 2 segment 45 (English).
     * DN28
     * MN22 SC27.1, 27.5
+    * MN24 section 2 segment 128
+    * MN35 various places
 * The name Sabbamitta only occurs twice in the canon.
 * MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
 
@@ -70,6 +74,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * MN 17 section 2 segment 49: "*And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...*" Amy pronounces "dot—dot—dot" at the end of the segment.
    * The same in DN 34 section 10 segment 53 and other places in that sutta.
    * MN 17 #SC 23.3
+   * MN 23 section 2 segments 65, 67, 69: "dot" is pronounced in the Pali. 
 * Amy: Pasenadi (similar to Jeta)
 * Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
 * DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
@@ -93,6 +98,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * MN 11 section 2 segments 117, 119, 121: Aditi mispronounces *kiṃsamudayaṃ*.
 * MN 15 section 2 in many segments between 163 and 249 occurs the word *tesaṃyeva*, and Adit omits the *ṁ* here. The same in *sabbasaṁyeva* in segments 252 & 257.
 * Amy mispronounces *Godhika* (for ex. in SN 4.23) and *Anopama* (Thig 6.5)—like Gotama.
+* MN 31 SC 5.8: Amy mispronounces *We're*.
 * [Ones just for the record](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations)
 
 ## Research
