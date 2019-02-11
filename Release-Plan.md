@@ -15,9 +15,10 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 #### Features
 
 * Pre-cache sutta sounds
-* SCV Admin user login 
+* :heavy_check_mark: SCV Admin/Translator/Editor login 
+* :heavy_check_mark: SCV change password, add user, delete user
 * Search box at previous width on lager screens (A-SC: pending solution).
-* Add translated sutta titles to search results
+* :heavy_check_mark: Add translated sutta titles to search results
 
 
 ## Backlog
