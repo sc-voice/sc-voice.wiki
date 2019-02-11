@@ -46,12 +46,13 @@ The backlog documents items not committed to any release. Backlog items are prio
 #### Bugs
 
 * Search results erros: 
-  * Search for DA21 returns AN1.992-1151
-  * Search for Snp1.8 returns S​N​56.131
-  * Search for Kp9 finds DN34
-  * Search for Sagathavaggasamyutta does not show SN11.25 in Section 1 title
-  * Search for paticcasamuppa finds nothing; so does search for *anathapindika*.
-  * Search results for AN10.1-50 and AN10.50-100 are wrong
+  * "DA21" returns AN1.992-1151
+  * "Snp1.8" returns S​N​56.131
+  * "Kp9" finds DN34
+  * "Sagathavaggasamyutta" does not show SN11.25 in Section 1 title
+  * "paticcasamuppa" finds nothing; so does search for *anathapindika*.
+  * results for "AN10.1-50" and "AN10.50-100" are wrong
+  * "majjhimanikaya1-50" (with or without capital) brings results, namely 50 times DN 34!
 * Search results order: 
   * DN should be sorted
   * Thig/Thag funky ordering
