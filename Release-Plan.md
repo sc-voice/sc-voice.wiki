@@ -41,6 +41,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * "Take a break" / "Long read" sutta filter. 
 * Adding segmented Vinaya to SCV (as available)
 * Paste in arbitrary Buddhist text for downloading MP3's.
+* Integrate SCV search as an SC search option
 
 
 #### Bugs
