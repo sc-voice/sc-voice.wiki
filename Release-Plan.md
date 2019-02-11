@@ -16,7 +16,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 
 * Pre-cache sutta sounds
 * SCV Admin user login 
-* Search box at previous width on lager screens (A-SC: pending solution).
+:cry: Search box at previous width on lager screens (A-SC: pending solution).
 * Add translated sutta titles to search results
 
 
@@ -27,7 +27,6 @@ The backlog documents items not committed to any release. Backlog items are prio
 #### Features
 * Adjust UI to make other resources more prominent. 
 * Pronounce translator names fully in downloads. (Add introductory section again; has disappeared after release of v1.0.0.)
-* Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma. Also: anapanassati / anapanasati / anapana.
 * Adding new Nikaya introductions. 
 * Update About/Help page. 
 * Add link to Google search for searches with no results.
@@ -36,6 +35,8 @@ The backlog documents items not committed to any release. Backlog items are prio
 * (TBD) Download search results for multiple suttas as a multiple MP3s split by section to meet specified time limit
 * Expand SN12.23
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
+* Search improvements: Search for 'MN 1-50' or 'MN 1-10' returns "No suttas found"; and [other problems](https://discourse.suttacentral.net/t/suttacentral-voice-v1-0-0-released/11844/341?u=sabbamitta).
+* Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma. Also: anapanassati / anapanasati / anapana.
 * Search history. 
 * "Take a break" / "Long read" sutta filter. 
 * Adding segmented Vinaya to SCV (as available)
@@ -45,7 +46,6 @@ The backlog documents items not committed to any release. Backlog items are prio
 #### Bugs
 
 * Search results erros: 
-  * Search for 'MN 1-50' or 'MN 1-10' returns "No suttas found"; and [other problems](https://discourse.suttacentral.net/t/suttacentral-voice-v1-0-0-released/11844/341?u=sabbamitta).
   * Search for DA21 returns AN1.992-1151
   * Search for Snp1.8 returns S​N​56.131
   * Search for Kp9 finds DN34
