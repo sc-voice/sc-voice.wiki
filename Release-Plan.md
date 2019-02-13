@@ -43,6 +43,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * Adding segmented Vinaya to SCV (as available)
 * Paste in arbitrary Buddhist text for downloading MP3's.
 * Integrate SCV search as an SC search option
+* Converting sutta references in search: ":" = "."; "Long" = "Long Discourses" = "DN"; "Middle" = "Middle Length Discourses" = "MN"; "Linked" = "Connected Discourses" = "SN"; "Numbered" = "Numerical Discourses" = "AN".
 
 
 #### Bugs
