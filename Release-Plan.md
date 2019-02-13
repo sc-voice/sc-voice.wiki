@@ -19,6 +19,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: SCV change password, add user, delete user
 * :cry: Search box at previous width on lager screens (A-SC: pending solution).
 * :heavy_check_mark: Add translated sutta titles to search results
+* :heavy_check_mark: Sutta content update 2/13
 
 ## Backlog
 
