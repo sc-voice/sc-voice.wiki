@@ -25,7 +25,7 @@ To get started with SuttaCentral Voice, just enter some text into the search fie
 
 You can read general introductions to the two sections of the Pali canon that record the Buddha's teaching on SuttaCentral: 
 
-* [Introduction to the Discourse](https://suttacentral.net/discourses)
+* [Introduction to the Discourses](https://suttacentral.net/discourses)
 * [Introduction to the Vinaya (Monastic Code)](https://suttacentral.net/vinaya)
 
 SuttaCentral has also published rich guides to the Pali suttas that explore there details and subtleties in-depth:
