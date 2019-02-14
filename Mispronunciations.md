@@ -13,6 +13,7 @@ problems. Mispronounced homographs can only be fixed by Amazon.
 * perfumes
 * desires
 * bows
+* unaging
 
 
 ### English other mispronunciations (Amy)
