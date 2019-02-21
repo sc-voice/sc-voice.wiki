@@ -15,7 +15,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 #### Features
 
 * :cry: Pre-cache sutta sounds
-* :construction: Split sutta sound cache by Nikaya and voice
+* :new: :construction: Split sutta sound cache by Nikaya and voice
 * :heavy_check_mark: SCV Admin/Translator/Editor login 
 * :heavy_check_mark: SCV change password, add user, delete user
 * :cry: Search box at previous width on lager screens (A-SC: pending solution).
