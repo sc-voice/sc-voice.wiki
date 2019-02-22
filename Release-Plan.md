@@ -29,8 +29,9 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 
 #### Features
 
-* :grey_question: Pre-cache sutta sounds, portion to be defined by Karl
 * :construction: Enable Voice Admins to clear cache (fully or partially)
+* :new: :cookie: Incorporate S3 Cloud Storage API into cache software to simplify cloud integration
+* :grey_question: Pre-cache sutta sounds, portion to be defined by Karl
 
 
 #### Bugs: Pronunciation corrections
@@ -43,7 +44,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
    * The same in DN 34 section 10 segment 53 and other places in that sutta.
    * MN 17 #SC 23.3
    * MN 23 section 2 segments 65, 67, 69: "dot" is pronounced in the Pali. 
-* :cookie: Amy: Pasenadi (similar to Jeta)
+* :grey_question: Amy: Pasenadi (similar to Jeta)
 
 #### Bugs: Other
 * :grey_question: HTML code show in text panel 
