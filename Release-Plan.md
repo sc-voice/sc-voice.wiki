@@ -30,11 +30,22 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 #### Features
 
 * :grey_question: Pre-cache sutta sounds, portion to be defined by Karl
-* :grey_question: Enable Voice Admins to clear cache (fully or partially)
+* :construction: Enable Voice Admins to clear cache (fully or partially)
 
 
-#### Bugs
+#### Bugs: Pronunciation corrections
 
+* :cookie: Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
+* :cookie: DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
+* :cookie: MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
+* :grey_question: MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body": Amy slightly lowers pitch on the second syllable of *breathing*, then speaks *in experiencing* as belonging closely together, which gives the sentence quite a different meaning. Maybe add a short pause after "in" and "out"?
+* :grey_question: MN 17 section 2 segment 49: "*And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...*" Amy pronounces "dot—dot—dot" at the end of the segment.
+   * The same in DN 34 section 10 segment 53 and other places in that sutta.
+   * MN 17 #SC 23.3
+   * MN 23 section 2 segments 65, 67, 69: "dot" is pronounced in the Pali. 
+* :cookie: Amy: Pasenadi (similar to Jeta)
+
+#### Bugs: Other
 * :grey_question: HTML code show in text panel 
 	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en). The same in SN 3.21 section 2 segment 5. AN 4.163 section 2 segment 3 (list tags, EN).
 	* SN 22.59 section 2 segment 45 (English).
@@ -44,18 +55,6 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
     * MN35 various places
     * MN49.25.1
     * MN62.3.2
-
-#### Pronunciation corrections
-
-* :grey_question: MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body": Amy slightly lowers pitch on the second syllable of *breathing*, then speaks *in experiencing* as belonging closely together, which gives the sentence quite a different meaning. Maybe add a short pause after "in" and "out"?
-* :grey_question: MN 17 section 2 segment 49: "*And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...*" Amy pronounces "dot—dot—dot" at the end of the segment.
-   * The same in DN 34 section 10 segment 53 and other places in that sutta.
-   * MN 17 #SC 23.3
-   * MN 23 section 2 segments 65, 67, 69: "dot" is pronounced in the Pali. 
-* :grey_question: Amy: Pasenadi (similar to Jeta)
-* :grey_question: Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
-* :grey_question: DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
-* :grey_question: MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
 
 #### Research
 * Accessibility testing by Aminah, Sabbamitta, & volunteers
