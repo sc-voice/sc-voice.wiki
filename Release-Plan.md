@@ -8,7 +8,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 | :exclamation: | drop-everything-else-highest-priority |
 | :cry: | deferred  |
 | :question: | not reproducible. Possibly already fixed by software or content change. |
-| :grey_question: | needs to be confirmed by developer |
+| :grey_question: | needs to be confirmed/defined by developer |
 
 
 ## V1.1.4 (5 March 2019)
