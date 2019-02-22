@@ -30,6 +30,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 #### Features
 
 * :grey_question: Pre-cache sutta sounds, portion to be defined by Karl
+* :grey_question: Enable Voice Admins to clear cache (fully or partially)
 
 
 #### Bugs
