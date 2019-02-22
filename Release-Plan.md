@@ -66,6 +66,18 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 The backlog documents items not committed to any release. Backlog items are prioritized in descending order within a category.
 
 #### Features
+
+### Long-term sustainability
+* Admins can release new versions of SCV (P1)
+* Admins can start/stop AWS SCV servers (P1)
+* Admins can designate the server used as [voice.suttacentral.net](http://voice.suttacentral.net/)(P1)
+* Developers have access to all AWS Console functions for voice.suttacentral.net(P1)
+* Developers can effectively edit all sc-voice repositories(P1)
+* Admins can handle funding of SCV (P2)
+* Translators and Editors have content privileges: edit language dictionaries, voice definitions and examples.(P2)
+* Two-factor authentication for all users (P3)
+
+### Other features
 * Adjust UI to make other resources more prominent. 
 * Pronounce translator names fully in downloads. (Add introductory section again; has disappeared after release of v1.0.0.)
 * Adding new Nikaya introductions. 
