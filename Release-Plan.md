@@ -70,6 +70,8 @@ The backlog documents items not committed to any release. Backlog items are prio
     * MN22 SC27.1, 27.5
     * MN24 section 2 segment 128
     * MN35 various places
+    * MN49.25.1
+    * MN62.3.2
 * The name Sabbamitta only occurs twice in the canon.
 * MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
 
