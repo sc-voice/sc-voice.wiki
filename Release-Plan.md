@@ -83,6 +83,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 * Paste in arbitrary Buddhist text for downloading MP3's.
 * Integrate SCV search as an SC search option
 * Converting sutta references in search: ":" = "."; "Long" = "Long Discourses" = "DN"; "Middle" = "Middle Length Discourses" = "MN"; "Linked" = "Connected Discourses" = "SN"; "Numbered" = "Numerical Discourses" = "AN".
+* Add notifications of the sort: "NOTE: Your search for “Connected Discourses 12:23” has been converted into a search for “SN12.24”, which is the SuttaCentral abbreviation 1. [Close]" and "NOTE: The terms “bodhisattva” (Sanskrit) and “bodhisatta” (Pali) are treated as synonyms in SC-Voice search."
 
 
 #### Bugs
