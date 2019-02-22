@@ -45,15 +45,15 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 
 #### Pronunciation corrections
 
-:question: * MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body": Amy slightly lowers pitch on the second syllable of *breathing*, then speaks *in experiencing* as belonging closely together, which gives the sentence quite a different meaning. Maybe add a short pause after "in" and "out"?
-:question: * MN 17 section 2 segment 49: "*And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...*" Amy pronounces "dot—dot—dot" at the end of the segment.
+* :question: MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body": Amy slightly lowers pitch on the second syllable of *breathing*, then speaks *in experiencing* as belonging closely together, which gives the sentence quite a different meaning. Maybe add a short pause after "in" and "out"?
+* :question: MN 17 section 2 segment 49: "*And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...*" Amy pronounces "dot—dot—dot" at the end of the segment.
    * The same in DN 34 section 10 segment 53 and other places in that sutta.
    * MN 17 #SC 23.3
    * MN 23 section 2 segments 65, 67, 69: "dot" is pronounced in the Pali. 
-:question: * Amy: Pasenadi (similar to Jeta)
-:question: * Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
-:question: * DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
-:question: * MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
+* :question: Amy: Pasenadi (similar to Jeta)
+* :question: Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
+* :question: DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
+* :question: MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
 
 
 ## Backlog
