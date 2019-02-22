@@ -69,7 +69,7 @@ The backlog documents items not committed to any release. Backlog items are prio
 
 ##### Long-term maintenance
 
-(The goal of long-term maintenance of SCV is satisfied when SCV becomes independent of its originator, with others being able to grow, prune or change software and content as needed with reasonable effort.)
+The goal of long-term maintenance of SCV is satisfied when SCV becomes independent of its originator, with others being able to grow, prune or change software and content as needed with reasonable effort.
 
 * Admins can release new versions of SCV (P1)
 * Admins can start/stop AWS SCV servers (P1)
