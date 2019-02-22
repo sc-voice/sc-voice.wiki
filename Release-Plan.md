@@ -57,7 +57,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :grey_question: MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
 
 #### Research
-* Accessibility testing by Aminah, Sabbamitta & volunteers
+* Accessibility testing by Aminah, Sabbamitta, & volunteers
 
 
 ## Backlog
