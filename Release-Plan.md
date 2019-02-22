@@ -73,11 +73,11 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 * Admins can release new versions of SCV (P1)
 * Admins can start/stop AWS SCV servers (P1)
-* Admins can designate the server used as [voice.suttacentral.net](http://voice.suttacentral.net/)(P1)
-* Developers have access to all AWS Console functions for voice.suttacentral.net(P1)
-* Developers can effectively edit all sc-voice repositories(P1)
+* Admins can designate the server used as [voice.suttacentral.net](http://voice.suttacentral.net/) (P1)
+* Developers have access to all AWS Console functions for voice.suttacentral.net (P1)
+* Developers can effectively edit all sc-voice repositories (P1)
 * Admins can handle funding of SCV (P2)
-* Translators and Editors have content privileges: edit language dictionaries, voice definitions and examples.(P2)
+* Translators and Editors have content privileges: edit language dictionaries, voice definitions and examples. (P2)
 * Two-factor authentication for all users (P3)
 
 ##### Other features
