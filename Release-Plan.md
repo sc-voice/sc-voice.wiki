@@ -116,6 +116,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 #### Pronunciation corrections
 
+* AN 4.163 section 2 segment 24: Aditi mispronounces the *jh* in *jhānaṃ* (like "dzh").
 * MN 18: *phassapaññattiyā* occurs repeatedly in that sutta, and Aditi omits the *a* following *ss*; the same for *papañcasaññāsaṅkhā*, the *a* following *papañc*; *uṭṭhāyāsanā*, the *a* following the *s*.
 * AN 4.192, Aditi: *manasikarotā* sounds like *mansikarotā*.
 * AN 8.6 section 2 segment 7: Aditi raises pitch at "viseso"; in segment 54 the word occurs again: here she doesn't raise pitch, but speaks a short "e" instead of a long.
@@ -123,7 +124,6 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * SN 56.11 section 2 segment 17: Aditi raises pitch at "asesavirāganirodho".
 * AN 7.1 section 1 segment 2, Pali: "_Dhanavagga_"—the "_h_" is not pronounced.
 * AN 8.6 section 2 segment 61: "_mathenti_" Aditi pronounces a long e, but it should be short (the syllable still becomes long because it ends in a consonant).
-* AN 4.163 section 2 segment 24: Aditi mispronounces the *jh* in *jhānaṃ* (like "dzh").
 * MN 10 section 7 segment 4 Pali: "_paccavekkheyya_" is mispronounced.
 * AN 5.27 section 2 segments 1, 2, 9, and 10 Pali: the *ṁ* in *Samādhiṃ* is pronounced like *m*.
 * MN 15 section 2 segments 8 & 60 Pali: in *maṁ* the *ṁ* is pronounced as *m*.
