@@ -134,6 +134,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
    * The same in DN 34 section 10 segment 53 and other places in that sutta.
    * MN 17 #SC 23.3
    * MN 23 section 2 segments 65, 67, 69: "dot" is pronounced in the Pali.
+   * MN 76 #SC 8.16
 * Amy: Pasenadi (similar to Jeta)
 * Amy mispronounces *Godhika* (for ex. in SN 4.23) and *Anopama* (Thig 6.5)—like Gotama.
 * MN 14 section 2 segments 114 and 118: Amy pronounces *Gotama* stressing the second syllable.
