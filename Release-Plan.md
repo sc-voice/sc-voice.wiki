@@ -31,8 +31,8 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 #### Features
 
 * :construction: Enable Voice Admins to clear cache (fully or partially)
-* :new: :cookie: Incorporate S3 Cloud Storage API into cache software to simplify cloud integration
-* :new: :grey_question: Documenting code for developers
+* :cookie: Documenting code for developers
+* :grey_question: Incorporate S3 Cloud Storage API into cache software to simplify cloud integration
 * :grey_question: Pre-cache sutta sounds, portion to be defined by Karl
 
 
