@@ -82,26 +82,30 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 ##### Internationalization
 * Isolate translatable user interface text into language modules. (3d)
 
-##### Other features
-* Pre-cache sutta sounds (to be divided into several portions and stretched over several releases).
-* Search box at previous width on lager screens (A-SC: pending solution).
-* Adjust UI to make other resources more prominent. 
-* Pronounce translator names fully in downloads. (Add introductory section again; has disappeared after release of v1.0.0.)
-* Adding new Nikaya introductions. 
-* Update About/Help page. 
+##### Search
 * Add link to Google search for searches with no results.
-* Offline SCV capability.
-* Mobile app. 
-* (TBD) Download search results for multiple suttas as a multiple MP3s split by section to meet specified time limit
-* Expand SN12.23
-* SHIFT-Space on Previous/Next move to previous/next sutta in search results.
 * Search improvements: Search for 'MN 1-50' or 'MN 1-10' returns "No suttas found"; and [other problems](https://discourse.suttacentral.net/t/suttacentral-voice-v1-0-0-released/11844/341?u=sabbamitta).
 * Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma. Also: anapanassati / anapanasati / anapana.
 * Converting sutta references in search: ":" = "."; "Long" = "Long Discourses" = "DN"; "Middle" = "Middle Length Discourses" = "MN"; "Linked" = "Connected Discourses" = "SN"; "Numbered" = "Numerical Discourses" = "AN".
 * Add notifications of the sort: ["NOTE: Your search for “Connected Discourses 12:23” has been converted into a search for “SN12.23”, which is the SuttaCentral abbreviation."](https://discourse.suttacentral.net/t/scv-staging/11922/298?u=sabbamitta) and ["NOTE: The terms “bodhisattva” (Sanskrit) and “bodhisatta” (Pali) are treated as synonyms in SC-Voice search."](https://discourse.suttacentral.net/t/scv-staging/11922/303?u=sabbamitta)
 * Search history. 
 * Integrate SCV search as an SC search option
-* "Take a break" / "Long read" sutta filter. 
+* "Take a break" / "Long read" sutta filter.
+
+##### User interface
+* Search box at previous width on lager screens (A-SC: pending solution).
+* Adjust UI to make other resources more prominent.
+
+##### Other
+* Pre-cache sutta sounds (to be divided into several portions and stretched over several releases).
+* Pronounce translator names fully in downloads. (Add introductory section again; has disappeared after release of v1.0.0.)
+* Adding new Nikaya introductions. 
+* Update About/Help page. 
+* Offline SCV capability.
+* Mobile app. 
+* (TBD) Download search results for multiple suttas as a multiple MP3s split by section to meet specified time limit
+* Expand SN12.23
+* SHIFT-Space on Previous/Next move to previous/next sutta in search results.
 * Adding segmented Vinaya to SCV (as available)
 * Paste in arbitrary Buddhist text for downloading MP3's.
 
