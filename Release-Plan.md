@@ -78,6 +78,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 ##### Other features
 * Pre-cache sutta sounds (to be divided into several portions and stretched over several releases).
+* Search box at previous width on lager screens (A-SC: pending solution).
 * Adjust UI to make other resources more prominent. 
 * Pronounce translator names fully in downloads. (Add introductory section again; has disappeared after release of v1.0.0.)
 * Adding new Nikaya introductions. 
