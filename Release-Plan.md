@@ -19,6 +19,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :new: :heavy_check_mark: Added Default Simple Bell by Aminah (Public Domain)
 * :new: :construction: Split sutta sound cache by Nikaya and voice
 * :new: :heavy_check_mark: Accessibility: ARIA roles and labels for Examples and Search
+* :new: :heavy_check_mark: Amending link text for Home page to suit the needs of screen reader users
 * :cry: Pre-cache sutta sounds
 * :heavy_check_mark: SCV Admin/Translator/Editor login 
 * :heavy_check_mark: SCV change password, add user, delete user
