@@ -152,6 +152,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 Once research items have matured sufficiently they/aspects of them will be converted into backlog items.
 
+* Own research with the use of screen readers
 * English-speaking accessibility tester
 * [German accessibility tester](https://discourse.suttacentral.net/t/german-sutta-test-listening-files/11412)
 * Feedback from RNIB
