@@ -76,6 +76,9 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Translators and Editors have content privileges: edit language dictionaries, voice definitions and examples. (P2)
 * Two-factor authentication for all users (P3)
 
+##### Internationalization
+* Isolate translatable user interface text into language modules.
+
 ##### Accessibility
 * Change <kbd>Examples</kbd> to <kbd>Inspire Me!</kbd> and amend functionality so that the button takes a user straight to one result from the examples list. The button should also be added beneath the search box on all pages.
 
