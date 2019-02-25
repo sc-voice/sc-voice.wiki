@@ -77,7 +77,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Two-factor authentication for all users (P3)
 
 ##### Accessibility
-* Change Examples to Inspire Me! and amend functionality so that the button takes a user straight to one result from the examples list. The button should also be added beneath the search box on all pages.
+* Change <kbd>Examples</kbd> to <kbd>Inspire Me!</kbd> and amend functionality so that the button takes a user straight to one result from the examples list. The button should also be added beneath the search box on all pages.
 
 ##### Other features
 * Pre-cache sutta sounds (to be divided into several portions and stretched over several releases).
