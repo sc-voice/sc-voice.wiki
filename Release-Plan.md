@@ -76,7 +76,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Two-factor authentication for all users (P3)
 
 ##### Other features
-* Pre-cache sutta sounds, portion to be defined by Karl
+* Pre-cache sutta sounds
 * Adjust UI to make other resources more prominent. 
 * Pronounce translator names fully in downloads. (Add introductory section again; has disappeared after release of v1.0.0.)
 * Adding new Nikaya introductions. 
