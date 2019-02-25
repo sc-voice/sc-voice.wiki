@@ -16,10 +16,11 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 
 #### Features
 
-* :new: :heavy_check_mark: Added Default Simple Bell by Aminah (Public Domain)
-* :new: :construction: Split sutta sound cache by Nikaya and voice
-* :new: :heavy_check_mark: Accessibility: ARIA roles and labels for Examples and Search
-* :new: :heavy_check_mark: Accessibility: Amend link text for Home page to suit the needs of screen reader users
+* :heavy_check_mark: Added Default Simple Bell by Aminah (Public Domain)
+* :construction: Split sutta sound cache by Nikaya and voice
+* :new: :construction: Enable Voice Admins to clear cache (fully or partially)
+* :heavy_check_mark: Accessibility: ARIA roles and labels for Examples and Search
+* :heavy_check_mark: Accessibility: Amend link text for Home page to suit the needs of screen reader users
 * :cry: Pre-cache sutta sounds
 * :heavy_check_mark: SCV Admin/Translator/Editor login 
 * :heavy_check_mark: SCV change password, add user, delete user
@@ -31,7 +32,6 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 
 #### Features
 
-* :construction: Enable Voice Admins to clear cache (fully or partially)
 * :cookie: Developer Documentation sufficient for Aminah to launch Voice on her own computer.
 * :grey_question: Incorporate S3 Cloud Storage API into cache software to simplify cloud integration
 
