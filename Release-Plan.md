@@ -21,6 +21,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :new: :construction: Enable Voice Admins to clear cache (fully or partially)
 * :heavy_check_mark: Accessibility: ARIA roles and labels for Examples and Search
 * :heavy_check_mark: Accessibility: Amend link text for Home page to suit the needs of screen reader users
+* :heavy_check_mark: Accessibility: Amend user experience for footer area.
 * :cry: Pre-cache sutta sounds
 * :heavy_check_mark: SCV Admin/Translator/Editor login 
 * :heavy_check_mark: SCV change password, add user, delete user
@@ -77,7 +78,11 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Two-factor authentication for all users (P3)
 
 ##### Accessibility
+[For Homepage:](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta)
 * Change <kbd>Examples</kbd> to <kbd>Inspire Me!</kbd> and amend functionality so that the button takes a user straight to one result from the examples list. The button should also be added beneath the search box on all pages.
+* Amend banner HTML on home page to be more screen reader friendly.
+* Add <h1> to home page to improve screen reader navigation and general user orientation.
+* Amend search area to increase ability of screen readers to orient themselves around the site (add < h2> ) and reduce redundancy.
 
 ##### Internationalization
 * Isolate translatable user interface text into language modules. (3d)
@@ -93,6 +98,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * "Take a break" / "Long read" sutta filter.
 
 ##### User interface
+* Convert “SuttaCentral Voice Assistant” to “SuttaCentral Voice”.
 * Search box at previous width on lager screens (A-SC: pending solution).
 * Adjust UI to make other resources more prominent.
 
