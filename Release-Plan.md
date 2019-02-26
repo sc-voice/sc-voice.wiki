@@ -81,7 +81,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 [For Homepage:](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta)
 * Change <kbd>Examples</kbd> to <kbd>Inspire Me!</kbd> and amend functionality so that the button takes a user straight to one result from the examples list. The button should also be added beneath the search box on all pages.
 * Amend banner HTML on home page to be more screen reader friendly.
-* Add <h1> to home page to improve screen reader navigation and general user orientation.
+* Add `<h1>` to home page to improve screen reader navigation and general user orientation.
 * Amend search area to increase ability of screen readers to orient themselves around the site (add < h2> ) and reduce redundancy.
 
 ##### Internationalization
