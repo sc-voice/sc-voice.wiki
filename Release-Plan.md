@@ -99,7 +99,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * "Take a break" / "Long read" sutta filter.
 
 ##### User interface
-* Convert “SuttaCentral Voice Assistant” to “SuttaCentral Voice” on Homepage.
+* Convert “SuttaCentral Voice Assistant” to “SuttaCentral Voice” on [Homepage](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta).
 * Search box at previous width on lager screens (A-SC: pending solution).
 * Adjust UI to make other resources more prominent.
 
