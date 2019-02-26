@@ -48,14 +48,17 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 
 #### Bugs: Other
 * :grey_question: HTML code show in text panel 
-	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en). The same in SN 3.21 section 2 segment 5. AN 4.163 section 2 segment 3 (list tags, EN).
-	* SN 22.59 section 2 segment 45 (English).
-    * DN28
-    * MN22 SC27.1, 27.5
-    * MN24 section 2 segment 128
-    * MN35 various places
-    * MN49.25.1
-    * MN62.3.2
+	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en).
+   * AN 4.163 section 2 segment 3 (list tags, EN)
+   * AN 4.6:1.3
+   * The same in SN 3.21 section 2 segment 5
+   * SN 22.59 section 2 segment 45 (English)
+   * DN28
+   * MN22 SC27.1, 27.5
+   * MN24 section 2 segment 128
+   * MN35 various places
+   * MN49.25.1
+   * MN62.3.2
 
 
 ## Backlog
