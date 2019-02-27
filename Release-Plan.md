@@ -30,7 +30,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :cry: Pre-cache sutta sounds
 * :heavy_check_mark: SCV Admin/Translator/Editor login 
 * :heavy_check_mark: SCV change password, add user, delete user
-* :cry: Search box at previous width on lager screens (A-SC: pending solution).
+* :grey_question: Search box at previous width on lager screens (A-SC: pending solution).
 * :heavy_check_mark: Add translated sutta titles to search results
 * :heavy_check_mark: Sutta content update 2/13
 
@@ -105,7 +105,6 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 ##### User interface
 * Convert “SuttaCentral Voice Assistant” to “SuttaCentral Voice” on [Homepage](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta).
-* Search box at previous width on lager screens (A-SC: pending solution).
 * Adjust UI to make other resources more prominent.
 
 ##### Other
