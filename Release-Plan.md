@@ -19,6 +19,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: Added Default Simple Bell by Aminah (Public Domain)
 * :construction: Split sutta sound cache by Nikaya and voice
 * :new: :construction: Enable Voice Admins to clear cache (fully or partially)
+* :heavy_check_mark: Convert “SuttaCentral Voice Assistant” to “SuttaCentral Voice” on [Homepage](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta).
 * :heavy_check_mark: Accessibility: ARIA roles and labels for Examples and Search
 * :heavy_check_mark: Accessibility: Amend link text for Home page to suit the needs of screen reader users
 * :heavy_check_mark: Accessibility: Amend user experience for footer area.
@@ -104,7 +105,6 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * "Take a break" / "Long read" sutta filter.
 
 ##### User interface
-* Convert “SuttaCentral Voice Assistant” to “SuttaCentral Voice” on [Homepage](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta).
 * Adjust UI to make other resources more prominent.
 
 ##### Other
