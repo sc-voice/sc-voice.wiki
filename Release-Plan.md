@@ -17,8 +17,8 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 #### Features
 
 * :heavy_check_mark: Added Default Simple Bell by Aminah (Public Domain)
-* :construction: Split sutta sound cache by Nikaya and voice
-* :new: :construction: Enable Voice Admins to clear cache (fully or partially)
+* :heavy_check_mark: Split sutta sound cache by Nikaya and voice
+* :construction: Enable Voice Admins to clear cache (fully or partially)
 * :heavy_check_mark: Convert “SuttaCentral Voice Assistant” to “SuttaCentral Voice” on [Homepage](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta).
 * :heavy_check_mark: Accessibility: ARIA roles and labels for Examples and Search
 * :heavy_check_mark: Accessibility: Amend link text for Home page to suit the needs of screen reader users
@@ -28,10 +28,9 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: Accessibility: Amend banner HTML on home page to be more screen reader friendly.
 * :heavy_check_mark: Accessibility: Add `<h1>` to home page to improve screen reader navigation and general user orientation.
 * :heavy_check_mark: Accessibility: Amend search area to increase ability of screen readers to orient themselves around the site (add < h2> ) and reduce redundancy.
-* :cry: Pre-cache sutta sounds
 * :heavy_check_mark: SCV Admin/Translator/Editor login 
 * :heavy_check_mark: SCV change password, add user, delete user
-* :grey_question: Search box at previous width on lager screens (A-SC: pending solution).
+* :heavy_check_mark: Search box at previous width on lager screens (A-SC: pending solution).
 * :heavy_check_mark: Add translated sutta titles to search results
 * :heavy_check_mark: Sutta content update 2/13
 
