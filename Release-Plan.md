@@ -12,7 +12,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 | :cookie: | confirmed by developer as doable for the release
 
 
-## V1.1.4 (5 March 2019)
+## V1.2.0 (5 March 2019)
 
 #### Features
 
@@ -34,7 +34,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: Add translated sutta titles to search results
 * :heavy_check_mark: Sutta content update 2/13
 
-## V1.1.5 (2 April 2019)
+## V1.3.0 (2 April 2019)
 
 #### Features
 
