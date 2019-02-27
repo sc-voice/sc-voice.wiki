@@ -18,7 +18,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 
 * :heavy_check_mark: Added Default Simple Bell by Aminah (Public Domain)
 * :heavy_check_mark: Split sutta sound cache by Nikaya and voice
-* :construction: Enable Voice Admins to clear cache (fully or partially)
+* :heavy_check_mark: Enable Voice Admins to clear cache (fully or partially)
 * :heavy_check_mark: Convert “SuttaCentral Voice Assistant” to “SuttaCentral Voice” on [Homepage](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta).
 * :heavy_check_mark: Accessibility: ARIA roles and labels for Examples and Search
 * :heavy_check_mark: Accessibility: Amend link text for Home page to suit the needs of screen reader users
