@@ -22,6 +22,11 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: Accessibility: ARIA roles and labels for Examples and Search
 * :heavy_check_mark: Accessibility: Amend link text for Home page to suit the needs of screen reader users
 * :heavy_check_mark: Accessibility: Amend user experience for footer area.
+* :heavy_check_mark: Accessibility: Change <kbd>Examples</kbd> to <kbd>Inspire Me!</kbd>
+* :heavy_check_mark: Accessibility: Convert question mark icon to info icon and rename to simply “About”.
+* :heavy_check_mark: Accessibility: Amend banner HTML on home page to be more screen reader friendly.
+* :heavy_check_mark: Accessibility: Add `<h1>` to home page to improve screen reader navigation and general user orientation.
+* :heavy_check_mark: Accessibility: Amend search area to increase ability of screen readers to orient themselves around the site (add < h2> ) and reduce redundancy.
 * :cry: Pre-cache sutta sounds
 * :heavy_check_mark: SCV Admin/Translator/Editor login 
 * :heavy_check_mark: SCV change password, add user, delete user
@@ -82,11 +87,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 ##### Accessibility
 [For Homepage:](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta)
-* Change <kbd>Examples</kbd> to <kbd>Inspire Me!</kbd> and amend functionality so that the button takes a user straight to one result from the examples list. The button should also be added beneath the search box on all pages.
-* Convert question mark icon to info icon and rename to simply “About”.
-* Amend banner HTML on home page to be more screen reader friendly.
-* Add `<h1>` to home page to improve screen reader navigation and general user orientation.
-* Amend search area to increase ability of screen readers to orient themselves around the site (add < h2> ) and reduce redundancy.
+* Amend functionality for <kbd>Inspire Me!</kbd> button so that the button takes a user straight to one result from the examples list. The button should also be added beneath the search box on all pages.
 
 ##### Internationalization
 * Isolate translatable user interface text into language modules. (3d)
