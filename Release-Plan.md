@@ -138,8 +138,8 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Display Thig/Thag sutta IDs in title case. 
 * The name Sabbamitta only occurs twice in the canon.
 * MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
-* Short default bell sound: Another sound is played first, and then the actual bell is only audible for a very short time (~ 1 sec).---Not always reproducible.
-* Pause button is not working sometimes---not reproducible.
+* Short default bell sound: Another sound is played first, and then the actual bell is only audible for a very short time (~ 1 sec).—Not always reproducible.
+* Pause button is not working sometimes—not reproducible.
 * Signing in needs to be done twice.
 
 #### Pronunciation corrections
