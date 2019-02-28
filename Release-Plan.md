@@ -31,7 +31,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: Accessibility: Amend search area to increase ability of screen readers to orient themselves around the site (add < h2> ) and reduce redundancy.
 * :heavy_check_mark: SCV Admin/Translator/Editor login 
 * :heavy_check_mark: SCV change password, add user, delete user
-* :heavy_check_mark: Search box at previous width on lager screens (A-SC: pending solution).
+* :heavy_check_mark: Search box at previous width on lager screens.
 * :heavy_check_mark: Add translated sutta titles to search results
 * :heavy_check_mark: Sutta content update 2/13
 
