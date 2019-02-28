@@ -89,7 +89,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Two-factor authentication for all users (P3)
 
 ##### Accessibility
-[For Homepage:](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta)
+[For Homepage](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta)
 
 ##### Internationalization
 * Isolate translatable user interface text into language modules. (3d)
