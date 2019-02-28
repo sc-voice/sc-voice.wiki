@@ -151,7 +151,6 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * MN 11 section 2 segment 29: Aditi raises pitch at "viseso".
 * SN 56.11 section 2 segment 17: Aditi raises pitch at "asesavirāganirodho".
 * AN 7.1 section 1 segment 2, Pali: "_Dhanavagga_"—the "_h_" is not pronounced.
-* AN 8.6 section 2 segment 61: "_mathenti_" Aditi pronounces a long e, but it should be short (the syllable still becomes long because it ends in a consonant).
 * MN 10 section 7 segment 4 Pali: "_paccavekkheyya_" is mispronounced.
 * AN 5.27 section 2 segments 1, 2, 9, and 10 Pali: the *ṁ* in *Samādhiṃ* is pronounced like *m*.
 * MN 15 section 2 segments 8 & 60 Pali: in *maṁ* the *ṁ* is pronounced as *m*.
