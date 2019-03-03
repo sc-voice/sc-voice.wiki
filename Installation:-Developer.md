@@ -5,3 +5,14 @@ These are the instructions for setting up a Voice developer environment.
 * Ubuntu 16.04.5 LTS (to verify Ubuntu version: `lsb_release -a`)
 * Amazon Web Services account for AWS Polly useo
 * `git` version 2.7.4 or later
+
+### Install source
+Clone the [github repository for Voice](https://github.com/sc-voice/sc-voice). 
+The HTTPS way is easiest. 
+The SSH way is simpler in the long term because it requires less typing of credentials.
+
+Example:
+```bash
+git clone git@github.com:sc-aminah/sc-voice.git
+npm install
+```
