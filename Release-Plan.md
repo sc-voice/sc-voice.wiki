@@ -12,7 +12,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 | :cookie: | confirmed by developer as doable for the release
 
 
-## V1.2.0 (5 March 2019)
+## V1.2.13 (3 March 2019)
 
 #### Features
 
