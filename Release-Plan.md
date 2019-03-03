@@ -45,7 +45,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
    * MN85.31.5
 * :grey_question: allow usernames with uppercase letters
 * :grey_question: Combine kd texts in caches.
-* :grey_question: Rename Pali caches to "mahasangiti".
+* :grey_question: Replace "sujato" by "mahasangiti" in the Pali caches.
 
 
 ## Backlog
