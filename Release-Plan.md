@@ -12,24 +12,6 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 | :cookie: | confirmed by developer as doable for the release
 
 
-## V1.2.13 (3 March 2019)
-
-#### Features
-
-* :heavy_check_mark: Added Default Simple Bell (Public Domain)
-* :heavy_check_mark: Split sutta sound cache by Nikaya and voice
-* :heavy_check_mark: Enable Voice Admins to clear cache (fully or partially)
-* :heavy_check_mark: Convert “SuttaCentral Voice Assistant” to “SuttaCentral Voice” on [Homepage](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta).
-* :heavy_check_mark: Accessibility: amend roles and ARIA attributes so that all navigation objects are recognized by screenreaders and avoid repetition of text read aloud.    
-* :heavy_check_mark: Accessibility: Change <kbd>Examples</kbd> to <kbd>Inspire Me!</kbd> and amend the button's functionality so that it takes users straight to one result from the examples list. The button should also be added beneath the search box on all pages.
-* :heavy_check_mark: Accessibility: Add `<h1>` to home page to improve screen reader navigation and general user orientation.
-* :heavy_check_mark: Convert question mark icon to info icon and rename to simply “About”.
-* :heavy_check_mark: SCV Admin/Translator/Editor login 
-* :heavy_check_mark: SCV change password, add user, delete user
-* :heavy_check_mark: Search box at previous width on lager screens.
-* :heavy_check_mark: Add translated sutta titles to search results
-* :heavy_check_mark: Sutta content update 2/13
-
 ## V1.3.0 (2 April 2019)
 
 #### Features
