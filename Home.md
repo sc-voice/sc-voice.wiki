@@ -47,5 +47,5 @@ The following indexes and list of terms may also help you to find what you're lo
 
 ### Other Information
 * [Engineering and Development](https://github.com/sc-voice/sc-voice/wiki/ToC#engineering-and-development)
-* [Feedback](https://discourse.suttacentral.net/t/suttacentral-voice-v1-0-0-released/11844)
+* [Feedback](https://discourse.suttacentral.net/tags/sc-voice)
 
