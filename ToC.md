@@ -7,7 +7,7 @@
 * [Voices](https://github.com/sc-voice/sc-voice/wiki/Voices) describes the various voices used by SuttaCentral Voice Assistant
 
 ### Engineering and Development
-* [Installation: Developer](https://github.com/sc-voice/sc-voice/wiki/Installation:-Develoeper) provides instructions on setting up Voice development environment
+* [Installation: Developer](https://github.com/sc-voice/sc-voice/wiki/Installation:-Developer) provides instructions on setting up Voice development environment
 * [Mispronunciations](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations) lists words that may be mispronounced by Amy and or Raveena
 * [Release Plan](https://github.com/sc-voice/sc-voice/wiki/Release-Plan) details upcoming release features
 * [URL Format](https://github.com/sc-voice/sc-voice/wiki/URL-Format) for external site links
