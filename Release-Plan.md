@@ -102,6 +102,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 ##### User interface
 * Adjust UI to make other resources more prominent.
 * Introduce a progress bar on results pages.
+* Integrate Nikaya structure.
 
 ##### Other
 * Pre-cache sutta sounds (to be divided into several portions and stretched over several releases).
