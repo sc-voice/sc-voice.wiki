@@ -16,19 +16,14 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 
 #### Features
 
-* :heavy_check_mark: Added Default Simple Bell by Aminah (Public Domain)
+* :heavy_check_mark: Added Default Simple Bell (Public Domain)
 * :heavy_check_mark: Split sutta sound cache by Nikaya and voice
 * :heavy_check_mark: Enable Voice Admins to clear cache (fully or partially)
 * :heavy_check_mark: Convert “SuttaCentral Voice Assistant” to “SuttaCentral Voice” on [Homepage](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta).
-* :heavy_check_mark: Accessibility: ARIA roles and labels for Examples and Search
-* :heavy_check_mark: Accessibility: Amend link text for Home page to suit the needs of screen reader users
-* :heavy_check_mark: Accessibility: Amend user experience for footer area.
-* :heavy_check_mark: Accessibility: Change <kbd>Examples</kbd> to <kbd>Inspire Me!</kbd>
-* :heavy_check_mark: Accessibility: Amend functionality for <kbd>Inspire Me!</kbd> button so that the button takes a user straight to one result from the examples list. The button should also be added beneath the search box on all pages.
-* :heavy_check_mark: Accessibility: Convert question mark icon to info icon and rename to simply “About”.
-* :heavy_check_mark: Accessibility: Amend banner HTML on home page to be more screen reader friendly.
+* :heavy_check_mark: Accessibility: amend roles and ARIA attributes so that all navigation objects are recognized by screenreaders and avoid repetition of text read aloud.    
+* :heavy_check_mark: Accessibility: Change <kbd>Examples</kbd> to <kbd>Inspire Me!</kbd> and amend the button's functionality so that it takes users straight to one result from the examples list. The button should also be added beneath the search box on all pages.
 * :heavy_check_mark: Accessibility: Add `<h1>` to home page to improve screen reader navigation and general user orientation.
-* :heavy_check_mark: Accessibility: Amend search area to increase ability of screen readers to orient themselves around the site (add < h2> ) and reduce redundancy.
+* :heavy_check_mark: Convert question mark icon to info icon and rename to simply “About”.
 * :heavy_check_mark: SCV Admin/Translator/Editor login 
 * :heavy_check_mark: SCV change password, add user, delete user
 * :heavy_check_mark: Search box at previous width on lager screens.
