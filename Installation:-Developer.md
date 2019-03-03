@@ -14,5 +14,7 @@ The SSH way is simpler in the long term because it requires less typing of crede
 Example:
 ```bash
 git clone git@github.com:sc-aminah/sc-voice.git
+cd sc-voice
 npm install
+./scripts/init.sh
 ```
