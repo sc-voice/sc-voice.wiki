@@ -40,7 +40,8 @@ aws ec2 describe-instances
 ```
 
 ### Test source
-One the software is completely installed, try running the unit tests.
+One the software is completely installed and configured, 
+the unit tests should not fail.
 
 ```bash
 npm test
