@@ -33,11 +33,11 @@ To use it, you will need to:
 
 - Install AWS Command Line Interface: `sudo apt install awscli` 
 - Set [region](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html) and output type (json recommended): `aws configure`
-- Run: `npm run build`  
+- `npm run build`  
 
 Once you have set up your Node.js credentials for AWS, you should be able to do the following to list your AWS EC2 server instances.
 
-- Run: `aws ec2 describe-instances` 
+- `aws ec2 describe-instances` 
 
 Even if you have no EC2 instances, the command should be successful and return:
 
@@ -58,11 +58,13 @@ rm -rf local/suttas
 ### Test source
 Once the software is completely installed and configured, the unit tests should complete successfully.
 
-- Run: `npm test`
+- `npm test`
 
 
 ### Launch Voice
 The following will launch Voice. Pay close attention to the HTTP port for testing:
-```bash
-npm start
-```
+- `npm start`
+
+### Develop Voice
+- `npm run dev`
+Have fun! :grinning:
