@@ -48,9 +48,12 @@ Even if you have no EC2 instances, the command should be successful and return:
 ```
 (note: if you encounter an `AWSHTTPSConnection' object has no attribute 'server_hostname'` error, see [here](https://stackoverflow.com/questions/54346551/fatal-error-awshttpsconnection-object-has-no-attribute-server-hostname) and try installing via the curl method in **`/usr/bin/aws`** not `/usr/local/bin/aws`) 
 
-### Get the suttas
+### Install sutta content
 
-- Run: `./scripts/update-latest`
+```bash
+rm -rf local/suttas
+./scripts/update-latest
+```
 
 ### Test source
 Once the software is completely installed and configured, the unit tests should complete successfully.
