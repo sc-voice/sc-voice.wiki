@@ -25,28 +25,30 @@ npm install
 The `init.sh` script you ran with the initial installation installed the 
 [AWS SDK for Javascript](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/welcome.html).
 To use it, you will need to: 
-- [Configure your AWS SDK](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/configuring-the-jssdk.html).
-   - _Set region (given below)_
+- [Configure your AWS SDK](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/configuring-the-jssdk.html) (reading the documentation in full is recommended).
+   - _Set region (given in step below)_
    - [Get your AWS credentials](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/getting-your-credentials.html) 
-   🚩 _**Clarification needed:** When create a new user in the [IAM console](https://console.aws.amazon.com/iam/home?#home) it should be specified which policy type is needed in accordance with best practice (only required privileges)_ 
+     - 🚩 **Clarification needed:** Create a new user in the [IAM console](https://console.aws.amazon.com/iam/home?#home) and attach **POLICY TYPE** _(inline with best practice; required privileges only)_ 
    - [Set your credentials in Node.js](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/setting-credentials-node.html)
 
-- Install AWS Command Line Interface: `sudo apt install awscli`
-- Set [region](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html): `aws configure`  
+- Install AWS Command Line Interface: `sudo apt install awscli` 
+- Set [region](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html) and output type (json recommended): `aws configure`
+- Run: `npm run build`  
 
-Once you have set up your Node.js credentials for AWS, 
-you should be able to do the following
-to list your AWS EC2 server instances. 
-Even if you have no EC2 instances, the command should not fail due to authentication.
+Once you have set up your Node.js credentials for AWS, you should be able to do the following to list your AWS EC2 server instances.
 
-```bash
-aws ec2 describe-instances
+- Run: `aws ec2 describe-instances` 
+
+Even if you have no EC2 instances, the command should be successful and return:
+
+```json
+{
+    "Reservations": []
+}
 ```
+(note: if you encounter an `AWSHTTPSConnection' object has no attribute 'server_hostname'` error, see [here](https://stackoverflow.com/questions/54346551/fatal-error-awshttpsconnection-object-has-no-attribute-server-hostname) and try installing via the curl method in **`/usr/bin/aws`** not `/usr/local/bin/aws`) 
 
 ### Test source
-One the software is completely installed and configured, 
-the unit tests should not fail.
+Once the software is completely installed and configured, the unit tests should complete successfully.
 
-```bash
-npm test
-```
+- Run: `npm test`
