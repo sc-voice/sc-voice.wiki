@@ -59,3 +59,10 @@ rm -rf local/suttas
 Once the software is completely installed and configured, the unit tests should complete successfully.
 
 - Run: `npm test`
+
+
+### Launch Voice
+The following will launch Voice. Pay close attention to the HTTP port for testing:
+```bash
+npm start
+```
