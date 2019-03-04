@@ -28,7 +28,7 @@ To use it, you will need to:
 - [Configure your AWS SDK](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/configuring-the-jssdk.html) (reading the documentation in full is recommended).
    - _Set region (given in step below)_
    - [Get your AWS credentials](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/getting-your-credentials.html) 
-     - 🚩 **Clarification needed:** Create a new user in the [IAM console](https://console.aws.amazon.com/iam/home?#home) and attach **POLICY TYPE** _(inline with best practice; required privileges only)_ 
+     - Create a new user in the [IAM console](https://console.aws.amazon.com/iam/home?#home) and attach the AmazonEC2FullAccess and AmazonPollyFullAccess policies. _(🚩 Review best practice)_ 
    - [Set your credentials in Node.js](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/setting-credentials-node.html)
 
 - Install AWS Command Line Interface: `sudo apt install awscli` 
@@ -47,6 +47,10 @@ Even if you have no EC2 instances, the command should be successful and return:
 }
 ```
 (note: if you encounter an `AWSHTTPSConnection' object has no attribute 'server_hostname'` error, see [here](https://stackoverflow.com/questions/54346551/fatal-error-awshttpsconnection-object-has-no-attribute-server-hostname) and try installing via the curl method in **`/usr/bin/aws`** not `/usr/local/bin/aws`) 
+
+### Get the suttas
+
+- Run: `./scripts/update-latest`
 
 ### Test source
 Once the software is completely installed and configured, the unit tests should complete successfully.
