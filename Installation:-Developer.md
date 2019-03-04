@@ -24,14 +24,15 @@ npm install
 ### Configure AWS Command-Line Interface (CLI)
 The `init.sh` script you ran with the initial installation installed the 
 [AWS SDK for Javascript](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/welcome.html).
-To use it, you will need to 
-[configure your AWS SDK](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/configuring-the-jssdk.html):
+To use it, you will need to: 
+- [Configure your AWS SDK](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/configuring-the-jssdk.html).
+   - _Set region (given below)_
+   - [Get your AWS credentials](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/getting-your-credentials.html) 
+   🚩 _**Clarification needed:** When create a new user in the [IAM console](https://console.aws.amazon.com/iam/home?#home) it should be specified which policy type is needed in accordance with best practice (only required privileges)_ 
+   - [Set your credentials in Node.js](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/setting-credentials-node.html)
 
-🚩 _**Clarification needed:** (1) AWS docs says setting `region` is required, but is not bulleted here. (2) "Getting Your Credentials" appears to be a crucial part of setting credentials, but is not bulleted here. Where the two points below _are_ bulleted, the implication is that these other points are not necessary._
-🚩 _**Clarification needed:** policy type for user group should be specified in accordance with best practice (only required priviledges)_
-
-* [Setting Credentials](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/setting-credentials.html) from your AWS account is critical. 
-* In particular, you will need to read [Setting Credentials in Node.js](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/setting-credentials-node.html)
+- Install AWS Command Line Interface: `sudo apt install awscli`
+- Set [region](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html): `aws configure`  
 
 Once you have set up your Node.js credentials for AWS, 
 you should be able to do the following
