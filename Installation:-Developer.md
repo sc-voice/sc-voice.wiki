@@ -5,7 +5,7 @@ These are the instructions for setting up a Voice developer environment.
 
 
 * Ubuntu 16.04 (Xenial Xerus), or a Linux a distribution with a Ubuntu 16.04 codebase (to verify Ubuntu version: `lsb_release -a`)
-* Amazon Web Services account for AWS Polly useo &nbsp;  🚩 _**Clarification needed:** what does "useo" mean?_
+* Amazon Web Services account for using AWS Polly 
 * `git` version 2.7.4 or later
 
 ### Install source
