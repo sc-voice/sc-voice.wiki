@@ -105,6 +105,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * SHIFT-Space on Previous/Next move to previous/next sutta in search results.
 * Adding segmented Vinaya to SCV (as available)
 * Paste in arbitrary Buddhist text for downloading MP3's.
+* How do I find/annotate a sutta I am currently studying? (https://discourse.suttacentral.net/t/provide-the-ability-to-mark-an-article-as-read/12268/9?u=sabbamitta)
 
 
 #### Bugs
