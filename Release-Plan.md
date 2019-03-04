@@ -18,6 +18,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 
 * :heavy_check_mark:  Developer Documentation sufficient for Aminah to launch Voice on her own computer.
 * :grey_question: The same code should return the same hashcodes on different machines.
+* :grey_question: Write instructions for AWS EC2 setup.
 * :grey_question: Incorporate S3 Cloud Storage API into cache software to simplify cloud integration
 
 
