@@ -9,7 +9,7 @@ These are the instructions for setting up a Voice developer environment.
 * `git` version 2.7.4 or later
 
 ### Install source
-Clone the [github repository for Voice](https://github.com/sc-voice/sc-voice). 
+Clone the [GitHub repository for Voice](https://github.com/sc-voice/sc-voice). 
 The HTTPS way is easiest. 
 The SSH way is simpler in the long term because it requires less typing of credentials.
 
@@ -27,15 +27,19 @@ The `init.sh` script you ran with the initial installation installed the
 To use it, you will need to: 
 - [Configure your AWS SDK](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/configuring-the-jssdk.html) (reading the documentation in full is recommended).
    - _Set region (given in step below)_
-   - [Get your AWS credentials](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/getting-your-credentials.html) 
-     - Create a new user in the [IAM console](https://console.aws.amazon.com/iam/home?#home) and attach the AmazonEC2FullAccess and AmazonPollyFullAccess policies. _(🚩 Review best practice)_ 
+   - [Get AWS credentials](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/getting-your-credentials.html) 
+     - Create a new user in the [IAM console](https://console.aws.amazon.com/iam/home?#home)
+     - Attach the AmazonEC2FullAccess and AmazonPollyFullAccess policies to the user (or their group). _(🚩 Review best practice)_
+     - Retrieve Access key ID and Secret access key.  
    - [Set your credentials in Node.js](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/setting-credentials-node.html)
+
+      If running on Amazon EC2 [load from AWS IAM](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/loading-node-credentials-iam.html), otherwise [load from the shared credentials file](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/loading-node-credentials-shared.html).
 
 - Install AWS Command Line Interface: `sudo apt install awscli` 
 - Set [region](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html) and output type (json recommended): `aws configure`
 - `npm run build`  
 
-Once you have set up your Node.js credentials for AWS, you should be able to do the following to list your AWS EC2 server instances.
+Once you have set up your Node.js credentials for AWS, you should be able to do the following to list your AWS EC2 server instances:
 
 - `aws ec2 describe-instances` 
 
@@ -46,7 +50,7 @@ Even if you have no EC2 instances, the command should be successful and return:
     "Reservations": []
 }
 ```
-(note: if you encounter an `AWSHTTPSConnection' object has no attribute 'server_hostname'` error, see [here](https://stackoverflow.com/questions/54346551/fatal-error-awshttpsconnection-object-has-no-attribute-server-hostname) and try installing via the curl method in **`/usr/bin/aws`** not `/usr/local/bin/aws`) 
+(Note: if you encounter an `AWSHTTPSConnection' object has no attribute 'server_hostname'` error, see [here](https://stackoverflow.com/questions/54346551/fatal-error-awshttpsconnection-object-has-no-attribute-server-hostname) and try installing via the curl method in **`/usr/bin/aws`** not `/usr/local/bin/aws`) 
 
 ### Install sutta content
 
