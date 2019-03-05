@@ -98,6 +98,9 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Introduce a progress bar on results pages.
 * Integrate Nikaya structure.
 
+##### User support
+* Update search Wiki page.
+
 ##### Other
 * Pre-cache sutta sounds (to be divided into several portions and stretched over several releases).
 * Pronounce translator names fully in downloads. (Add introductory section again; has disappeared after release of v1.0.0.)
@@ -125,7 +128,6 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
   * "majjhimanikaya1-50" (with or without capital) brings results, namely 50 times DN 34!
 * Search results order: 
   * DN should be sorted
-  * Thig/Thag funky ordering
 * Display Thig/Thag sutta IDs in title case. 
 * The name Sabbamitta only occurs twice in the canon.
 * MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
