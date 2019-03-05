@@ -69,12 +69,16 @@ Once the software is completely installed and configured, the unit tests should 
 
 - `npm start`
 
-This launches the primary web server which calls AWS. It is for working on for caching, searching suttas, TTS, etc. Note the HTTP port for testing.
+This launches the primary web server which calls AWS. It is for working on for caching, searching suttas, TTS, etc. 
+Changes made to UI files after the server starts will not be shown.
+Note the HTTP port for testing (normally it is 80).
 
 
 ### Develop Voice
 - `npm run dev`
 
 This launches the secondary web server which is only useful for developing HTML code for the browser; all the UI Vue and Vuetify stuff.
+Changes made to UI files will be shown almost instantly in the browser.
+Note the HTTP port for testing (normally it is 8080).
 
 Have fun! :grinning:
