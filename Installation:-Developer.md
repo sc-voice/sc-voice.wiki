@@ -66,10 +66,15 @@ Once the software is completely installed and configured, the unit tests should 
 
 
 ### Launch Voice
-The following will launch Voice. Pay close attention to the HTTP port for testing:
+
 - `npm start`
+
+This launches the primary web server which calls AWS. It is for working on for caching, searching suttas, TTS, etc. Note the HTTP port for testing.
+
 
 ### Develop Voice
 - `npm run dev`
+
+This launches the secondary web server which is only useful for developing HTML code for the browser; all the UI Vue and Vuetify stuff.
 
 Have fun! :grinning:
