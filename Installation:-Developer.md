@@ -9,7 +9,7 @@ These are the instructions for setting up a Voice developer environment.
 * `git` version 2.7.4 or later
 
 ### Install source
-Clone the [GitHub repository for Voice](https://github.com/sc-voice/sc-voice). 
+Fork the [sc-voice repository](https://github.com/sc-voice/sc-voice) and clone the forked repository. 
 The HTTPS way is easiest. 
 The SSH way is simpler in the long term because it requires less typing of credentials.
 
