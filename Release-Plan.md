@@ -91,6 +91,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Converting sutta references in search: ":" = "."; "Long" = "Long Discourses" = "DN"; "Middle" = "Middle Length Discourses" = "MN"; "Linked" = "Connected Discourses" = "SN"; "Numbered" = "Numerical Discourses" = "AN". Sutta names: Convert “SPACEsutta” to “SPACE*sutta”.
 * Add notifications of the sort: ["NOTE: Your search for “Connected Discourses 12:23” has been converted into a search for “SN12.23”, which is the SuttaCentral abbreviation."](https://discourse.suttacentral.net/t/scv-staging/11922/298?u=sabbamitta) and ["NOTE: The terms “bodhisattva” (Sanskrit) and “bodhisatta” (Pali) are treated as synonyms in SC-Voice search."](https://discourse.suttacentral.net/t/scv-staging/11922/303?u=sabbamitta)
 * Customizable search result filter by Nikaya.
+* Search for Nikaya abbreviation should return Nikaya collapsing list.
 * Search history. 
 * Integrate SCV search as an SC search option
 * "Take a break" / "Long read" sutta filter.
@@ -128,8 +129,6 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
   * Search for *anathapindika* finds nothing.
   * results for "AN10.1-50" and "AN10.50-100" are wrong
   * "majjhimanikaya1-50" (with or without capital) brings results, namely 50 times DN 34!
-  * Entering “dn” brings up 36 results: the DN suttas unordered, plus two SN suttas.
-  * Entering “an” brings up results from all 4 Nikayas.
 * Display Thig/Thag sutta IDs in title case. 
 * The name Sabbamitta only occurs twice in the canon.
 * MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
