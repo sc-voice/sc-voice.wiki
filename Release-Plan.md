@@ -91,7 +91,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Converting sutta references in search: ":" = "."; "Long" = "Long Discourses" = "DN"; "Middle" = "Middle Length Discourses" = "MN"; "Linked" = "Connected Discourses" = "SN"; "Numbered" = "Numerical Discourses" = "AN". Sutta names: Convert “SPACEsutta” to “SPACE*sutta”.
 * Add notifications of the sort: ["NOTE: Your search for “Connected Discourses 12:23” has been converted into a search for “SN12.23”, which is the SuttaCentral abbreviation."](https://discourse.suttacentral.net/t/scv-staging/11922/298?u=sabbamitta) and ["NOTE: The terms “bodhisattva” (Sanskrit) and “bodhisatta” (Pali) are treated as synonyms in SC-Voice search."](https://discourse.suttacentral.net/t/scv-staging/11922/303?u=sabbamitta)
 * Customizable search result filter by Nikaya.
-* Search for Nikaya abbreviation should return Nikaya collapsing list.
+* Search for Nikaya abbreviation *only* should return Nikaya collapsing list.
 * Search history. 
 * Integrate SCV search as an SC search option
 * "Take a break" / "Long read" sutta filter.
