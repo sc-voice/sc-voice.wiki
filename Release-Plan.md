@@ -134,6 +134,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Short default bell sound: Another sound is played first, and then the actual bell is only audible for a very short time (~ 1 sec).—Not always reproducible.
 * Pause button is not working sometimes—not reproducible.
 * :question: Signing in needs to be done twice.
+* unexpected cache: createplaylist_en_no-author_amy
 
 #### Pronunciation corrections
 
