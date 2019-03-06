@@ -128,6 +128,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
   * Search for *anathapindika* finds nothing.
   * results for "AN10.1-50" and "AN10.50-100" are wrong
   * "majjhimanikaya1-50" (with or without capital) brings results, namely 50 times DN 34!
+  * Entering “dn” brings up 36 results: the DN suttas unordered, plus two SN suttas.
 * Display Thig/Thag sutta IDs in title case. 
 * The name Sabbamitta only occurs twice in the canon.
 * MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
