@@ -16,7 +16,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 
 #### Features
 
-* :heavy_check_mark:  Developer Documentation sufficient for Aminah to launch Voice on her own computer.
+* :heavy_check_mark:  Developer Documentation sufficient for A-SC to launch Voice on their own computer.
 * :grey_question: Write instructions for AWS EC2 setup.
 * :grey_question: Incorporate S3 Cloud Storage API into cache software to simplify cloud integration
 
