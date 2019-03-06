@@ -31,7 +31,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :grey_question: MN 10 section 16 all segments, Pali "_Dhammānupassanābojjhaṅgapabba_": in "_bojjhaṅga_" in all its grammatical forms, "_jj_" is pronounced as "_sj_" (some exceptions though where it sounds correct).
 
 #### Bugs: Other
-* :grey_question: The same code is returning different hashcodes on different machines.
+* :heavy_check_mark: The same code is returning different hashcodes on different machines.
 * :grey_question: HTML code show in text panel 
 	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en).
    * AN 4.163 section 2 segment 3 (list tags, EN)
