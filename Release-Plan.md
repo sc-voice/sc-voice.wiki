@@ -121,7 +121,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 #### Bugs
 
-* Search results erros: 
+* Search results errors: 
   * "DA21" returns AN1.992-1151
   * "Snp1.8" returns S​N​56.131
   * "Kp9" finds DN34
