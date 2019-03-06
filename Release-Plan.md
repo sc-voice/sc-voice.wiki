@@ -23,6 +23,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 
 #### Bugs: Pronunciation corrections
 
+* :heavy_check_mark: search result quotes do not play
 * :cookie: Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
 * :cookie: DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
 * :cookie: MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
