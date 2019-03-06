@@ -32,6 +32,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :grey_question: MN 10 section 16 all segments, Pali "_Dhammānupassanābojjhaṅgapabba_": in "_bojjhaṅga_" in all its grammatical forms, "_jj_" is pronounced as "_sj_" (some exceptions though where it sounds correct).
 
 #### Bugs: Other
+* Quote icon doesn't work.
 * :heavy_check_mark: The same code is returning different hashcodes on different machines.
 * :heavy_check_mark: Search for "paticcasamuppa" finds nothing.
 * :heavy_check_mark: Search results order: DN should be sorted.
