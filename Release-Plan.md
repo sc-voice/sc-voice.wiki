@@ -33,6 +33,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 #### Bugs: Other
 * :heavy_check_mark: The same code is returning different hashcodes on different machines.
 * :heavy_check_mark: Search for "paticcasamuppa" finds nothing.
+* :heavy_check_mark: Search results order: DN should be sorted.
 * :grey_question: HTML code show in text panel 
 	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en).
    * AN 4.163 section 2 segment 3 (list tags, EN)
@@ -127,8 +128,6 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
   * Search for *anathapindika* finds nothing.
   * results for "AN10.1-50" and "AN10.50-100" are wrong
   * "majjhimanikaya1-50" (with or without capital) brings results, namely 50 times DN 34!
-* Search results order: 
-  * DN should be sorted
 * Display Thig/Thag sutta IDs in title case. 
 * The name Sabbamitta only occurs twice in the canon.
 * MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
