@@ -35,6 +35,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: The same code is returning different hashcodes on different machines.
 * :heavy_check_mark: Search for "paticcasamuppa" finds nothing.
 * :heavy_check_mark: Search results order: DN should be sorted.
+* :grey_question: unexpected cache: createplaylist_en_no-author_amy
 * :grey_question: HTML code show in text panel 
 	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en).
    * AN 4.163 section 2 segment 3 (list tags, EN)
@@ -136,7 +137,6 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Short default bell sound: Another sound is played first, and then the actual bell is only audible for a very short time (~ 1 sec).—Not always reproducible.
 * Pause button is not working sometimes—not reproducible.
 * :question: Signing in needs to be done twice.
-* unexpected cache: createplaylist_en_no-author_amy
 
 #### Pronunciation corrections
 
