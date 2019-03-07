@@ -104,7 +104,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 ##### User support
 * Update About/Help page.
-   * Thread "How do you use SC-Voice" on D&D with link to this page.
+   * Thread "How do you use SC-Voice" on D&D, linked to this page.
 * Update search Wiki page.
 
 ##### Other
