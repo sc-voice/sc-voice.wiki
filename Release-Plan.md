@@ -23,7 +23,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 
 #### Bugs: Pronunciation corrections
 
-* :cookie: Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
+* :heavy_check_mark: Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
 * :cookie: DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
 * :cookie: MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
 * :grey_question: In AN 8.6, the two words _anurujjhati_ and _paṭivirujjhati_ occur in several segments. Each time Aditi has trouble pronouncing the "_jj_" in _anurujjhati_ (sounds like "_dz_"), but does it well in _paṭivirujjhati_.
@@ -51,8 +51,8 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
    * MN100.28.5
    * Mn102.4.5
 * :grey_question: allow usernames with uppercase letters
-* :grey_question: Combine kd texts in caches.
-* :grey_question: Replace "sujato" by "mahasangiti" in the names of Pali caches:
+* :heavy_check_mark: Combine kd texts in caches.
+* :heavy_check_mark: Replace "sujato" by "mahasangiti" in the names of Pali caches:
     * an_pli_mahasangiti_aditi
     * sn_pli_mahasangiti_aditi
     * dn_pli_mahasangiti_aditi
