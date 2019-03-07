@@ -87,7 +87,6 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 ##### Search
 * Add link to Google search for searches with no results.
-* Search improvements: Search for 'MN 1-50' or 'MN 1-10' returns "No suttas found"; and [other problems](https://discourse.suttacentral.net/t/suttacentral-voice-v1-0-0-released/11844/341?u=sabbamitta).
 * Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma. Also: anapanassati / anapanasati / anapana.
 * Converting sutta references in search: ":" = "."; "Long" = "Long Discourses" = "DN"; "Middle" = "Middle Length Discourses" = "MN"; "Linked" = "Connected Discourses" = "SN"; "Numbered" = "Numerical Discourses" = "AN". Sutta names: Convert “SPACEsutta” to “SPACE*sutta”.
 * Add notifications of the sort: ["NOTE: Your search for “Connected Discourses 12:23” has been converted into a search for “SN12.23”, which is the SuttaCentral abbreviation."](https://discourse.suttacentral.net/t/scv-staging/11922/298?u=sabbamitta) and ["NOTE: The terms “bodhisattva” (Sanskrit) and “bodhisatta” (Pali) are treated as synonyms in SC-Voice search."](https://discourse.suttacentral.net/t/scv-staging/11922/303?u=sabbamitta)
@@ -122,7 +121,8 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 #### Bugs
 
-* Search results errors: 
+* Search results errors:
+  * Search for 'MN 1-50' or 'MN 1-10' returns "No suttas found"; and [other problems](https://discourse.suttacentral.net/t/suttacentral-voice-v1-0-0-released/11844/341?u=sabbamitta).
   * "DA21" returns AN1.992-1151
   * "Snp1.8" returns S​N​56.131
   * "Kp9" finds DN34
