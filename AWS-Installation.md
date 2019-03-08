@@ -98,6 +98,10 @@ Now you can finally launch your server.
 Pay attention to everything on the Launch Status page. 
 It matters!
 
+Your 12 month free usage clock starts now.
+**Be sure to shut down your instance when not in use!**
+
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-launch-status.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-launch-status.png">
 </a>
+
