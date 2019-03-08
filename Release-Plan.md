@@ -24,8 +24,12 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 #### Bugs: Pronunciation corrections
 
 * :heavy_check_mark: Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
+<<<<<<< HEAD
 * :cookie: DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right);
 * :cookie: DN 2 section 6 segment 12: Aditi *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
+=======
+* :cookie: DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
+>>>>>>> refs/remotes/origin/master
 * :cookie: MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
 * :grey_question: In AN 8.6, the two words _anurujjhati_ and _paṭivirujjhati_ occur in several segments. Each time Aditi has trouble pronouncing the "_jj_" in _anurujjhati_ (sounds like "_dz_"), but does it well in _paṭivirujjhati_.
 * :grey_question: MN 10 section 2 segments 9 ff Pali "_abhijjhādomanassaṃ_": "_jj_" is pronounced as "_dz_".
@@ -36,12 +40,16 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: The same code is returning different hashcodes on different machines.
 * :heavy_check_mark: Search for "paticcasamuppa" finds nothing.
 * :heavy_check_mark: Search results order: DN should be sorted.
+<<<<<<< HEAD
 * :heavy_check_mark: Replace "sujato" by "mahasangiti" in the names of Pali caches:
     * an_pli_mahasangiti_aditi
     * sn_pli_mahasangiti_aditi
     * dn_pli_mahasangiti_aditi
     * mn_pli_mahasangiti_aditi
     * kn_pli_mahasangiti_aditi
+=======
+* :grey_question: unexpected cache: createplaylist_en_no-author_amy
+>>>>>>> refs/remotes/origin/master
 * :grey_question: HTML code show in text panel 
 	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en).
    * AN 4.163 section 2 segment 3 (list tags, EN)
@@ -57,8 +65,21 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
    * MN85.31.5
    * MN100.28.5
    * Mn102.4.5
+   * MN109.13.2
 * :grey_question: allow usernames with uppercase letters
+<<<<<<< HEAD
 * :grey_question: Combine kd texts in caches.
+=======
+* :heavy_check_mark: Combine kd texts in caches.
+* :heavy_check_mark: Replace "sujato" by "mahasangiti" in the names of Pali caches:
+    * an_pli_mahasangiti_aditi
+    * sn_pli_mahasangiti_aditi
+    * dn_pli_mahasangiti_aditi
+    * mn_pli_mahasangiti_aditi
+    * kn_pli_mahasangiti_aditi
+
+
+>>>>>>> refs/remotes/origin/master
 
 ## Backlog
 
@@ -86,7 +107,6 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 ##### Search
 * Add link to Google search for searches with no results.
-* Search improvements: Search for 'MN 1-50' or 'MN 1-10' returns "No suttas found"; and [other problems](https://discourse.suttacentral.net/t/suttacentral-voice-v1-0-0-released/11844/341?u=sabbamitta).
 * Search synonyms. I.e., find "bodhisattva|bodhisatta" for "bodhisattva". Also: karma, dharma. Also: anapanassati / anapanasati / anapana.
 * Converting sutta references in search: ":" = "."; "Long" = "Long Discourses" = "DN"; "Middle" = "Middle Length Discourses" = "MN"; "Linked" = "Connected Discourses" = "SN"; "Numbered" = "Numerical Discourses" = "AN". Sutta names: Convert “SPACEsutta” to “SPACE*sutta”.
 * Add notifications of the sort: ["NOTE: Your search for “Connected Discourses 12:23” has been converted into a search for “SN12.23”, which is the SuttaCentral abbreviation."](https://discourse.suttacentral.net/t/scv-staging/11922/298?u=sabbamitta) and ["NOTE: The terms “bodhisattva” (Sanskrit) and “bodhisatta” (Pali) are treated as synonyms in SC-Voice search."](https://discourse.suttacentral.net/t/scv-staging/11922/303?u=sabbamitta)
@@ -103,6 +123,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 ##### User support
 * Update About/Help page.
+   * Thread "How do you use SC-Voice" on D&D, linked to this page.
 * Update search Wiki page.
 
 ##### Other
@@ -121,7 +142,8 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 #### Bugs
 
-* Search results errors: 
+* Search results errors:
+  * Search for 'MN 1-50' or 'MN 1-10' returns "No suttas found"; and [other problems](https://discourse.suttacentral.net/t/suttacentral-voice-v1-0-0-released/11844/341?u=sabbamitta).
   * "DA21" returns AN1.992-1151
   * "Snp1.8" returns S​N​56.131
   * "Kp9" finds DN34
@@ -135,7 +157,6 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Short default bell sound: Another sound is played first, and then the actual bell is only audible for a very short time (~ 1 sec).—Not always reproducible.
 * Pause button is not working sometimes—not reproducible.
 * :question: Signing in needs to be done twice.
-* unexpected cache: createplaylist_en_no-author_amy
 
 #### Pronunciation corrections
 
@@ -147,11 +168,12 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * SN 56.11 section 2 segment 17: Aditi raises pitch at "asesavirāganirodho".
 * AN 7.1 section 1 segment 2, Pali: "_Dhanavagga_"—the "_h_" is not pronounced.
 * MN 10 section 7 segment 4 Pali: "_paccavekkheyya_" is mispronounced.
-* AN 5.27 section 2 segments 1, 2, 9, and 10 Pali: the *ṁ* in *Samādhiṃ* is pronounced like *m*.
+* AN 5.27 section 2 segments 1, 2, 9, and 10 Pali: the final *ṁ* in *Samādhiṃ* is pronounced like *m*.
 * MN 15 section 2 segments 8 & 60 Pali: in *maṁ* the *ṁ* is pronounced as *m*.
 * MN 11 section 2 segments 117, 119, 121: Aditi mispronounces *kiṃsamudayaṃ*.
 * MN 15 section 2 in many segments between 163 and 249 occurs the word *tesaṃyeva*, and Adit omits the *ṁ* here. The same in *sabbasaṁyeva* in segments 252 & 257.
 * AN 4.6 Aditi omits the *v* in *veyyākaraṇaṃ* (occurs multiple times).
+* sn12.51:10.4-6 Raveena says "bedatched" instead of "detached".
 * MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body": Amy slightly lowers pitch on the second syllable of *breathing*, then speaks *in experiencing* as belonging closely together, which gives the sentence quite a different meaning. Maybe add a short pause after "in" and "out"?
 * MN 17 section 2 segment 49: "*And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...*" Amy pronounces "dot—dot—dot" at the end of the segment.
    * The same in DN 34 section 10 segment 53 and other places in that sutta.
