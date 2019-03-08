@@ -76,6 +76,15 @@ If you need to add other rules, do so now.
 
 Click Release and Launch.
 
+##### Set the Instance Name
+Click Add/Edit Tags
+
+<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-name.png">
+<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-name.png">
+</a>
+
+Click Launch.
+
 ##### Create SSH key pair
 Create and download SSH credentials (.pem) for logging in to your new T2 instance via SSH.
 
