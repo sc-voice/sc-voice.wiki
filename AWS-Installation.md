@@ -36,9 +36,9 @@ You want a Free-Tier Ubuntu 16.4 server:
 This is an important step that specifies what network access is allowed. We want to enable IPV4 and IPV6 TCP access for:
 
 * port 80 (standard HTTP port)
-* port 8080-8081 (Vue client HTTP web server for development)
 * port 443 (standart HTTPS port)
 * port 22 (standard SSH port)
+* (Optional) port 8080-8081 (Vue client HTTP web server for development)
 
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-security-groups.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-security-groups.png">
