@@ -24,8 +24,8 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 #### Bugs: Pronunciation corrections
 
 * :heavy_check_mark: Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
-* :cookie: DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right);
-* :cookie: MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
+* :heavy_check_mark: DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right);
+* :heavy_check_mark: MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
 * :cookie: DN 2 section 6 segment 12: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
 * :grey_question: In AN 8.6, the two words _anurujjhati_ and _paṭivirujjhati_ occur in several segments. Each time Aditi has trouble pronouncing the "_jj_" in _anurujjhati_ (sounds like "_dz_"), but does it well in _paṭivirujjhati_.
 * :grey_question: MN 10 section 2 segments 9 ff Pali "_abhijjhādomanassaṃ_": "_jj_" is pronounced as "_dz_".
