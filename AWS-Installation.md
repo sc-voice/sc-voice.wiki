@@ -83,6 +83,7 @@ Click Add/Edit Tags
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-name.png">
 </a>
 
+Click Save.
 Click Launch.
 
 ##### Create SSH key pair
