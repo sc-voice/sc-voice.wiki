@@ -43,3 +43,11 @@ This is an important step that specifies what network access is allowed. We want
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-security-groups.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-security-groups.png">
 </a>
+
+##### Add SSH Port to security group
+The SSH port provides super user access to your instance. As best practice, this port should only be accessible from known IP addresses. From a practical point of view, the source IP restriction may be hard to come by. You can accept the default and restrict Source IP later to your computers.
+
+
+<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ec2.png">
+<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ec2.png">
+</a>
