@@ -1,0 +1,19 @@
+This document descrdibes how to set up Voice on a new AWS EC2 server.
+
+### Prerequisites
+You will need an Amazon Web Services account, 
+which will require a credit card for any expenses that you incur.
+Be very aware of what you do with AWS. It is the candy store of temptation.
+Your credit card will be charged. 
+At best, you can restrict your usage to free services, 
+which often have time limitations.
+Monitor your usage constantly and set up appropriate notifications 
+so that you can curtail or adjust use before incurring unwanted charges.
+
+
+### Create an EC2 T2 Server
+T2 servers are the bread-and-butter starter servers. Modest in size, they are still quite capable and are normally cost-effective or even free.
+
+<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/public/img/sutta-player.png">
+<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/public/img/aws-launch-instance.png" >
+</a>

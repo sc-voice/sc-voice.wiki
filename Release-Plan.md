@@ -23,8 +23,9 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 
 #### Bugs: Pronunciation corrections
 
-* :cookie: Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
-* :cookie: DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right); same segment: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
+* :heavy_check_mark: Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
+* :cookie: DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right);
+* :cookie: DN 2 section 6 segment 12: Aditi *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
 * :cookie: MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
 * :grey_question: In AN 8.6, the two words _anurujjhati_ and _paṭivirujjhati_ occur in several segments. Each time Aditi has trouble pronouncing the "_jj_" in _anurujjhati_ (sounds like "_dz_"), but does it well in _paṭivirujjhati_.
 * :grey_question: MN 10 section 2 segments 9 ff Pali "_abhijjhādomanassaṃ_": "_jj_" is pronounced as "_dz_".
@@ -35,6 +36,12 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: The same code is returning different hashcodes on different machines.
 * :heavy_check_mark: Search for "paticcasamuppa" finds nothing.
 * :heavy_check_mark: Search results order: DN should be sorted.
+* :heavy_check_mark: Replace "sujato" by "mahasangiti" in the names of Pali caches:
+    * an_pli_mahasangiti_aditi
+    * sn_pli_mahasangiti_aditi
+    * dn_pli_mahasangiti_aditi
+    * mn_pli_mahasangiti_aditi
+    * kn_pli_mahasangiti_aditi
 * :grey_question: HTML code show in text panel 
 	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en).
    * AN 4.163 section 2 segment 3 (list tags, EN)
@@ -52,14 +59,6 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
    * Mn102.4.5
 * :grey_question: allow usernames with uppercase letters
 * :grey_question: Combine kd texts in caches.
-* :grey_question: Replace "sujato" by "mahasangiti" in the names of Pali caches:
-    * an_pli_mahasangiti_aditi
-    * sn_pli_mahasangiti_aditi
-    * dn_pli_mahasangiti_aditi
-    * mn_pli_mahasangiti_aditi
-    * kn_pli_mahasangiti_aditi
-
-
 
 ## Backlog
 
