@@ -14,6 +14,6 @@ so that you can curtail or adjust use before incurring unwanted charges.
 ### Create an EC2 T2 Server
 T2 servers are the bread-and-butter starter servers. Modest in size, they are still quite capable and are normally cost-effective or even free.
 
-<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/public/img/sutta-player.png">
-<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/public/img/aws-launch-instance.png" >
+<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-launch-instance.png">
+<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-launch-instance.png">
 </a>
