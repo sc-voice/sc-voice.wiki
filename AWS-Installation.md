@@ -14,6 +14,15 @@ so that you can curtail or adjust use before incurring unwanted charges.
 ### Create an EC2 T2 Server
 T2 servers are the bread-and-butter starter servers. Modest in size, they are still quite capable and are normally cost-effective or even free.
 
+##### Launch instance
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-launch-instance.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-launch-instance.png">
+</a>
+
+
+##### Select instance type
+You want a Free-Tier Ubuntu 16.4 server:
+
+<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ubuntu16.png">
+<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ubuntu16.png">
 </a>
