@@ -26,3 +26,8 @@ You want a Free-Tier Ubuntu 16.4 server:
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ubuntu16.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ubuntu16.png">
 </a>
+
+##### Confirm selection
+<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-t2.png">
+<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-t2.png">
+</a>
