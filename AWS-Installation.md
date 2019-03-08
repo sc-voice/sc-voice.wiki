@@ -82,3 +82,12 @@ Create and download SSH credentials (.pem) for logging in to your new T2 instanc
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-keypair.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-keypair.png">
 </a>
+
+##### Launch Instance
+Now you can finally launch your server.
+Pay attention to everything on the Launch Status page. 
+It matters!
+
+<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-launch-status.png">
+<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-launch-status.png">
+</a>
