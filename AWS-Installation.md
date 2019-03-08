@@ -54,7 +54,7 @@ Click Add Rule:
 </a>
 
 ##### Add HTTP Port to security group
-The SSH port provides super user access to your instance. As best practice, this port should only be accessible from known IP addresses. From a practical point of view, the source IP restriction may be hard to come by. You can accept the default and restrict Source IP later to your computers.
+The HTTP port provides standard HTTP browser access. Voice can be launched using HTTP or HTTPS
 
 Click Add Rule:
 
@@ -63,7 +63,7 @@ Click Add Rule:
 </a>
 
 ##### Add HTTPS Port to security group
-The SSH port provides super user access to your instance. As best practice, this port should only be accessible from known IP addresses. From a practical point of view, the source IP restriction may be hard to come by. You can accept the default and restrict Source IP later to your computers.
+The HTTPS port provides standard HTTP browser access. Voice can be launched using HTTP or HTTPS
 
 Click Add Rule:
 
