@@ -1,4 +1,4 @@
-This document descrdibes how to set up Voice on a new AWS EC2 server.
+This document describes how to set up Voice on a new AWS EC2 server.
 
 ### Prerequisites
 You will need an Amazon Web Services account, 
@@ -38,7 +38,7 @@ This is an important step that specifies what network access is allowed. We want
 * port 80 (standard HTTP port)
 * port 443 (standart HTTPS port)
 * port 22 (standard SSH port)
-* (Optional) port 8080-8081 (Vue client HTTP web server for development)
+* _**[Note: to be removed pending confirmation]** (Optional) port 8080-8081 (Vue client HTTP web server for development)_
 
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-security-groups.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-security-groups.png">
@@ -105,3 +105,6 @@ Your 12 month free usage clock starts now.
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-launch-status.png">
 </a>
 
+#### Connecting & transferring files to the Instance
+
+[AWS's documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html) for connecting and transferring to the instance is well-defined, so just follow the given steps. **However**, note you may get a permission denied error at step 4 for file transfer [_**UPDATE**_]
