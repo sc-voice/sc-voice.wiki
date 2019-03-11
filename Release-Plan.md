@@ -18,7 +18,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 
 * :heavy_check_mark:  Developer Documentation sufficient for A-SC to launch Voice on their own computer.
 * :construction: Write instructions for AWS EC2 setup.
-* :construction: Document Cloud Storage strategy
+* :heavy_check_mark: Document Cloud Storage strategy (see [here](https://github.com/sc-voice/sc-voice/wiki/Architecture:-Storage))
 
 
 #### Bugs: Pronunciation corrections
