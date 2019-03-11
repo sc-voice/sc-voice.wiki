@@ -11,7 +11,7 @@ Voice uses up a lot of disk space for caches that improve overall performance an
 Of these, the sound caches are by far the largest. Sound caches are broken out by:
 
 * Nikaya (e.g., "dn", "mn")
-* language (e.g., "pli", "eng")
+* language (e.g., "pli", "en")
 * translator/source (e.g., "sujato", "mahasangiti")
 * voice (e.g., "aditi", "amy")
 
