@@ -18,7 +18,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 
 * :heavy_check_mark:  Developer Documentation sufficient for A-SC to launch Voice on their own computer.
 * :construction: Write instructions for AWS EC2 setup.
-* :grey_question: Incorporate S3 Cloud Storage API into cache software to simplify cloud integration
+* :construction: Document Cloud Storage strategy
 
 
 #### Bugs: Pronunciation corrections
@@ -77,6 +77,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Developers have access to all AWS Console functions for voice.suttacentral.net (P1)
 * Developers can effectively edit all sc-voice repositories (P1)
 * Admins can handle funding of SCV (P2)
+* Determine costs of increasing disk storage from 4GB to 30GB (P2 @ 1d)
 * Translators and Editors have content privileges: edit language dictionaries, voice definitions and examples. (P2)
 * Two-factor authentication for all users (P3)
 
@@ -85,6 +86,8 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 ##### Internationalization
 * Isolate translatable user interface text into language modules. (3d)
+* Incorporate S3 Cloud Storage API into cache software to simplify cloud integration. This will permit (P1.5 @ 1w)
+* P2 Redirect selected caches to a cloud storage service that supports AWS S3 Storage API. (P2 @ 2w)
 
 ##### Search
 * Add link to Google search for searches with no results.
