@@ -167,10 +167,11 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
    * MN 23 section 2 segments 65, 67, 69: "dot" is pronounced in the Pali.
    * MN 76 #SC 8.16
 * Amy: Pasenadi (similar to Jeta)
-* Amy mispronounces *Godhika* (for ex. in SN 4.23) and *Anopama* (Thig 6.5)—like Gotama.
+* Amy mispronounces *Godhika* (for ex. in SN 4.23) and *Anopama* (Thig 6.5) and *Gosinga* (MN31, MN32)—like Gotama.
 * MN 14 section 2 segments 114 and 118: Amy pronounces *Gotama* stressing the second syllable.
 * *desires*, Amy. While it may be a homograph, I can't think of any instance where it should be pronounced the way it is f.i. in AN 8.53.
 * MN 31 SC 5.8: Amy mispronounces *We're*.
+* Amy mispronounces "MN", for example in MN125:16.3; MN132:3.1.
 * [Ones just for the record](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations)
 
 ## Research
