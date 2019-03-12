@@ -35,8 +35,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: The same code is returning different hashcodes on different machines.
 * :heavy_check_mark: Search for "paticcasamuppa" finds nothing.
 * :heavy_check_mark: Search results order: DN should be sorted.
-* :grey_question: unexpected cache: createplaylist_en_no-author_amy
-* :grey_question: HTML code show in text panel 
+* :heavy_check_mark: HTML code show in text panel 
 	* The html list element is shown in the text panel of [AN4.200](http://50.18.90.151/scv/index.html?r=0.8001901490597741#/?showId=false&iVoice=2&showLang=2&search=an4.200%2Fen%2Fsujato&maxResults=25&ips=3&lang=en).
    * AN 4.163 section 2 segment 3 (list tags, EN)
    * AN 4.6:1.3
@@ -52,7 +51,6 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
    * MN100.28.5
    * Mn102.4.5
    * MN109.13.2
-* :grey_question: allow usernames with uppercase letters
 * :heavy_check_mark: Combine kd texts in caches.
 * :heavy_check_mark: Replace "sujato" by "mahasangiti" in the names of Pali caches:
     * an_pli_mahasangiti_aditi
@@ -60,6 +58,8 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
     * dn_pli_mahasangiti_aditi
     * mn_pli_mahasangiti_aditi
     * kn_pli_mahasangiti_aditi
+* :grey_question: allow usernames with uppercase letters
+* :grey_question: unexpected cache: createplaylist_en_no-author_amy
 
 
 ## Backlog
