@@ -32,7 +32,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: MN 18 Adiit: *phassapaññattiyā*, omits the *a* following *ss*;
 * :heavy_check_mark: MN 18 Aditi: *papañcasaññāsaṅkhā*, omits the *a* following *papañc* 
 * :cookie: DN 2 section 6 segment 12: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
-* :grey_question: MN 18 Aditi: *uṭṭhāyāsanā*, omits the *a* following the *s* 
+* :construction: MN 18 Aditi: *uṭṭhāyāsanā*, omits the *a* following the *s* 
 
 #### Bugs: Other
 * :heavy_check_mark: Quote icon doesn't work.
