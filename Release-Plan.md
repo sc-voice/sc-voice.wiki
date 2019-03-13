@@ -29,6 +29,8 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :cookie: DN 2 section 6 segment 12: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
 * :grey_question: MN 18: *phassapaññattiyā* occurs repeatedly in that sutta, and Aditi omits the *a* following *ss*; the same for *papañcasaññāsaṅkhā*, the *a* following *papañc*; *uṭṭhāyāsanā*, the *a* following the *s*.
 * :grey_question: AN 4.192, Aditi: *manasikarotā* sounds like *mansikarotā*.
+* :grey_question: MN44:2.6 Aditi: *bhikkhuniṃ* 
+* :grey_question: MN44:2.6 Aditi: *uttariṃ*
 
 #### Bugs: Other
 * :heavy_check_mark: Quote icon doesn't work.
