@@ -26,12 +26,11 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
 * :heavy_check_mark: DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right);
 * :heavy_check_mark: MN 18 section 2 segment 31: Aditi mispronounces the first *e* in *esevanto*.
-* :heavy_check_mark: Aditi mispronounces *bhikkhuniṁ* and *uttariṁ*.
 * :cookie: DN 2 section 6 segment 12: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
 * :grey_question: MN 18: *phassapaññattiyā* occurs repeatedly in that sutta, and Aditi omits the *a* following *ss*; the same for *papañcasaññāsaṅkhā*, the *a* following *papañc*; *uṭṭhāyāsanā*, the *a* following the *s*.
 * :grey_question: AN 4.192, Aditi: *manasikarotā* sounds like *mansikarotā*.
-* :grey_question: MN44:2.6 Aditi: *bhikkhuniṃ* 
-* :grey_question: MN44:2.6 Aditi: *uttariṃ*
+* :heavy_check_mark: MN44:2.6 Aditi: *bhikkhuniṃ* 
+* :heavy_check_mark: MN44:2.6 Aditi: *uttariṃ*
 
 #### Bugs: Other
 * :heavy_check_mark: Quote icon doesn't work.
