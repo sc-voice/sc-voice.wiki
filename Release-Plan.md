@@ -146,7 +146,6 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Adding segmented Vinaya to SCV (as available)
 * Paste in arbitrary Buddhist text for downloading MP3's.
 * How do I find/annotate a sutta I am currently studying? (https://discourse.suttacentral.net/t/provide-the-ability-to-mark-an-article-as-read/12268/9?u=sabbamitta)
-* Enable uppercase usernames.
 
 
 #### Bugs
@@ -165,6 +164,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
 * Short default bell sound: Another sound is played first, and then the actual bell is only audible for a very short time (~ 1 sec).—Not always reproducible.
 * Pause button is not working sometimes—not reproducible.
+* Enable uppercase usernames.
 
 #### Pronunciation corrections
 
