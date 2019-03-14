@@ -175,20 +175,19 @@ on the AWS EC2 server:
 ```bash
 cd local
 gunzip voice-ssl.tar.gz
-tar -xvg voice-ssl.tar
+tar -xvf voice-ssl.tar
 ```
 
 Now install daemon and reboot.
 
 
 ```bash
+cd ../
 ./scripts/sc-voice-daemon.sh
 sudo shutdown -r now
 ```
 
-### Aminah's Documentation (Pending)
 
-[AWS's documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html) for connecting and transferring to the instance is well-defined, so just follow the given steps. **However**, note you may get a permission denied error at step 4 for file transfer [_**UPDATE**_]
 
 
 
