@@ -128,9 +128,9 @@ Connect to AWS server using `ssh` and install Voice.
 ```bash
 git clone https://github.com/sc-voice/sc-voice.git
 cd sc-voice
-./scripts/init.sh
-./scripts/install-aws.sh
-./scripts/update-latest.sh
+sudo ./scripts/init.sh
+sudo ./scripts/install-aws.sh
+sudo ./scripts/update-latest.sh
 
 ```
 
