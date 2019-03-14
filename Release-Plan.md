@@ -41,7 +41,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * MN 10 section 2 segments 9 ff Pali "_abhijjhādomanassaṃ_": "_jj_" is pronounced as "_dz_".
 * MN 10 section 16 all segments, Pali "_Dhammānupassanābojjhaṅgapabba_": in "_bojjhaṅga_" in all its grammatical forms, "_jj_" is pronounced as "_sj_" (some exceptions though where it sounds correct).
 * AN 4.163 section 2 segment 24: Aditi mispronounces the *jh* in *jhānaṃ* (like "dzh").
-* AN 8.6 section 2 segment 7: Aditi raises pitch at "viseso"; in segment 54 the word occurs again: here she doesn't raise pitch, but speaks a short "e" instead of a long.
+* :question: AN 8.6 section 2 segment 7: Aditi raises pitch at "viseso"; in segment 54 the word occurs again: here she doesn't raise pitch, but speaks a short "e" instead of a long.
 * :question: MN 11 section 2 segment 29: Aditi raises pitch at "viseso".
 * SN 56.11 section 2 segment 17: Aditi raises pitch at "asesavirāganirodho".
 * AN 7.1 section 1 segment 2, Pali: "_Dhanavagga_"—the "_h_" is not pronounced.
