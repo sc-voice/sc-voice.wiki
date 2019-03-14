@@ -35,7 +35,7 @@ To use it, you will need to:
 
       If running on Amazon EC2 [load from AWS IAM](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/loading-node-credentials-iam.html), otherwise [load from the shared credentials file](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/loading-node-credentials-shared.html).
 
-- Install AWS Command Line Interface: `sudo apt install awscli` 
+- Install AWS Command Line Interface: `./scripts/install-aws.sh`
 - Set [region](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html) and output type (json recommended): `aws configure`
 - `npm run build`  
 

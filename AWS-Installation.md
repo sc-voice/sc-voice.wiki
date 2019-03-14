@@ -93,6 +93,11 @@ Create and download SSH credentials (.pem) for logging in to your new T2 instanc
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-keypair.png">
 </a>
 
+Download and save the .pem file in your `~/.aws` folder as `aminah-ssh.pem`.
+Also change the file permissions to 400, which is only readable by user:
+
+`chmod 400 ~/.aws/aminah-ssh.pem`
+
 ##### Launch Instance
 Now you can finally launch your server.
 Pay attention to everything on the Launch Status page. 
@@ -105,6 +110,80 @@ Your 12 month free usage clock starts now.
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-launch-status.png">
 </a>
 
-#### Connecting & transferring files to the Instance
+#### Connect To Instance
+
+Connect to your instance using your previously downloaded ssh certificate:
+
+```bash
+ssh -i ~/.aws/aminah-ssh.pem ubuntu@MY_NEW_AWS_SERVER_IP
+```
+
+This should open up an ssh connection to your new AWS server.
+
+
+### Install Voice on Server
+
+Connect to AWS server using `ssh` and install Voice.
+
+```bash
+git clone https://github.com/sc-voice/sc-voice.git
+cd sc-voice
+./scripts/init.sh
+./scripts/install-aws.sh
+./scripts/update-latest.sh
+
+```
+
+Configure your AWS SDK CLI with:
+
+* credentials (id and key)
+* region (e.g., `us-west`)
+* output format (`json`)
+
+```bash
+cd sc-voice
+aws configure
+```
+
+Launch Voice in HTTP mode for port 80
+
+```bash
+npm start
+```
+
+Verify that Voice is running by using a browser to view the public IP of the
+AWS server. The HTTP port 80 Voice server is temporary. We are just using it to verify
+that Voice can run on the AWS server.
+
+After verifying that Voice functions as expected on HTTP port 80,
+we will need to shut down the HTTP port 80 server 
+
+```bash
+CTRL-D
+```
+
+With the Voice HTTP server shut down, we can now install
+the HTTPS Voice startup daemon.  First we install the SSL 
+certificates from the Voice Admin wiki into `sc-voice/local/ssl`
+on the AWS EC2 server:
+
+```bash
+cd local
+gunzip voice-ssl.tar.gz
+tar -xvg voice-ssl.tar
+```
+
+Now install daemon and reboot.
+
+
+```bash
+./scripts/sc-voice-daemon.sh
+sudo shutdown -r now
+```
+
+### Aminah's Documentation (Pending)
 
 [AWS's documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html) for connecting and transferring to the instance is well-defined, so just follow the given steps. **However**, note you may get a permission denied error at step 4 for file transfer [_**UPDATE**_]
+
+
+
