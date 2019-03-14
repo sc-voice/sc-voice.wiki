@@ -12,13 +12,14 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 | :cookie: | confirmed by developer as doable for the release
 
 
-## V1.3.0 (2 April 2019)
+## V1.3.0 (April 2019)
 
 #### Features
 
 * :heavy_check_mark:  Developer Documentation sufficient for A-SC to launch Voice on their own computer.
 * :construction: Write instructions for AWS EC2 setup.
 * :heavy_check_mark: Document Cloud Storage strategy (see [here](https://github.com/sc-voice/sc-voice/wiki/Architecture:-Storage))
+* :construction: Set up staging server, including documentation.
 
 
 #### Bugs: Pronunciation corrections
@@ -34,6 +35,23 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: MN 18 Aditi: *uṭṭhāyāsanā*, omits the *a* following the *s* 
 * :heavy_check_mark: DN 2 section 6 segment 12: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
 * :construction: Aditi: Space out long words by adding space between vowel and following consonant.
+* :construction: MN35:2.1 Aditi mispronounces *bhassappavādako*, omits the *a* between *ss* and *pp*.
+* In AN 8.6, the two words _anurujjhati_ and _paṭivirujjhati_ occur in several segments. Each time Aditi has trouble pronouncing the "_jj_" in _anurujjhati_ (sounds like "_dz_"), but does it well in _paṭivirujjhati_.
+* MN 10 section 2 segments 9 ff Pali "_abhijjhādomanassaṃ_": "_jj_" is pronounced as "_dz_".
+* MN 10 section 16 all segments, Pali "_Dhammānupassanābojjhaṅgapabba_": in "_bojjhaṅga_" in all its grammatical forms, "_jj_" is pronounced as "_sj_" (some exceptions though where it sounds correct).
+* AN 4.163 section 2 segment 24: Aditi mispronounces the *jh* in *jhānaṃ* (like "dzh").
+* AN 8.6 section 2 segment 7: Aditi raises pitch at "viseso"; in segment 54 the word occurs again: here she doesn't raise pitch, but speaks a short "e" instead of a long.
+* MN 11 section 2 segment 29: Aditi raises pitch at "viseso".
+* SN 56.11 section 2 segment 17: Aditi raises pitch at "asesavirāganirodho".
+* AN 7.1 section 1 segment 2, Pali: "_Dhanavagga_"—the "_h_" is not pronounced.
+* MN 10 section 7 segment 4 Pali: "_paccavekkheyya_" is mispronounced.
+* AN 5.27 section 2 segments 1, 2, 9, and 10 Pali: the final *ṁ* in *Samādhiṃ* is pronounced like *m*.
+* MN 15 section 2 segments 8 & 60 Pali: in *maṁ* the *ṁ* is pronounced as *m*.
+* MN 11 section 2 segments 117, 119, 121: Aditi mispronounces *kiṃsamudayaṃ*.
+* MN 15 section 2 in many segments between 163 and 249 occurs the word *tesaṃyeva*, and Adit omits the *ṁ* here. The same in *sabbasaṁyeva* in segments 252 & 257.
+* AN 4.6 Aditi omits the *v* in *veyyākaraṇaṃ* (occurs multiple times).
+* MN35:1.2 and MN35:2.2 Aditi mispronounces the *e* in *vesāliyaṃ*; MN35:5.4 *eḷakaṃ*; MN35:7.5 *Esa*
+* MN35 The ending -iṁ is mispronounced: in 2.3 *saṅghiṃ*, *gaṇiṃ*; in 3.3: *saddhiṃ*; in 3.4: *assajiṃ*; in 5.10 *pokkharaṇiṃ*; in 7.5 *aññatarasmiṃ*; in 8.3 inside of words *nisīdiṃsu*, *sammodiṃsu*, and *tenañjaliṃ*; in 10.3 *vuddhiṃ*, *virūḷhiṃ*, *pathaviṃ*
 
 #### Bugs: Other
 * :heavy_check_mark: Quote icon doesn't work.
@@ -63,7 +81,6 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
     * dn_pli_mahasangiti_aditi
     * mn_pli_mahasangiti_aditi
     * kn_pli_mahasangiti_aditi
-* :grey_question: allow usernames with uppercase letters
 * :grey_question: unexpected cache: createplaylist_en_no-author_amy
 
 
@@ -147,26 +164,10 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
 * Short default bell sound: Another sound is played first, and then the actual bell is only audible for a very short time (~ 1 sec).—Not always reproducible.
 * Pause button is not working sometimes—not reproducible.
+* Enable uppercase usernames.
 
 #### Pronunciation corrections
 
-* In AN 8.6, the two words _anurujjhati_ and _paṭivirujjhati_ occur in several segments. Each time Aditi has trouble pronouncing the "_jj_" in _anurujjhati_ (sounds like "_dz_"), but does it well in _paṭivirujjhati_.
-* MN 10 section 2 segments 9 ff Pali "_abhijjhādomanassaṃ_": "_jj_" is pronounced as "_dz_".
-* MN 10 section 16 all segments, Pali "_Dhammānupassanābojjhaṅgapabba_": in "_bojjhaṅga_" in all its grammatical forms, "_jj_" is pronounced as "_sj_" (some exceptions though where it sounds correct).
-* AN 4.163 section 2 segment 24: Aditi mispronounces the *jh* in *jhānaṃ* (like "dzh").
-* AN 8.6 section 2 segment 7: Aditi raises pitch at "viseso"; in segment 54 the word occurs again: here she doesn't raise pitch, but speaks a short "e" instead of a long.
-* MN 11 section 2 segment 29: Aditi raises pitch at "viseso".
-* SN 56.11 section 2 segment 17: Aditi raises pitch at "asesavirāganirodho".
-* AN 7.1 section 1 segment 2, Pali: "_Dhanavagga_"—the "_h_" is not pronounced.
-* MN 10 section 7 segment 4 Pali: "_paccavekkheyya_" is mispronounced.
-* AN 5.27 section 2 segments 1, 2, 9, and 10 Pali: the final *ṁ* in *Samādhiṃ* is pronounced like *m*.
-* MN 15 section 2 segments 8 & 60 Pali: in *maṁ* the *ṁ* is pronounced as *m*.
-* MN 11 section 2 segments 117, 119, 121: Aditi mispronounces *kiṃsamudayaṃ*.
-* MN 15 section 2 in many segments between 163 and 249 occurs the word *tesaṃyeva*, and Adit omits the *ṁ* here. The same in *sabbasaṁyeva* in segments 252 & 257.
-* AN 4.6 Aditi omits the *v* in *veyyākaraṇaṃ* (occurs multiple times).
-* MN35:1.2 and MN35:2.2 Aditi mispronounces the *e* in *vesāliyaṃ*; MN35:5.4 *eḷakaṃ*; MN35:7.5 *Esa*
-* MN35 The ending -iṁ is mispronounced: in 2.3 *saṅghiṃ*, *gaṇiṃ*; in 3.3: *saddhiṃ*; in 3.4: *assajiṃ*; in 5.10 *pokkharaṇiṃ*; in 7.5 *aññatarasmiṃ*; in 8.3 inside of words *nisīdiṃsu*, *sammodiṃsu*, and *tenañjaliṃ*; in 10.3 *vuddhiṃ*, *virūḷhiṃ*, *pathaviṃ*
-* MN35:2.1 Aditi mispronounces *bhassappavādako*, omits the *a* between *ss* and *pp*.
 * sn12.51:10.4-6 Raveena says "bedatched" instead of "detached".
 * MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body": Amy slightly lowers pitch on the second syllable of *breathing*, then speaks *in experiencing* as belonging closely together, which gives the sentence quite a different meaning. Maybe add a short pause after "in" and "out"?
 * MN 17 section 2 segment 49: "*And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...*" Amy pronounces "dot—dot—dot" at the end of the segment.
