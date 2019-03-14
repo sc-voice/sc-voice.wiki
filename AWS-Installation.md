@@ -130,9 +130,14 @@ git clone https://github.com/sc-voice/sc-voice.git
 cd sc-voice
 sudo ./scripts/init.sh
 sudo ./scripts/install-aws.sh
-sudo ./scripts/update-latest.sh
+sudo ./scripts/update-latest
 
 ```
+Note: 
+
+- if you get the error `/home/ubuntu/bin cannot be used for installing AWS CLI for Polly`, run `sudo apt install awscli` 
+
+- after running the `update-latest` script you will need to ssh into the instance again. 
 
 Configure your AWS SDK CLI with:
 
@@ -148,7 +153,7 @@ aws configure
 Launch Voice in HTTP mode for port 80
 
 ```bash
-npm start
+sudo npm start
 ```
 
 Verify that Voice is running by using a browser to view the public IP of the
@@ -159,7 +164,7 @@ After verifying that Voice functions as expected on HTTP port 80,
 we will need to shut down the HTTP port 80 server 
 
 ```bash
-CTRL-D
+CTRL-C
 ```
 
 With the Voice HTTP server shut down, we can now install
