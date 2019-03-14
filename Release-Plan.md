@@ -51,7 +51,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * MN 15 section 2 in many segments between 163 and 249 occurs the word *tesaṃyeva*, and Adit omits the *ṁ* here. The same in *sabbasaṁyeva* in segments 252 & 257.
 * AN 4.6 Aditi omits the *v* in *veyyākaraṇaṃ* (occurs multiple times).
 * MN35:1.2 and MN35:2.2 Aditi mispronounces the *e* in *vesāliyaṃ*; MN35:5.4 *eḷakaṃ*; MN35:7.5 *Esa*
-* MN35 The ending -iṁ is mispronounced: in 2.3 *saṅghiṃ*, *gaṇiṃ*; in 3.3: *saddhiṃ*; in 3.4: *assajiṃ*; in 5.10 *pokkharaṇiṃ*; in 7.5 *aññatarasmiṃ*; in 8.3 inside of words *nisīdiṃsu*, *sammodiṃsu*, and *tenañjaliṃ*; in 10.3 *vuddhiṃ*, *virūḷhiṃ*, *pathaviṃ*
+* :heavy_check_mark: MN35 The ending -iṁ is mispronounced: in 2.3 *saṅghiṃ*, *gaṇiṃ*; in 3.3: *saddhiṃ*; in 3.4: *assajiṃ*; in 5.10 *pokkharaṇiṃ*; in 7.5 *aññatarasmiṃ*; in 8.3 inside of words *nisīdiṃsu*, *sammodiṃsu*, and *tenañjaliṃ*; in 10.3 *vuddhiṃ*, *virūḷhiṃ*, *pathaviṃ*
 
 #### Bugs: Other
 * :heavy_check_mark: Quote icon doesn't work.
