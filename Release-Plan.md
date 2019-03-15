@@ -105,6 +105,8 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Determine costs of increasing disk storage from 4GB to 30GB (P2 @ 1d)
 * Translators and Editors have content privileges: edit language dictionaries, voice definitions and examples. (P2)
 * Transition Voice operations to a different AWS account
+   * Phase 1. Bring up Voice on an EC2 server having an Elastic IP in a different AWS Account.
+   * Phase 2. switch voice.suttacentral.net to new Elastic IP.
 * Move Voice to SC server
 * Two-factor authentication for all users (P3)
 
