@@ -104,6 +104,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Admins can handle funding of SCV (P2)
 * Determine costs of increasing disk storage from 4GB to 30GB (P2 @ 1d)
 * Translators and Editors have content privileges: edit language dictionaries, voice definitions and examples. (P2)
+* Transition Voice operations to a non-Karl AWS account
 * Move Voice to SC server
 * Two-factor authentication for all users (P3)
 
