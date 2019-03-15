@@ -187,7 +187,26 @@ cd ../
 sudo shutdown -r now
 ```
 
+### Public Static IP
+Every time an AWS EC2 server is restarted, it will be given a new public IP.
+Generally speaking, it is important to have a public static IP available at all times.
+DNS mapping requires that SuttaCentral be able to map a
+fully qualified name such as `staging.voice.suttacentral.net` to a specific static IP.
+
+Every AWS account is allowed one free Elastic IP (i.e., static public IP) that is mapped
+to an AWS EC2 **running instance**. Note that "running" is critical here.
+You will be charged for having a static IP that is not in use.
 
 
+<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-static-ip.png">
+<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-static-ip.png">
+</a>
+
+To practice Elastic IP setup, do the following:
+
+* Allocate New Address
+* Associate that address with your running EC2 instance
+* Verify that Voice is available on the new static IP
+* Delete your Elastic IP when you shut down your running EC2 instance unless it is referenced by SuttaCentral itself.
 
 
