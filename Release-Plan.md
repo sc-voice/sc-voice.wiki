@@ -167,6 +167,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
 * Short default bell sound: Another sound is played first, and then the actual bell is only audible for a very short time (~ 1 sec).—Not always reproducible.
 * Pause button is not working sometimes—not reproducible.
+* UI design "SuttaCentral Voice" looking different on different OS / browsers.
 * Enable uppercase usernames.
 
 #### Pronunciation corrections
