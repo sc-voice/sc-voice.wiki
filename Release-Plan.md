@@ -138,13 +138,14 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 ##### Other
 * Pre-cache sutta sounds (to be divided into several portions and stretched over several releases).
+* Add human voice reading by Sujato.
 * Pronounce translator names fully in downloads. (Add introductory section again; has disappeared after release of v1.0.0.)
 * Adding new Nikaya introductions.  
 * Offline SCV capability.
 * Mobile app. 
 * (TBD) Download search results for multiple suttas as a multiple MP3s split by section to meet specified time limit
 * Expand SN12.23
-* SHIFT-Space on Previous/Next move to previous/next sutta in search results.
+* SHIFT-Space on Previous/Next move to previous/next sutta in search results; easy link to previous / next sutta according to Nikaya structure.
 * Adding segmented Vinaya to SCV (as available)
 * Paste in arbitrary Buddhist text for downloading MP3's.
 * How do I find/annotate a sutta I am currently studying? (https://discourse.suttacentral.net/t/provide-the-ability-to-mark-an-article-as-read/12268/9?u=sabbamitta)
