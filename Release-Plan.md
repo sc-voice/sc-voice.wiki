@@ -114,8 +114,9 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 ##### Segmented Voice Recording
 
-* Investigate using aeneas synchronization map for suttas recorded by Bhante Sujato
-* Investigate where to store aeneas synchronization maps
+* Investigate using aeneas synchronization map for suttas recorded by Bhante Sujato (ENG)
+* Investigate where to store aeneas synchronization maps (ENG)
+* Propose new UX design to allow Bhante Sujato as a voice setting for Pali or English (UXDL)
 
 ##### Accessibility
 [For Homepage](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta)
