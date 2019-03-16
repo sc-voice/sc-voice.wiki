@@ -190,6 +190,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * *desires*, Amy. While it may be a homograph, I can't think of any instance where it should be pronounced the way it is f.i. in AN 8.53.
 * MN 31 SC 5.8: Amy mispronounces *We're*.
 * Amy mispronounces "MN", for example in MN125:16.3; MN132:3.1.
+* AN 10.60:5.3 Amy mispronounces *The* in *"The eye and sights..."*.
 * [Ones just for the record](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations)
 
 ## Research
