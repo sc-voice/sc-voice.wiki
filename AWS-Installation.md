@@ -204,9 +204,9 @@ You will be charged for having a static IP that is not in use.
 
 To practice Elastic IP setup, do the following:
 
-* Allocate New Address
+* Allocate New Address (under Network & Security > Elastic IPs)
 * Associate that address with your running EC2 instance
 * Verify that Voice is available on the new static IP
-* Delete your Elastic IP when you shut down your running EC2 instance unless it is referenced by SuttaCentral itself.
+* Delete your Elastic IP ("Release address") when you shut down your running EC2 instance unless it is referenced by SuttaCentral itself.
 
 
