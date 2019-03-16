@@ -20,6 +20,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: Write instructions for AWS EC2 setup.
 * :heavy_check_mark: Document Cloud Storage strategy (see [here](https://github.com/sc-voice/sc-voice/wiki/Architecture:-Storage))
 * :construction: Set up staging server, including documentation.
+* :heavy_check_mark: Thread "How do you use SC-Voice" on D&D, linked to About/Help page.
 
 
 #### Bugs: Pronunciation corrections
@@ -137,7 +138,6 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 ##### User support
 * Update About/Help page.
-   * Thread "How do you use SC-Voice" on D&D, linked to this page.
 * Update search Wiki page.
 
 ##### Other
