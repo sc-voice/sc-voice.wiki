@@ -112,6 +112,10 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Move Voice to SC server
 * Two-factor authentication for all users (P3)
 
+##### Segmented Voice Recording
+
+* Investigate using aeneas synchronization map for suttas recorded by Bhante Sujato
+
 ##### Accessibility
 [For Homepage](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta)
 
