@@ -118,6 +118,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Investigate where to store aeneas synchronization maps (ENG)
 * Propose new UX design to allow Bhante Sujato as a voice setting for Pali or English (UXDL)
 * UI for selecting high or low fidelity (UXDL)
+* Creating movies for YouTube from Ven. Yodha’s Dhamma Doodles with the text of the Vinaya and the sound of the Vinaya all synchronized together
 
 ##### Accessibility
 [For Homepage](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta)
