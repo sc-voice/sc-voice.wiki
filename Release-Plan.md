@@ -52,6 +52,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: MN 15 section 2 segments 8 & 60 Pali: in *maṁ* the *ṁ* is pronounced as *m*.
 * :heavy_check_mark: MN 11 section 2 segments 117, 119, 121: Aditi mispronounces *kiṃsamudayaṃ*.
 * Aditi says *Sayutta Nikaya* instead of *Saṁyutta*.
+* MN 36:10.5 Aditi mispronounces the *ṁ* in *kesamassuṃ*, says *kesamassun*.
 * MN 15 section 2 in many segments between 163 and 249 occurs the word *tesaṃyeva*, and Adit omits the *ṁ* here. The same in *sabbasaṁyeva* in segments 252 & 257; MN35:14.4 *bhagavantaṃyeva*.
 * AN 4.6 Aditi omits the *v* in *veyyākaraṇaṃ* (occurs multiple times).
 * MN35:1.2 and MN35:2.2 Aditi mispronounces the *e* in *vesāliyaṃ*; MN35:5.4 *eḷakaṃ*; MN35:7.5 *Esa*; MN35:12.4 *pasenadissa*; MN35:24.5 *vesārajjappatto*
@@ -199,6 +200,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * MN 31 SC 5.8: Amy mispronounces *We're*.
 * Amy mispronounces "MN", for example in MN125:16.3; MN132:3.1.
 * AN 10.60:5.3 Amy mispronounces *The* in *"The eye and sights..."*.
+* MN36:3.6 Amy mispronounces *compassion*, says "compas-sion".
 * [Ones just for the record](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations)
 
 ## Research
