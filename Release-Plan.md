@@ -144,6 +144,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Adjust UI to make other resources more prominent.
 * Introduce a progress bar on results pages.
 * Integrate Nikaya structure.
+* Improve time indicator.
 
 ##### User support
 * Update About/Help page.
