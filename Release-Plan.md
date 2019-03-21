@@ -37,7 +37,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: DN 2 section 6 segment 12: *satta* is mispronounced in various ways, sometimes omitting the first, sometimes the second *a*.
 * :construction: Aditi: Space out long words by adding space between vowel and following consonant.
 * :construction: MN35:2.1 Aditi mispronounces *bhassappavādako*, omits the *a* between *ss* and *pp*.
-* MN 36, 28.2 and 28.3 *pasataṃ*---although not a long word, Aditi still swallows the second *a* and says *pastaṃ*.
+* MN 36, 28.2 and 28.3 *pasataṃ*—although not a long word, Aditi still swallows the second *a* and says *pastaṃ*.
 * MN35:30.6 *dakkhiṇeyyaṃ* Aditi swallows the middle of the word.
 * :question: In AN 8.6, the two words _anurujjhati_ and _paṭivirujjhati_ occur in segments 27–30. Each time Aditi has trouble pronouncing the "_jj_" in _anurujjhati_ (sounds like "_dz_"), but does it well in _paṭivirujjhati_.
 * AN8.6:6.3 and 6.4 In *nanurujjhati* the above bug is still reproducible.
