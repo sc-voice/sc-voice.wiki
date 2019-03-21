@@ -165,12 +165,12 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 * Search results errors:
   * Search for 'MN 1-50' or 'MN 1-10' returns "No suttas found"; and [other problems](https://discourse.suttacentral.net/t/suttacentral-voice-v1-0-0-released/11844/341?u=sabbamitta).
-  * "DA21" returns AN1.992-1151
-  * "Snp1.8" returns S​N​56.131
-  * "Kp9" finds DN34
+  * :heavy_check_mark: "DA21" returns AN1.992-1151
+  * :heavy_check_mark: "Snp1.8" returns S​N​56.131
+  * :heavy_check_mark: "Kp9" finds DN34
+  * :heavy_check_mark: Search for *anathapindika* finds nothing.
+  * :heavy_check_mark: results for "AN10.1-50" and "AN10.50-100" are wrong
   * "Sagathavaggasamyutta" does not show SN11.25 in Section 1 title
-  * Search for *anathapindika* finds nothing.
-  * results for "AN10.1-50" and "AN10.50-100" are wrong
   * "majjhimanikaya1-50" (with or without capital) brings results, namely 50 times DN 34!
 * Display Thig/Thag sutta IDs in title case. 
 * The name Sabbamitta only occurs twice in the canon.
