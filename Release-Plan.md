@@ -128,6 +128,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 * Investigate using aeneas synchronization map for suttas recorded by Bhante Sujato (ENG)
 * Investigate where to store aeneas synchronization maps (ENG)
+* Investigate Michael's Wasabi account for Voice (ENG)
 * Propose new UX design to allow Bhante Sujato as a voice setting for Pali or English (UXDL)
 * UI for selecting high or low fidelity (UXDL)
 * Creating movies for YouTube from Ven. Yodha’s Dhamma Doodles with the text of the Vinaya and the sound of the Vinaya all synchronized together
@@ -137,6 +138,8 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 ##### Internationalization
 * Isolate translatable user interface text into language modules. (3d)
+
+##### Voice Modules
 * Incorporate S3 Cloud Storage API into cache software to simplify cloud integration. This will permit (P1.5 @ 1w)
 * P2 Redirect selected caches to a cloud storage service that supports AWS S3 Storage API. (P2 @ 2w)
 
@@ -189,6 +192,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Pause button is not working sometimes—not reproducible.
 * UI design "SuttaCentral Voice" looking different on different OS / browsers.
 * Enable uppercase usernames.
+* Search for sutta range such as AN10.1-50 sometimes fails with sutta not found for "bodhi"
 
 #### Pronunciation corrections
 
