@@ -183,7 +183,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 * Search results errors:
   * Search for 'MN 1-50' or 'MN 1-10' returns "No suttas found"; and [other problems](https://discourse.suttacentral.net/t/suttacentral-voice-v1-0-0-released/11844/341?u=sabbamitta).
-  * :construction: Results for "AN10.1-50" are wrong.
+  * Search for sutta range such as AN10.1-50 sometimes fails with sutta not found for "bodhi"
   * :construction: "majjhimanikaya1-50" (with or without capital) brings results, namely 50 times DN 34!
 * Display Thig/Thag sutta IDs in title case. 
 * The name Sabbamitta only occurs twice in the canon.
@@ -192,7 +192,6 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Pause button is not working sometimes—not reproducible.
 * UI design "SuttaCentral Voice" looking different on different OS / browsers.
 * Enable uppercase usernames.
-* Search for sutta range such as AN10.1-50 sometimes fails with sutta not found for "bodhi"
 
 #### Pronunciation corrections
 
