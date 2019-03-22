@@ -67,8 +67,8 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: "Kp9" finds DN34
 * :heavy_check_mark: Search for *anathapindika* finds nothing.
 * :heavy_check_mark: results for "AN10.1-50" and "AN10.50-100" are wrong
-* "Sagathavaggasamyutta" does not show SN11.25 in Section 1 title
-* "majjhimanikaya1-50" (with or without capital) brings results, namely 50 times DN 34!
+* :heavy_check_mark: "Sagathavaggasamyutta" does not show SN11.25 in Section 1 title
+* :heavy_check_mark: "majjhimanikaya1-50" (with or without capital) brings results, namely 50 times DN 34!
 
 #### Bugs: Other
 * :heavy_check_mark: Quote icon doesn't work.
