@@ -23,7 +23,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: Thread "How do you use SC-Voice" on D&D, linked to About/Help page.
 
 
-#### Bugs: :speech_balloon: Pronunciation corrections
+#### Bugs: Pronunciation corrections
 
 * :heavy_check_mark: Aditi mispronounces the *e* in *eso* (not related to any particular sutta).
 * :heavy_check_mark: DN 2 section 6 segment 12: Aditi mispronounces the *e* in *ekūnapaññāsa* (except on the first occurrence of the word she gets it right);
@@ -190,7 +190,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * UI design "SuttaCentral Voice" looking different on different OS / browsers.
 * Enable uppercase usernames.
 
-#### :speech_balloon: Pronunciation corrections
+#### Pronunciation corrections
 
 * sn12.51:10.4-6 Raveena says "bedatched" instead of "detached".
 * mn35:29.3 Amy says "It has time" instead of "It's time".
