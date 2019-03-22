@@ -66,7 +66,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: "Snp1.8" returns S​N​56.131
 * :heavy_check_mark: "Kp9" finds DN34
 * :heavy_check_mark: Search for *anathapindika* finds nothing.
-* :heavy_check_mark: results for "AN10.50-100" are wrong
+* :heavy_check_mark: Results for "AN10.50-100" are wrong
 * :heavy_check_mark: "Sagathavaggasamyutta" does not show SN11.25 in Section 1 title
 
 #### Bugs: Other
@@ -180,8 +180,8 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 * Search results errors:
   * Search for 'MN 1-50' or 'MN 1-10' returns "No suttas found"; and [other problems](https://discourse.suttacentral.net/t/suttacentral-voice-v1-0-0-released/11844/341?u=sabbamitta).
-  * :construction: Search for "AN10.1-50" brings wrong results.
-  * "majjhimanikaya1-50" (with or without capital) brings results, namely 50 times DN 34!
+  * :construction: Results for "AN10.1-50" are wrong.
+  * :construction: "majjhimanikaya1-50" (with or without capital) brings results, namely 50 times DN 34!
 * Display Thig/Thag sutta IDs in title case. 
 * The name Sabbamitta only occurs twice in the canon.
 * MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
