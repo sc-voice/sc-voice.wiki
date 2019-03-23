@@ -38,21 +38,21 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: Aditi: Space out long words by adding space between vowel and following consonant.
 * :heavy_check_mark: MN35:2.1 Aditi mispronounces *bhassappavādako*, omits the *a* between *ss* and *pp*.
 * :heavy_check_mark: MN 36, 28.2 and 28.3 *pasataṃ*—although not a long word, Aditi still swallows the second *a* and says *pastaṃ*.
-* :construction: MN35:30.6 *dakkhiṇeyyaṃ* Aditi swallows the middle of the word.
-* :question: In AN 8.6, the two words _anurujjhati_ and _paṭivirujjhati_ occur in segments 27–30. Each time Aditi has trouble pronouncing the "_jj_" in _anurujjhati_ (sounds like "_dz_"), but does it well in _paṭivirujjhati_.
-* AN8.6:6.3 and 6.4 In *nanurujjhati* the above bug is still reproducible.
-* :question: MN 10 section 2 segments 9 ff Pali "_abhijjhādomanassaṃ_": "_jj_" is pronounced as "_dz_".
-* MN 10 section 16 all segments, Pali "_Dhammānupassanābojjhaṅgapabba_": in "_bojjhaṅga_" in all its grammatical forms, "_jj_" is pronounced as "_sj_" (some exceptions though where it sounds correct).
-* :question: AN 4.163 section 2 segment 24: Aditi mispronounces the *jh* in *jhānaṃ* (like "dzh").
-* :question: AN 8.6 section 2 segment 7: Aditi raises pitch at "viseso"; in segment 54 the word occurs again: here she doesn't raise pitch, but speaks a short "e" instead of a long.
-* :question: MN 11 section 2 segment 29: Aditi raises pitch at "viseso".
+* :heavy_check_mark: MN35:30.6 *dakkhiṇeyyaṃ* Aditi swallows the middle of the word.
+* :heavy_check_mark: In AN 8.6, the two words _anurujjhati_ and _paṭivirujjhati_ occur in segments 27–30. Each time Aditi has trouble pronouncing the "_jj_" in _anurujjhati_ (sounds like "_dz_"), but does it well in _paṭivirujjhati_.
+* :heavy_check_mark: AN8.6:6.3 and 6.4 In *nanurujjhati* the above bug is still reproducible.
+* :heavy_check_mark: MN 10 section 2 segments 9 ff Pali "_abhijjhādomanassaṃ_": "_jj_" is pronounced as "_dz_".
+* :heavy_check_mark: MN 10 section 16 all segments, Pali "_Dhammānupassanābojjhaṅgapabba_": in "_bojjhaṅga_" in all its grammatical forms, "_jj_" is pronounced as "_sj_" (some exceptions though where it sounds correct).
+* :heavy_check_mark: AN 4.163 section 2 segment 24: Aditi mispronounces the *jh* in *jhānaṃ* (like "dzh").
+* :heavy_check_mark: AN 8.6 section 2 segment 7: Aditi raises pitch at "viseso"; in segment 54 the word occurs again: here she doesn't raise pitch, but speaks a short "e" instead of a long.
+* :heavy_check_mark: MN 11 section 2 segment 29: Aditi raises pitch at "viseso".
 * SN 56.11 section 2 segment 17: Aditi raises pitch at "asesavirāganirodho".
 * AN 7.1 section 1 segment 2, Pali: "_Dhanavagga_"—the "_h_" is not pronounced.
 * :heavy_check_mark: AN 5.27 section 2 segments 1, 2, 9, and 10 Pali: the final *ṁ* in *Samādhiṃ* is pronounced like *m*.
 * :heavy_check_mark: MN 15 section 2 segments 8 & 60 Pali: in *maṁ* the *ṁ* is pronounced as *m*.
 * :heavy_check_mark: MN 11 section 2 segments 117, 119, 121: Aditi mispronounces *kiṃsamudayaṃ*.
-* Aditi says *Sayutta Nikaya* instead of *Saṁyutta*.
-* MN 36:10.5 Aditi mispronounces the *ṁ* in *kesamassuṃ*, says *kesamassun*.
+* :heavy_check_mark: Aditi says *Sayutta Nikaya* instead of *Saṁyutta*.
+* :heavy_check_mark: MN 36:10.5 Aditi mispronounces the *ṁ* in *kesamassuṃ*, says *kesamassun*.
 * MN 15 section 2 in many segments between 163 and 249 occurs the word *tesaṃyeva*, and Adit omits the *ṁ* here. The same in *sabbasaṁyeva* in segments 252 & 257; MN35:14.4 *bhagavantaṃyeva*.
 * AN 4.6 Aditi omits the *v* in *veyyākaraṇaṃ* (occurs multiple times).
 * MN 10 section 7 segment 4 Pali: "_paccavekkheyya_" is mispronounced (the second *e* sounds strange).
