@@ -46,8 +46,8 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: AN 4.163 section 2 segment 24: Aditi mispronounces the *jh* in *jhānaṃ* (like "dzh").
 * :heavy_check_mark: AN 8.6 section 2 segment 7: Aditi raises pitch at "viseso"; in segment 54 the word occurs again: here she doesn't raise pitch, but speaks a short "e" instead of a long.
 * :heavy_check_mark: MN 11 section 2 segment 29: Aditi raises pitch at "viseso".
-* SN 56.11 section 2 segment 17: Aditi raises pitch at "asesavirāganirodho".
-* AN 7.1 section 1 segment 2, Pali: "_Dhanavagga_"—the "_h_" is not pronounced.
+* :construction: SN 56.11 section 2 segment 17: Aditi raises pitch at "asesavirāganirodho".
+* :construction: AN 7.1 section 1 segment 2, Pali: "_Dhanavagga_"—the "_h_" is not pronounced.
 * :heavy_check_mark: AN 5.27 section 2 segments 1, 2, 9, and 10 Pali: the final *ṁ* in *Samādhiṃ* is pronounced like *m*.
 * :heavy_check_mark: MN 15 section 2 segments 8 & 60 Pali: in *maṁ* the *ṁ* is pronounced as *m*.
 * :heavy_check_mark: MN 11 section 2 segments 117, 119, 121: Aditi mispronounces *kiṃsamudayaṃ*.
