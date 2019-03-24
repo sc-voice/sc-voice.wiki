@@ -193,7 +193,10 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 #### Pronunciation corrections
 
+##### Raveena
 * sn12.51:10.4-6 Raveena says "bedatched" instead of "detached".
+
+##### Amy
 * mn35:29.3 Amy says "It has time" instead of "It's time".
 * MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body": Amy slightly lowers pitch on the second syllable of *breathing*, then speaks *in experiencing* as belonging closely together, which gives the sentence quite a different meaning. Maybe add a short pause after "in" and "out"?
 * MN 17 section 2 segment 49: "*And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...*" Amy pronounces "dot—dot—dot" at the end of the segment.
