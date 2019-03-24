@@ -96,7 +96,6 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
     * dn_pli_mahasangiti_aditi
     * mn_pli_mahasangiti_aditi
     * kn_pli_mahasangiti_aditi
-* :grey_question: unexpected cache: createplaylist_en_no-author_amy
 
 
 ## Backlog
