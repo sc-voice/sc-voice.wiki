@@ -194,7 +194,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 #### Pronunciation corrections
 
 ##### Raveena
-* :yellow_heart: sn12.51:10.4-6 Raveena says "bedatched" instead of "detached".
+* :yellow_heart: :thinking: sn12.51:10.4-6 Raveena says "bedatched" instead of "detached".
 
 ##### Amy
 * mn35:29.3 Amy says "It has time" instead of "It's time".
