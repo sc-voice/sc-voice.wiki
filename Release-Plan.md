@@ -154,7 +154,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 ##### User interface
 * Adjust UI to make other resources more prominent.
-* Introduce a progress bar on results pages.
+* :yellow_heart: :grey_question: Introduce a progress bar on results pages.
 * Integrate Nikaya structure.
 
 ##### User support
@@ -174,7 +174,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Adding segmented Vinaya to SCV (as available)
 * Paste in arbitrary Buddhist text for downloading MP3's.
 * How do I find/annotate a sutta I am currently studying? (https://discourse.suttacentral.net/t/provide-the-ability-to-mark-an-article-as-read/12268/9?u=sabbamitta)
-* Improve time indicator.
+* :yellow_heart: :grey_question: Improve time indicator.
 
 
 #### Bugs
