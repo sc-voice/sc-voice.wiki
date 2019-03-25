@@ -225,4 +225,11 @@ Once research items have matured sufficiently they/aspects of them will be conve
 * [German accessibility tester](https://discourse.suttacentral.net/t/german-sutta-test-listening-files/11412)
 * Feedback from RNIB
 
+#### Bhante Sujato's audio files
+* :purple_heart: Research segmentation of Bhante Sujato's audio flac files.
+* :grey_question: Research OPUS generation from Bhante Sujato's audio flac files.
+* Research cloud storage for Bhante Sujato's audio flac files.
+* Research Wasabi S3 cloud storage
+* TBD
+
 
