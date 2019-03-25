@@ -21,6 +21,8 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: Document Cloud Storage strategy (see [here](https://github.com/sc-voice/sc-voice/wiki/Architecture:-Storage))
 * :heavy_check_mark: Set up staging server, including documentation.
 * :heavy_check_mark: Thread "How do you use SC-Voice" on D&D, linked to About/Help page.
+* :heavy_check_mark: Set up Voice on AWS in SSL mode
+* :heavy_check_mark: Transition Voice operations to a different AWS account—Phase 1: Bring up Voice on an EC2 server having an Elastic IP in a different AWS Account.
 
 
 #### Bugs: Pronunciation corrections
@@ -108,7 +110,6 @@ The backlog documents items not committed to any release. Backlog items are prio
 
 The goal of long-term maintenance of SCV is satisfied when SCV becomes independent of its originator, with others being able to grow, prune or change software and content as needed with reasonable effort.
 
-* :yellow_heart: Set up Voice on AWS in SSL mode
 * :yellow_heart: Admins can start/stop AWS SCV servers (P1)
 * Admins can designate the server used as [voice.suttacentral.net](http://voice.suttacentral.net/) (P1)
 * Developers have access to all AWS Console functions for voice.suttacentral.net (P1)
@@ -118,7 +119,6 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * Translators and Editors have content privileges: edit language dictionaries, voice definitions and examples. (P2)
 * Transition Voice operations to a different AWS account
    * :new: :green_heart:  Planning: draft a brief plan for the transition process (who is responsible for what, when etc)
-   * Phase 1: Bring up Voice on an EC2 server having an Elastic IP in a different AWS Account.
    * Phase 2: switch voice.suttacentral.net to new Elastic IP.
 * Move Voice to SC server
 * Two-factor authentication for all users (P3)
