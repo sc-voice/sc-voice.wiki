@@ -108,8 +108,8 @@ The backlog documents items not committed to any release. Backlog items are prio
 
 The goal of long-term maintenance of SCV is satisfied when SCV becomes independent of its originator, with others being able to grow, prune or change software and content as needed with reasonable effort.
 
-* Set up Voice on AWS in SSL mode
-* Admins can start/stop AWS SCV servers (P1)
+* :yellow_heart: Set up Voice on AWS in SSL mode
+* :yellow_heart: Admins can start/stop AWS SCV servers (P1)
 * Admins can designate the server used as [voice.suttacentral.net](http://voice.suttacentral.net/) (P1)
 * Developers have access to all AWS Console functions for voice.suttacentral.net (P1)
 * Developers can effectively edit all sc-voice repositories (P1)
