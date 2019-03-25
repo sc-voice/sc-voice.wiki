@@ -226,7 +226,7 @@ Once research items have matured sufficiently they/aspects of them will be conve
 * Feedback from RNIB
 
 #### Bhante Sujato's audio files
-* :purple_heart: Research segmentation of Bhante Sujato's audio flac files.
+* :yellow_heart: :purple_heart: Research segmentation of Bhante Sujato's audio flac files.
 * :grey_question: Research OPUS generation from Bhante Sujato's audio flac files.
 * Research cloud storage for Bhante Sujato's audio flac files.
 * Research Wasabi S3 cloud storage
