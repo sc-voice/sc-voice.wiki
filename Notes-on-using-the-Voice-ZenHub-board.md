@@ -52,12 +52,12 @@ That said, they have been added for a reason: to help make sure we have clearly 
 
 ### Estimates
 
-  1 - an hours or so
-  3 - several hours
-  7 - a full day
-  16 - a couple of days or so
-  42 - a week
-  101 - will probably get run over by a cow before completion
+ - 1 - an hours or so
+ - 3 - several hours
+ - 7 - a full day
+ - 16 - a couple of days or so
+ - 42 - a week
+ - 101 - will probably get run over by a cow before completion
 
 If the task falls into >16 territory check it's it's really an Epic that should be broken down into smaller issues.
 
