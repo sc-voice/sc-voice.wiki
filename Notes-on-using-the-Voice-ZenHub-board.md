@@ -28,7 +28,7 @@ Issues travel will follow more or less follow [ZenHub's use strategy](https://ww
   - Medium & large pieces of work comprised of sub-issues, that are, nevertheless, completable (ie. there is a fixed (roughly speaking) objective rather than being indefinitely ongoing).
 
 
-### Milestones
+### Releases
 
   - The selection of issues that constitute the current development cycle/release plan.
 
