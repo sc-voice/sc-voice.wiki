@@ -121,18 +121,18 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
    * :new: :green_heart:  Planning: draft a brief plan for the transition process (who is responsible for what, when etc)
    * Phase 2: switch voice.suttacentral.net to new Elastic IP.
 * Move Voice to SC server
-* Two-factor authentication for all users (P3)
+* :rocket: Two-factor authentication for all users (P3)
 
-##### Segmented Voice Recording
+##### :rocket: Segmented Voice Recording
 
-* Investigate using aeneas synchronization map for suttas recorded by Bhante Sujato (ENG)
-* Investigate where to store aeneas synchronization maps (ENG)
-* Investigate Michael's Wasabi account for Voice (ENG)
-* Propose new UX design to allow Bhante Sujato as a voice setting for Pali or English (UXDL)
-* UI for selecting high or low fidelity (UXDL)
-* Creating movies for YouTube from Ven. Yodha’s Dhamma Doodles with the text of the Vinaya and the sound of the Vinaya all synchronized together
+* :fireworks: Investigate using aeneas synchronization map for suttas recorded by Bhante Sujato (ENG)
+* :fireworks: Investigate where to store aeneas synchronization maps (ENG)
+* :fireworks: Investigate Michael's Wasabi account for Voice (ENG)
+* :fireworks: Propose new UX design to allow Bhante Sujato as a voice setting for Pali or English (UXDL)
+* :x: UI for selecting high or low fidelity (UXDL)
+* [NOT WITHIN THE SCOPE OF VOICE] Creating movies for YouTube from Ven. Yodha’s Dhamma Doodles with the text of the Vinaya and the sound of the Vinaya all synchronized together
 
-##### Accessibility
+##### :rocket: Accessibility
 [For Homepage](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta)
 
 ##### Internationalization
@@ -154,13 +154,12 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * "Take a break" / "Long read" sutta filter.
 
 ##### User interface
-* Adjust UI to make other resources more prominent.
-* :yellow_heart: :confused: :grey_question: Introduce a progress bar on results pages.
-* Integrate Nikaya structure.
+* :rocket: Adjust UI to make other resources more prominent.
+* :fireworks: Integrate Nikaya structure.
 
 ##### User support
-* Update About/Help page.
-* Update search Wiki page.
+* :fireworks: Update About/Help page.
+* :fireworks: Update search Wiki page.
 
 ##### Other
 * Pre-cache sutta sounds (to be divided into several portions and stretched over several releases).
@@ -180,57 +179,57 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 #### Bugs
 
-* Search results errors:
+* :rocket: Search results errors:
   * Search for 'MN 1-50' or 'MN 1-10' returns "No suttas found"; and [other problems](https://discourse.suttacentral.net/t/suttacentral-voice-v1-0-0-released/11844/341?u=sabbamitta).
   * Search for sutta range such as AN10.1-50 sometimes fails with sutta not found for "bodhi"
   * :construction: "majjhimanikaya1-50" (with or without capital) brings results, namely 50 times DN 34!
 * Display Thig/Thag sutta IDs in title case. 
 * The name Sabbamitta only occurs twice in the canon.
 * MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
-* Short default bell sound: Another sound is played first, and then the actual bell is only audible for a very short time (~ 1 sec).—Not always reproducible.
-* Pause button is not working sometimes—not reproducible.
-* UI design "SuttaCentral Voice" looking different on different OS / browsers.
-* Enable uppercase usernames.
+* :rocket: Short default bell sound: Another sound is played first, and then the actual bell is only audible for a very short time (~ 1 sec).—Not always reproducible.
+* :rocket: Pause button is not working sometimes—not reproducible.
+* :rocket: UI design "SuttaCentral Voice" looking different on different OS / browsers.
+* :rocket: Enable uppercase usernames.
 
 #### Pronunciation corrections
 
 ##### Raveena
-* :yellow_heart: :grey_question: sn12.51:10.4-6 Raveena says "bedatched" instead of "detached".
+* :rocket: sn12.51:10.4-6 Raveena says "bedatched" instead of "detached".
 
 ##### Amy
-* mn35:29.3 Amy says "It has time" instead of "It's time".
-* MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body": Amy slightly lowers pitch on the second syllable of *breathing*, then speaks *in experiencing* as belonging closely together, which gives the sentence quite a different meaning. Maybe add a short pause after "in" and "out"?
-* MN 17 section 2 segment 49: "*And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...*" Amy pronounces "dot—dot—dot" at the end of the segment.
+*:rocket:  mn35:29.3 Amy says "It has time" instead of "It's time".
+*:rocket: MN 10 section 4 segments 7 ff (similarly certainly in other suttas on breath meditation), English (Amy): "they practice breathing in/out experiencing the whole body": Amy slightly lowers pitch on the second syllable of *breathing*, then speaks *in experiencing* as belonging closely together, which gives the sentence quite a different meaning. Maybe add a short pause after "in" and "out"?
+*:rocket: MN 17 section 2 segment 49: "*And the necessities of life that a renunciate requires—robes, alms-food, lodgings, and medicines and supplies for the sick—are hard to come by. ...*" Amy pronounces "dot—dot—dot" at the end of the segment.
    * The same in DN 34 section 10 segment 53 and other places in that sutta.
    * MN 17 #SC 23.3
    * MN 23 section 2 segments 65, 67, 69: "dot" is pronounced in the Pali.
    * MN 76 #SC 8.16
 * Amy: Pasenadi (similar to Jeta)
-* Amy mispronounces *Godhika* (for ex. in SN 4.23), *Anopama* (Thig 6.5), *Gosinga* (MN31, MN32), *Kosiya* (MN 37, 10.6), *Moggallāna* MN 37, 14.1—like Gotama.
-* MN 14 section 2 segments 114 and 118: Amy pronounces *Gotama* stressing the second syllable.
+* :rocket: Amy mispronounces *Godhika* (for ex. in SN 4.23), *Anopama* (Thig 6.5), *Gosinga* (MN31, MN32), *Kosiya* (MN 37, 10.6), *Moggallāna* MN 37, 14.1—like Gotama.
+* :rocket: MN 14 section 2 segments 114 and 118: Amy pronounces *Gotama* stressing the second syllable.
 * *desires*, Amy. While it may be a homograph, I can't think of any instance where it should be pronounced the way it is f.i. in AN 8.53.
-* MN 31 SC 5.8: Amy mispronounces *We're*.
-* Amy mispronounces "MN", for example in MN125:16.3; MN132:3.1.
-* AN 10.60:5.3 Amy mispronounces *The* in *"The eye and sights..."*.
-* MN36:3.6 Amy mispronounces *compassion*, says "compas-sion".
-* MN 36, 48.5 Amy says "bittness" instead of "bitterness".
-* MN 36, 16.1: At the end of the Pali text the word "dot" is pronounced at the end of the Pali / beginning of the English section, by Amy.
+* :rocket: MN 31 SC 5.8: Amy mispronounces *We're*.
+* :rocket: Amy mispronounces "MN", for example in MN125:16.3; MN132:3.1.
+* :rocket: AN 10.60:5.3 Amy mispronounces *The* in *"The eye and sights..."*.
+* :rocket: MN36:3.6 Amy mispronounces *compassion*, says "compas-sion".
+* :rocket: MN 36, 48.5 Amy says "bittness" instead of "bitterness".
+* :rocket:  MN 36, 16.1: At the end of the Pali text the word "dot" is pronounced at the end of the Pali / beginning of the English section, by Amy.
 * [Ones just for the record](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations)
 
 ## Research
 
 Once research items have matured sufficiently they/aspects of them will be converted into backlog items.
 
-* Own research with the use of screen readers
-* English-speaking accessibility tester
+* :rocket: Own research with the use of screen readers
+* :x: English-speaking accessibility tester
 * [German accessibility tester](https://discourse.suttacentral.net/t/german-sutta-test-listening-files/11412)
-* Feedback from RNIB
+* :x: Feedback from RNIB
 
 #### Bhante Sujato's audio files
-* :yellow_heart: :purple_heart: Research segmentation of Bhante Sujato's audio flac files.
-* :grey_question: Research OPUS generation from Bhante Sujato's audio flac files.
-* Research cloud storage for Bhante Sujato's audio flac files.
-* Research Wasabi S3 cloud storage
+* :rocket: Research segmentation of Bhante Sujato's audio flac files.
+* :rocket: Research OPUS generation from Bhante Sujato's audio flac files.
+* :rocket: Research cloud storage for Bhante Sujato's audio flac files.
+* :rocket: Research Wasabi S3 cloud storage
 * TBD
 
 
