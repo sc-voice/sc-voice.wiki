@@ -61,6 +61,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: MN35:1.2 and MN35:2.2 Aditi mispronounces the *e* in *vesāliyaṃ*; MN35:5.4 *eḷakaṃ*; MN35:7.5 *Esa*; MN35:12.4 *pasenadissa*; MN35:24.5 *vesārajjappatto*
 * :heavy_check_mark: MN 36, 17.11, 18.11 and 19.10 Adti mispronounces the *e* in *kāmesu*.
 * :heavy_check_mark: MN35 The ending -iṁ is mispronounced: in 2.3 *saṅghiṃ*, *gaṇiṃ*; in 3.3: *saddhiṃ*; in 3.4: *assajiṃ*; in 5.10 *pokkharaṇiṃ*; in 7.5 *aññatarasmiṃ*; in 8.3 inside of words *nisīdiṃsu*, *sammodiṃsu*, and *tenañjaliṃ*; in 10.3 *vuddhiṃ*, *virūḷhiṃ*, *pathaviṃ*
+* :heavy_check_mark: MN38:5.11; Aditi; "paṭisaṃvedetī" is pronounced as "paṭisavedetī".
 
 #### Bugs: Search
 * :heavy_check_mark: "DA21" returns AN1.992-1151
