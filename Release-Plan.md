@@ -137,7 +137,7 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 [For Homepage](https://discourse.suttacentral.net/t/scv-development/12192/45?u=sabbamitta)
 
 ##### Internationalization
-* Isolate translatable user interface text into language modules. (3d)
+* :rocket: Isolate translatable user interface text into language modules. (3d)
 
 ##### Voice Modules
 * Incorporate S3 Cloud Storage API into cache software to simplify cloud integration. This will permit (P1.5 @ 1w)
