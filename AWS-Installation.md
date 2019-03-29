@@ -89,23 +89,13 @@ Click Add Rule:
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-port443.png">
 </a>
 
-
 If you need to add other rules, do so now.
 
 Click Release and Launch.
 
-##### Set the Instance Name
-Click Add/Edit Tags
-
-<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-name.png">
-<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-name.png">
-</a>
-
-Click Save.
-Click Launch.
-
 ##### Create SSH key pair
-Create and download SSH credentials (.pem) for logging in to your new T2 instance via SSH.
+If you already have AWS credentials, use them for your new server. Otherwise,
+create and download SSH credentials (.pem) for logging in to your new T2 instance via SSH.
 
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-keypair.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-keypair.png">
