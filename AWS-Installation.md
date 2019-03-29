@@ -27,19 +27,28 @@ You want a Free-Tier Ubuntu 16.4 server:
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ubuntu16.png">
 </a>
 
-Click `Next: Configure Instance Details`
-
 ##### Confirm selection
-IMPORTANT: Click the `Next: Configure Instance Details` button!!!
+IMPORTANT: Click the <kbd>Next: Configure Instance Details</kbd> button!!!
 
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-t2.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-t2.png">
 </a>
 
 ##### Specify EBS Storage Size
+Replace the `8` with `16`:
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ebs.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ebs.png">
 </a>
+
+Click <kbd>Next: Add Tags</kbd>
+
+##### Add Name Tag
+Click <kbd>Add Tag</kbd> to add a sensible name for your new server:
+<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-name-tag.png">
+<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-name-tag.png">
+</a>
+
+Click <kbd>Next: Configure Security Groups</kbd>
 
 ##### Edit security group settings
 This is an important step that specifies what network access is allowed. We want to enable IPV4 and IPV6 TCP access for:
