@@ -90,7 +90,7 @@ Click Add Rule:
 
 If you need to add other rules, do so now.
 
-Click <kbd>Release and Launch</kbd>.
+Click <kbd>Review and Launch</kbd>.
 
 ##### Create SSH key pair
 If you already have AWS credentials, use them for your new server. Otherwise,
