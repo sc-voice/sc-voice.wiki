@@ -32,6 +32,11 @@ You want a Free-Tier Ubuntu 16.4 server:
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-t2.png">
 </a>
 
+##### Specify EBS Storage Size
+<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ebs.png">
+<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ebs.png">
+</a>
+
 ##### Edit security group settings
 This is an important step that specifies what network access is allowed. We want to enable IPV4 and IPV6 TCP access for:
 
