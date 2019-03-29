@@ -120,10 +120,10 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * :rocket: Admins can handle funding of SCV (P2)
 * :x: Determine costs of increasing disk storage from 4GB to 30GB (P2 @ 1d)
 * :rocket: Translators and Editors have content privileges: edit language dictionaries, voice definitions and examples. (P2)
-* Transition Voice operations to a different AWS account
-   * :new: :green_heart:  Planning: draft a brief plan for the transition process (who is responsible for what, when etc)
+* :rocket: Transition Voice operations to a different AWS account
+   * Planning: draft a brief plan for the transition process (who is responsible for what, when etc)
    * Phase 2: switch voice.suttacentral.net to new Elastic IP.
-* Move Voice to SC server
+* :rocket: Move Voice to SC server
 * :rocket: Two-factor authentication for all users (P3)
 
 ##### :rocket: Segmented Voice Recording
@@ -142,8 +142,8 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * :rocket: Isolate translatable user interface text into language modules. (3d)
 
 ##### Voice Modules
-* Incorporate S3 Cloud Storage API into cache software to simplify cloud integration. This will permit (P1.5 @ 1w)
-* P2 Redirect selected caches to a cloud storage service that supports AWS S3 Storage API. (P2 @ 2w)
+* :rocket: Incorporate S3 Cloud Storage API into cache software to simplify cloud integration. This will permit (P1.5 @ 1w)
+* :rocket: P2 Redirect selected caches to a cloud storage service that supports AWS S3 Storage API. (P2 @ 2w)
 
 ##### Search
 * Add link to Google search for searches with no results.
