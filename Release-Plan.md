@@ -62,6 +62,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: MN 36, 17.11, 18.11 and 19.10 Adti mispronounces the *e* in *kāmesu*.
 * :heavy_check_mark: MN35 The ending -iṁ is mispronounced: in 2.3 *saṅghiṃ*, *gaṇiṃ*; in 3.3: *saddhiṃ*; in 3.4: *assajiṃ*; in 5.10 *pokkharaṇiṃ*; in 7.5 *aññatarasmiṃ*; in 8.3 inside of words *nisīdiṃsu*, *sammodiṃsu*, and *tenañjaliṃ*; in 10.3 *vuddhiṃ*, *virūḷhiṃ*, *pathaviṃ*
 * :heavy_check_mark: MN38:5.11; Aditi; "paṭisaṃvedetī" is pronounced as "paṭisavedetī".
+* :construction: Lower limit for word spacing to 5 letters.
 
 #### Bugs: Search
 * :heavy_check_mark: "DA21" returns AN1.992-1151
@@ -111,8 +112,8 @@ The backlog documents items not committed to any release. Backlog items are prio
 
 The goal of long-term maintenance of SCV is satisfied when SCV becomes independent of its originator, with others being able to grow, prune or change software and content as needed with reasonable effort.
 
-* :yellow_heart: Admins can start/stop AWS SCV servers (P1)
-* Admins can designate the server used as [voice.suttacentral.net](http://voice.suttacentral.net/) (P1)
+* :rocket: can start/stop AWS SCV servers (P1)
+* :rocket: Admins can designate the server used as [voice.suttacentral.net](http://voice.suttacentral.net/) (P1)
 * Developers have access to all AWS Console functions for voice.suttacentral.net (P1)
 * Developers can effectively edit all sc-voice repositories (P1)
 * Admins can handle funding of SCV (P2)
