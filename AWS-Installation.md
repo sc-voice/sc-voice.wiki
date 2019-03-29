@@ -56,7 +56,6 @@ This is an important step that specifies what network access is allowed. We want
 * port 80 (standard HTTP port)
 * port 443 (standart HTTPS port)
 * port 22 (standard SSH port)
-* _**[Note: to be removed pending confirmation]** (Optional) port 8080-8081 (Vue client HTTP web server for development)_
 
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-security-groups.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-security-groups.png">
