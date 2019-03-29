@@ -22,6 +22,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: Set up staging server, including documentation.
 * :heavy_check_mark: Set up Voice on AWS in SSL mode
 * :heavy_check_mark: Transition Voice operations to a different AWS account—Phase 1: Bring up Voice on an EC2 server having an Elastic IP in a different AWS Account.
+* :construction: Increase EC2 disk space from 8 GB to 16 GB.
 * :heavy_check_mark: Thread "How do you use SC-Voice" on D&D, linked to About/Help page.
 
 
@@ -114,11 +115,11 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 
 * :rocket: can start/stop AWS SCV servers (P1)
 * :rocket: Admins can designate the server used as [voice.suttacentral.net](http://voice.suttacentral.net/) (P1)
-* Developers have access to all AWS Console functions for voice.suttacentral.net (P1)
-* Developers can effectively edit all sc-voice repositories (P1)
-* Admins can handle funding of SCV (P2)
+* :rocket: Developers have access to all AWS Console functions for voice.suttacentral.net (P1)
+* :rocket: Developers can effectively edit all sc-voice repositories (P1)
+* :rocket: Admins can handle funding of SCV (P2)
 * Determine costs of increasing disk storage from 4GB to 30GB (P2 @ 1d)
-* Translators and Editors have content privileges: edit language dictionaries, voice definitions and examples. (P2)
+* :rocket: Translators and Editors have content privileges: edit language dictionaries, voice definitions and examples. (P2)
 * Transition Voice operations to a different AWS account
    * :new: :green_heart:  Planning: draft a brief plan for the transition process (who is responsible for what, when etc)
    * Phase 2: switch voice.suttacentral.net to new Elastic IP.
