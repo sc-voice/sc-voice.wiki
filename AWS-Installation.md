@@ -27,7 +27,11 @@ You want a Free-Tier Ubuntu 16.4 server:
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ubuntu16.png">
 </a>
 
+Click `Next: Configure Instance Details`
+
 ##### Confirm selection
+IMPORTANT: Click the `Next: Configure Instance Details` button!!!
+
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-t2.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-t2.png">
 </a>
