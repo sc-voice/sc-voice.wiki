@@ -191,9 +191,9 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
   * Search for 'MN 1-50' or 'MN 1-10' returns "No suttas found"; and [other problems](https://discourse.suttacentral.net/t/suttacentral-voice-v1-0-0-released/11844/341?u=sabbamitta).
   * Search for sutta range such as AN10.1-50 sometimes fails with sutta not found for "bodhi"
   * :construction: "majjhimanikaya1-50" (with or without capital) brings results, namely 50 times DN 34!
-* Display Thig/Thag sutta IDs in title case. 
-* The name Sabbamitta only occurs twice in the canon.
-* MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
+* :rocket: Display Thig/Thag sutta IDs in title case. 
+* :rocket: The name Sabbamitta only occurs twice in the canon.
+* :rocket: MN 11 At the beginning of section two the introductory gong is ringing again for a short moment (the same in other suttas).
 * :rocket: Short default bell sound: Another sound is played first, and then the actual bell is only audible for a very short time (~ 1 sec).—Not always reproducible.
 * :rocket: Pause button is not working sometimes—not reproducible.
 * :rocket: UI design "SuttaCentral Voice" looking different on different OS / browsers.
