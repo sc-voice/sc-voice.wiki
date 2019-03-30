@@ -136,16 +136,14 @@ Connect to AWS server using `ssh` and install Voice.
 git clone https://github.com/sc-voice/sc-voice.git
 cd sc-voice
 ./scripts/init.sh
-sudo ./scripts/update-latest
-
 ```
-Note: 
 
-- if you get the error `/home/ubuntu/bin cannot be used for installing AWS CLI for Polly`, run `sudo apt install awscli` 
+Update Voice and reboot with the `-r` option:
+```bash
+sudo ./scripts/update-latest -r
+```
 
-- after running the `update-latest` script you will need to ssh into the instance again. 
-
-Configure your AWS SDK CLI with:
+Re-connect to the server wish ssh and configure your AWS SDK CLI with:
 
 * credentials (id and key)
 * region (e.g., `us-west`)
