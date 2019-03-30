@@ -161,13 +161,14 @@ sudo npm start
 
 Verify that Voice is running by using a browser to view the public IP of the
 AWS server. The HTTP port 80 Voice server is temporary. We are just using it to verify
-that Voice can run on the AWS server. DO NOT TYPE IN ANY SEARCHES.
+that Voice can run on the AWS server. 
 
 After verifying that Voice functions as expected on HTTP port 80,
 we will need to shut down the HTTP port 80 server 
 
 ```bash
 CTRL-C
+sudo chown -R $(whoami):$(whoami) local
 ```
 
 With the Voice HTTP server shut down, we can now install
