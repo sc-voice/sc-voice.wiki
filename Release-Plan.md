@@ -68,6 +68,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
   * The phrase "diṭṭhiṃ evaṃ parisuddhaṃ": in "evaṃ" the "ṃ" is pronounced like "m".
   * Same phrase: in "parisuddhaṃ" the word ends abruptly with the last "a".
   * "kelāyetha" sounds like "kalāyetha".
+  * The same again in segment 14.3.
 
 #### Bugs: Search
 * :heavy_check_mark: "DA21" returns AN1.992-1151
