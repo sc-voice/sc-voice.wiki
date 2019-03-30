@@ -138,19 +138,18 @@ cd sc-voice
 ./scripts/init.sh
 ```
 
-Update Voice but do not reboot:
+Update Voice but *do not reboot*:
 ```bash
 sudo ./scripts/update-latest 
 ```
 
-Re-connect to the server wish ssh and configure your AWS SDK CLI with:
+Configure your AWS SDK CLI with:
 
 * credentials (id and key)
 * region (e.g., `us-west`)
 * output format (`json`)
 
 ```bash
-cd sc-voice
 aws configure
 ```
 
