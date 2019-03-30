@@ -165,18 +165,18 @@ The goal of long-term maintenance of SCV is satisfied when SCV becomes independe
 * :fireworks: Update search Wiki page.
 
 ##### Other
-* Pre-cache sutta sounds (to be divided into several portions and stretched over several releases).
-* Add human voice reading by Sujato.
-* Pronounce translator names fully in downloads. (Add introductory section again; has disappeared after release of v1.0.0.)
-* Adding new Nikaya introductions.  
-* Offline SCV capability.
-* Mobile app. 
-* (TBD) Download search results for multiple suttas as a multiple MP3s split by section to meet specified time limit
-* Expand SN12.23
-* SHIFT-Space on Previous/Next move to previous/next sutta in search results; easy link to previous / next sutta according to Nikaya structure.
-* Adding segmented Vinaya to SCV (as available)
-* Paste in arbitrary Buddhist text for downloading MP3's.
-* How do I find/annotate a sutta I am currently studying? (https://discourse.suttacentral.net/t/provide-the-ability-to-mark-an-article-as-read/12268/9?u=sabbamitta)
+* :rocket: Pre-cache sutta sounds (to be divided into several portions and stretched over several releases).
+* :rocket: Add human voice reading by Sujato.
+* :rocket: Pronounce translator names fully in downloads. (Add introductory section again; has disappeared after release of v1.0.0.)
+* :rocket: Adding new Nikaya introductions.  
+* :rocket: Offline SCV capability.
+* :rocket: Mobile app. 
+* :rocket: (TBD) Download search results for multiple suttas as a multiple MP3s split by section to meet specified time limit
+* :rocket: Expand SN12.23
+* :rocket: SHIFT-Space on Previous/Next move to previous/next sutta in search results; easy link to previous / next sutta according to Nikaya structure.
+* :rocket: Adding segmented Vinaya to SCV (as available)
+* :rocket: Paste in arbitrary Buddhist text for downloading MP3's.
+* :rocket: How do I find/annotate a sutta I am currently studying? (https://discourse.suttacentral.net/t/provide-the-ability-to-mark-an-article-as-read/12268/9?u=sabbamitta)
 * :rocket: Improve time indicator. ([more info](https://discourse.suttacentral.net/t/scv-development-v1-3/12312/270))
 
 
