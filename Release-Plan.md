@@ -22,7 +22,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: Set up staging server, including documentation.
 * :heavy_check_mark: Set up Voice on AWS in SSL mode
 * :heavy_check_mark: Transition Voice operations to a different AWS account—Phase 1: Bring up Voice on an EC2 server having an Elastic IP in a different AWS Account.
-* :construction: Increase EC2 disk space from 8 GB to 16 GB.
+* :heavy_check_mark: Increase EC2 disk space from 8 GB to 16 GB.
 * :heavy_check_mark: Thread "How do you use SC-Voice" on D&D, linked to About/Help page.
 
 
