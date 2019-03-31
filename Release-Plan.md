@@ -77,6 +77,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: Search for *anathapindika* finds nothing.
 * :heavy_check_mark: Results for "AN10.50-100" are wrong
 * :heavy_check_mark: "Sagathavaggasamyutta" does not show SN11.25 in Section 1 title
+* :heavy_check_mark: Sutta ID’s that include a space are not found.
 
 #### Bugs: Other
 * :heavy_check_mark: Quote icon doesn't work.
