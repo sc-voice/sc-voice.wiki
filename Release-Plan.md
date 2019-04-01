@@ -23,7 +23,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: Set up Voice on AWS in SSL mode
 * :heavy_check_mark: Transition Voice operations to a different AWS account—Phase 1: Bring up Voice on an EC2 server having an Elastic IP in a different AWS Account.
 * :heavy_check_mark: Increase EC2 disk space from 8 GB to 16 GB.
-* :heavy_check_mark: Thread "How do you use SC-Voice" on D&D, linked to About/Help page.
+* :heavy_check_mark: Thread "[How do you use SC-Voice](https://discourse.suttacentral.net/t/how-do-you-use-suttacentral-voice/12384?u=sabbamitta)" on D&D, linked to About/Help page.
 
 
 #### Bugs: Pronunciation corrections
