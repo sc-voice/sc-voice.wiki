@@ -64,7 +64,7 @@ See also historical [release notes](https://github.com/sc-karl/sc-voice/releases
 * :heavy_check_mark: MN35 The ending -iṁ is mispronounced: in 2.3 *saṅghiṃ*, *gaṇiṃ*; in 3.3: *saddhiṃ*; in 3.4: *assajiṃ*; in 5.10 *pokkharaṇiṃ*; in 7.5 *aññatarasmiṃ*; in 8.3 inside of words *nisīdiṃsu*, *sammodiṃsu*, and *tenañjaliṃ*; in 10.3 *vuddhiṃ*, *virūḷhiṃ*, *pathaviṃ*
 * :heavy_check_mark: MN38:5.11; Aditi; "paṭisaṃvedetī" is pronounced as "paṭisavedetī".
 * :heavy_check_mark: Aditi, AN4.57:1.2 "āsane": another swallowed "a" in a 5 letter word—so we might lower the limit for spacing again.
-* :construction: MN38:14.1; Aditi; In this segment quite a few words are strangely pronounced.
+* :heavy_check_mark: MN38:14.1; Aditi; In this segment quite a few words are strangely pronounced.
   * The phrase "diṭṭhiṃ evaṃ parisuddhaṃ": in "evaṃ" the "ṃ" is pronounced like "m".
   * Same phrase: in "parisuddhaṃ" the word ends abruptly with the last "a".
   * "kelāyetha" sounds like "kalāyetha".
