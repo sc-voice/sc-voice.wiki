@@ -168,7 +168,7 @@ we will need to shut down the HTTP port 80 server
 
 ```bash
 CTRL-C
-sudo chown -R $(whoami):$(whoami) local dist
+sudo chown -R $(whoami):$(whoami) * .*
 ```
 
 With the Voice HTTP server shut down, we can now install
