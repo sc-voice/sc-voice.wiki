@@ -156,7 +156,7 @@ aws configure
 Launch Voice in HTTP mode for port 80
 
 ```bash
-sudo npm start
+npm start
 ```
 
 Verify that Voice is running by using a browser to view the public IP of the
