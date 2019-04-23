@@ -140,7 +140,7 @@ cd sc-voice
 
 Update Voice but *do not reboot*:
 ```bash
-sudo ./scripts/update-latest 
+./scripts/update-latest 
 ```
 
 Configure your AWS SDK CLI with:
