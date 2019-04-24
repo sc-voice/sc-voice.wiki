@@ -155,7 +155,7 @@ Update Voice but *do not reboot*:
 Configure your AWS SDK CLI with:
 
 * credentials (id and key)
-* region (e.g., `us-west`)
+* [region](https://docs.aws.amazon.com/general/latest/gr/rande.html) (e.g., `eu-west-2`)
 * output format (`json`)
 
 ```bash
