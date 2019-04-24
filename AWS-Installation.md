@@ -20,21 +20,25 @@ T2 servers are the bread-and-butter starter servers. Modest in size, they are st
 </a>
 
 
-##### Select instance type
+##### Choose instance type
 You want a Free-Tier Ubuntu 16.4 server:
 
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ubuntu16.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ubuntu16.png">
 </a>
 
-##### Confirm selection
-IMPORTANT: Click the <kbd>Next: Configure Instance Details</kbd> button!!!
+Confirm selection and click the <kbd>Next: Configure Instance Details</kbd> button (!!!)
 
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-t2.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-t2.png">
 </a>
 
-##### Specify EBS Storage Size
+##### Configure Instance
+
+Leave the settings on the "Configure Instance Details" page as they are. 
+
+
+##### Add Storage
 Replace the `8` with `16`:
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ebs.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ebs.png">
