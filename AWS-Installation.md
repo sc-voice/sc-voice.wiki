@@ -39,7 +39,9 @@ Leave the settings on the "Configure Instance Details" page as they are.
 
 
 ##### Add Storage
+
 Replace the `8` with `16`:
+
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ebs.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ebs.png">
 </a>
@@ -47,14 +49,15 @@ Replace the `8` with `16`:
 Click <kbd>Next: Add Tags</kbd>
 
 ##### Add Name Tag
+
 Click <kbd>Add Tag</kbd> to add a sensible name for your new server:
+
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-name-tag.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-name-tag.png">
 </a>
 
-Click <kbd>Next: Configure Security Groups</kbd>
+##### Configure Security Groups
 
-##### Edit security group settings
 This is an important step that specifies what network access is allowed. We want to enable IPV4 and IPV6 TCP access for:
 
 * port 80 (standard HTTP port)
@@ -65,7 +68,9 @@ This is an important step that specifies what network access is allowed. We want
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-security-groups.png">
 </a>
 
-##### Add SSH Port to security group
+**Note:** To save time in the long run, it may be best to set up a security group (under Network & Security in the AWS admin panel) with these permissions and assign it to any new instances created. 
+
+- Add SSH Port to security group
 The SSH port provides super user access to your instance. As best practice, this port should only be accessible from known IP addresses. From a practical point of view, the source IP restriction may be hard to come by. You can accept the default and restrict Source IP later to your computers.
 
 Click Add Rule (if needed):
@@ -74,7 +79,7 @@ Click Add Rule (if needed):
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-port22.png">
 </a>
 
-##### Add HTTP Port to security group
+- Add HTTP Port to security group
 The HTTP port provides standard HTTP browser access. Voice can be launched using HTTP or HTTPS
 
 Click Add Rule:
@@ -83,7 +88,7 @@ Click Add Rule:
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-port80.png">
 </a>
 
-##### Add HTTPS Port to security group
+- Add HTTPS Port to security group
 The HTTPS port provides standard HTTP browser access. Voice can be launched using HTTP or HTTPS
 
 Click Add Rule:
