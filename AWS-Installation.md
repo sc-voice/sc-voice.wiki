@@ -58,6 +58,8 @@ Click <kbd>Add Tag</kbd> to add a sensible name for your new server:
 
 ##### Configure Security Groups
 
+**Note:** To save time in the long run, it may be best to set up a security group (under Network & Security in the AWS admin panel) with the following permissions and assign it to any new relevant instances created rather than assign them individually. 
+
 This is an important step that specifies what network access is allowed. We want to enable IPV4 and IPV6 TCP access for:
 
 * port 80 (standard HTTP port)
@@ -67,8 +69,6 @@ This is an important step that specifies what network access is allowed. We want
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-security-groups.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-security-groups.png">
 </a>
-
-**Note:** To save time in the long run, it may be best to set up a security group (under Network & Security in the AWS admin panel) with these permissions and assign it to any new instances created. 
 
 - Add SSH Port to security group
 The SSH port provides super user access to your instance. As best practice, this port should only be accessible from known IP addresses. From a practical point of view, the source IP restriction may be hard to come by. You can accept the default and restrict Source IP later to your computers.
@@ -154,13 +154,13 @@ Update Voice but *do not reboot*:
 
 Configure your AWS SDK CLI with:
 
-* credentials (id and key)
-* [region](https://docs.aws.amazon.com/general/latest/gr/rande.html) (e.g., `eu-west-2`)
-* output format (`json`)
-
 ```bash
 aws configure
 ```
+
+* credentials (id and key)
+* [region](https://docs.aws.amazon.com/general/latest/gr/rande.html) (e.g., `eu-west-2`)
+* output format (`json`)
 
 Launch Voice in HTTP mode for port 80
 
