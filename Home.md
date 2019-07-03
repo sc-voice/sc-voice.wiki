@@ -1,53 +1,52 @@
 ### Welcome to SuttaCentral Voice! 
 
-This app has been designed for use with screen readers such as ChromeVox, however, sighted users may also find it offers a helpful tool for exploring the teachings of the Buddha. 
+This app is being developed for those using screen readers such as JAWS, NVDA, and ChromeVox, but, sighted users may also find it a helpful way to explore the teachings of the Buddha. 
 
-SuttaCentral Voice allows people to hear the Buddha's words through an audio reader fine tuned to the texts that preserve them. The app is a companion to [SuttaCentral](https://suttacentral.net); a website dedicated to making a vast ocean of Early Buddhist Texts freely available. The four main collections of Pali language discourses—about which you can find out more below—and their English translations published by SuttaCentral are the primary focus of SuttaCentral Voice.
+SuttaCentral Voice allows people to hear the Buddha's words through an audio reader fine tuned to the texts that preserve them. The app is a companion to <a href="https://suttacentral.net" target="_blank">SuttaCentral</a>; a website dedicated to making a vast ocean of Early Buddhist Texts freely available. The four main collections of Pali language discourses—about which you can find out more below—and their English translations published by SuttaCentral are the primary focus of SuttaCentral Voice.
 
 <details>
 <summary>More information about SuttaCentral</summary>
 
-* [Introduction to SuttaCentral](https://suttacentral.net/introduction) 
-* [SuttaCentral's methodology](https://suttacentral.net/methodology)
-* [SuttaCentral's numbering system](https://suttacentral.net/numbering)
-* [Abbreviations used on SuttaCentral](https://suttacentral.net/abbreviations)
-* [Acknowledgments](https://suttacentral.net/acknowledgments)
+* <a href="https://suttacentral.net/introduction" target="_blank">Introduction to SuttaCentral</a> 
+* <a href="https://suttacentral.net/methodology" target="_blank">SuttaCentral's methodology</a>
+* <a href="https://suttacentral.net/numbering" target="_blank">SuttaCentral's numbering system</a>
+* <a href="https://suttacentral.net/abbreviations" target="_blank">Abbreviations used on SuttaCentral</a>
+* <a href="https://suttacentral.net/acknowledgments" target="_blank">Acknowledgments</a>
 
 </details>
 
 ### Using SuttaCentral Voice
 
 To get started with SuttaCentral Voice, just enter some text into the search field.You can enter a phrase or several keywords. To find a particular sutta such as MN1, just enter "mn1" in the search field. To find multiple suttas at once, separate the sutta references with a comma (for example, “an8.71 <span aria-label="comma"> </span><span aria-hidden="true">,</span> mn32 <span aria-label="comma"> </span><span aria-hidden="true">,</span> dn21”). If you’d like to have some suttas suggested to you click on the “Examples” button. You can change the reading voice and other settings via the gear icon and download individual suttas through the "Other Resources" menu on each sutta page.
-[(more...)](https://github.com/sc-voice/sc-voice/wiki/ToC#using-suttacentral-voice-assistant)
+<a href="https://github.com/sc-voice/sc-voice/wiki/ToC#using-suttacentral-voice-assistant" target="_blank">(more...)</a>
 
-[Here](https://discourse.suttacentral.net/t/how-do-you-use-suttacentral-voice/12384?u=sabbamitta) you can read how others are using SuttaCentral Voice.
+<a href="https://discourse.suttacentral.net/t/how-do-you-use-suttacentral-voice/12384?u=sabbamitta" target="_blank">Here</a> you can read how others are using SuttaCentral Voice.
 
 <details>
 <summary>Navigating the texts</summary>
 
 You can read general introductions to the two sections of the Pali canon that record the Buddha's teaching on SuttaCentral: 
 
-* [Introduction to the Discourses](https://suttacentral.net/discourses)
-* [Introduction to the Vinaya (Monastic Code)](https://suttacentral.net/vinaya)
+* <a href="https://suttacentral.net/discourses" target="_blank">Introduction to the Discourses</a>
+* <a href="https://suttacentral.net/vinaya" target="_blank">Introduction to the Vinaya (Monastic Code)</a>
 
 SuttaCentral has also published rich guides to the Pali suttas that explore there details and subtleties in-depth:
 
-* [A Reader’s Guide to the Pali Suttas](https://suttacentral.net/general-guide-sujato)
-* [The Long Discourses: Dhamma as literature and compilation](https://suttacentral.net/dn-guide-sujato)
-* [The Middle Discourses: conversations on matters of deep truth](https://suttacentral.net/mn-guide-sujato)
-* [The Linked Discourses: the blueprint for Buddhist philosophy](https://suttacentral.net/sn-guide-sujato)
-* [The Numbered Discourses: things that are useful every day](https://suttacentral.net/an-guide-sujato)
+* <a href="https://suttacentral.net/general-guide-sujato" target="_blank">A Reader’s Guide to the Pali Suttas</a>
+* <a href="https://suttacentral.net/dn-guide-sujato" target="_blank">The Long Discourses: Dhamma as literature and compilation</a>
+* <a href="https://suttacentral.net/mn-guide-sujato" target="_blank">The Middle Discourses: conversations on matters of deep truth</a>
+* <a href="https://suttacentral.net/sn-guide-sujato" target="_blank">The Linked Discourses: the blueprint for Buddhist philosophy</a>
+* <a href="https://suttacentral.net/an-guide-sujato" target="_blank">The Numbered Discourses: things that are useful every day</a>
 
 The following indexes and list of terms may also help you to find what you're looking for: 
 
-* [Index of Subjects](https://suttacentral.net/subjects)
-* [Index of Similes](https://suttacentral.net/similes)
-* [Index of Names](https://suttacentral.net/names)
-* [Basic Pali Terminology](https://suttacentral.net/terminology)
+* <a href="https://suttacentral.net/subjects" target="_blank">Index of Subjects</a>
+* <a href="https://suttacentral.net/similes" target="_blank">Index of Similes</a>
+* <a href="https://suttacentral.net/names" target="_blank">Index of Names</a>
+* <a href="https://suttacentral.net/terminology" target="_blank">Basic Pali Terminology</a>
 
 </details>
 
 ### Other Information
-* [Engineering and Development](https://github.com/sc-voice/sc-voice/wiki/ToC#engineering-and-development)
-* [Feedback](https://discourse.suttacentral.net/tags/sc-voice)
-
+* <a href="https://github.com/sc-voice/sc-voice/wiki/ToC#engineering-and-development" target="_blank">Engineering and Development</a>
+* <a href="https://discourse.suttacentral.net/tags/sc-voice" target="_blank">Feedback</a>
