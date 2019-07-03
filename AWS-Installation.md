@@ -35,7 +35,7 @@ IMPORTANT: Click the <kbd>Next: Configure Instance Details</kbd> button!!!
 </a>
 
 ##### Specify EBS Storage Size
-Replace the `8` with `16`:
+Replace the `8` with `30`:
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ebs.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ebs.png">
 </a>
