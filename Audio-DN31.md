@@ -1,6 +1,6 @@
-# /dn31-advice-to-sigala
+# DN 31 Advice to Sigala
 ### English (en)
 ##### Pali Audio
-* [/dn31-advice-to-sigala](https://paliaudio.com/copyright-rupert-gethin)
+* [DN 31 Advice to Sigala](https://paliaudio.com/copyright-rupert-gethin)
 
 ### Tiếng Việt (vi)
