@@ -6,7 +6,3 @@
 
 ##### Pali Audio
 * [MN1 The Root of All Things](http://www.paliaudio.com/mn1-the-root-of-all-things)
-
-##### SuttaCentral Voice Assistant
-* [MN1 (Amy)](http://50.18.90.151/scv/#/?search=MN1&iVoice=0)
-* [MN1 (Raveena)](http://50.18.90.151/scv/#/?search=MN1&iVoice=1)
