@@ -1,4 +1,4 @@
-# DN 1 The prime net
+# DN 1 The Prime Net
 ### English (en)
 ##### Pali Audio
 * [DN 1 The prime net](https://www.paliaudio.com/dn1-the-prime-net-1)
