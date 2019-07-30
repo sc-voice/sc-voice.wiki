@@ -4,3 +4,5 @@
 * [DN 2 the fruits of the ascetic life](https://paliaudio.com/dn2-the-fruits-of-the-ascetic-life)
 
 ### Tiếng Việt (vi)
+##### Thích Minh Châu
+* [sách nói kinh Trường Bộ](https://archive.org/details/dighanikaya-audio-vi-edited)
