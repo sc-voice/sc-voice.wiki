@@ -1,6 +1,8 @@
-# DN 16 The Buddha's final nibbana
+# DN 16 The Great Discourse on the Buddha’s Extinguishment
 ### English (en)
 ##### Pali Audio
 * [DN 16 The Buddha's final nibbana](https://paliaudio.com/dn16-the-buddhas-final-nibbana)
 
 ### Tiếng Việt (vi)
+##### Thích Minh Châu
+* [sách nói kinh Trường Bộ](https://archive.org/details/dighanikaya-audio-vi-edited)
