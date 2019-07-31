@@ -5,4 +5,4 @@
 
 ### Tiếng Việt (vi)
 ##### Thích Minh Châu
-* [sách nói kinh Trường Bộ](https://ia801405.us.archive.org/4/items/dighanikaya-audio-vi-edited/dn/dn1-vi-chau-ghpgvn.mp3)
+* [kinh Trường Bộ - bài kinh số 1](https://ia801405.us.archive.org/4/items/dighanikaya-audio-vi-edited/dn/dn1-vi-chau-ghpgvn.mp3)
