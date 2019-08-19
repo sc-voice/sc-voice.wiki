@@ -49,6 +49,6 @@ Die folgenden Indexe sowie ein Pali-Glossar können ebenfalls helfen, das zu fin
 
 </details>
 
-### Mehr Informationen
+### Mehr Informationen (Englisch)
 * <a href="https://github.com/sc-voice/sc-voice/wiki/ToC#engineering-and-development" target="_blank">Technik und Entwicklung</a>
 * <a href="https://discourse.suttacentral.net/tags/sc-voice" target="_blank">Feedback</a>
