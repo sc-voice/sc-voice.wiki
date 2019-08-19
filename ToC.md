@@ -1,4 +1,4 @@
-### Using SuttaCentral Voice Assistant
+### Using SuttaCentral Voice
 * [Offline Listening](https://github.com/sc-voice/sc-voice/wiki/Offline-Listening) shows you how to listen to suttas on your phone
 * [Search](https://github.com/sc-voice/sc-voice/wiki/Search) gives you tips on finding the sutta(s) you want
 * [Settings](https://github.com/sc-voice/sc-voice/wiki/Settings) describes the available settings
