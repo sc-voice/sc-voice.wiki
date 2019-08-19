@@ -1,11 +1,11 @@
-### Welcome to SuttaCentral Voice! 
+### Willkommen bei SuttaCentral Voice! 
 
-This app is being developed for those using screen readers such as JAWS, NVDA, and ChromeVox, but, sighted users may also find it a helpful way to explore the teachings of the Buddha. 
+Diese App wird für Benutzer von Bildschirmlesern entwickelt wie JAWS, NVDA oder ChromeVox, aber Sehende können sie ebenfalls nützlich finden, um die Lehren des Buddha zu erkunden.
 
-SuttaCentral Voice allows people to hear the Buddha's words through an audio reader fine tuned to the texts that preserve them. The app is a companion to <a href="https://suttacentral.net" target="_blank">SuttaCentral</a>; a website dedicated to making a vast ocean of Early Buddhist Texts freely available. The four main collections of Pali language discourses—about which you can find out more below—and their English translations published by SuttaCentral are the primary focus of SuttaCentral Voice.
+SuttaCentral Voice ermöglicht es, die Worte des Buddha über ein Lesegerät zu hören, das an die Texte, die sie bewahren, angepasst ist. Die App ist eine Partneranwendung von <a href="https://suttacentral.net" target="_blank">SuttaCentral</a>, einer Webseite, die zum Ziel hat, den gewaltigen Ozean der frühen buddhistischen Texte frei zugänglich zu machen. Die vier wichtigsten Lehrredensammlungen auf Pali — über die weiter unten noch mehr zu finden ist — und ihre von SuttaCentral veröffentlichten Übersetzungen stellen den Hauptfocus von SuttaCentral Voice dar.
 
 <details>
-<summary>More information about SuttaCentral</summary>
+<summary>Mehr über SuttaCentral</summary>
 
 * <a href="https://suttacentral.net/introduction" target="_blank">Introduction to SuttaCentral</a> 
 * <a href="https://suttacentral.net/methodology" target="_blank">SuttaCentral's methodology</a>
@@ -15,7 +15,7 @@ SuttaCentral Voice allows people to hear the Buddha's words through an audio rea
 
 </details>
 
-### Using SuttaCentral Voice
+### Wie funktioniert SuttaCentral Voice?
 
 To get started with SuttaCentral Voice, just enter some text into the search field.You can enter a phrase or several keywords. To find a particular sutta such as MN1, just enter "mn1" in the search field. To find multiple suttas at once, separate the sutta references with a comma (for example, “an8.71 <span aria-label="comma"> </span><span aria-hidden="true">,</span> mn32 <span aria-label="comma"> </span><span aria-hidden="true">,</span> dn21”). If you’d like to have some suttas suggested to you click on the “Inspire Me!” button. You can change the reading voice and other settings via the gear icon and download individual suttas through the "Other Resources" menu on each sutta page.
 <a href="https://github.com/sc-voice/sc-voice/wiki/ToC#using-suttacentral-voice-assistant" target="_blank">(more...)</a>
