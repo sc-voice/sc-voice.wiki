@@ -1,3 +1,5 @@
+[Deutsch (German)](https://github.com/sc-voice/sc-voice/wiki/Home-(Deutsch))
+
 ### Welcome to SuttaCentral Voice! 
 
 This app is being developed for those using screen readers such as JAWS, NVDA, and ChromeVox, but, sighted users may also find it a helpful way to explore the teachings of the Buddha. 
