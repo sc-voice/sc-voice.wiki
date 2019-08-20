@@ -4,7 +4,7 @@
 * [Settings](https://github.com/sc-voice/sc-voice/wiki/Settings) describes the available settings
 * [Support Policy](https://github.com/sc-voice/sc-voice/wiki/Support-Policy) clarifies the distinction between Supported and Legacy content
 * [Sutta Player](https://github.com/sc-voice/sc-voice/wiki/Sutta-Player) offers bi-lingual segment-by-segment audio playback of any sutta
-* [Voices](https://github.com/sc-voice/sc-voice/wiki/Voices) describes the various voices used by SuttaCentral Voice Assistant
+* [Voices](https://github.com/sc-voice/sc-voice/wiki/Voices) describes the various voices used by SuttaCentral Voice
 
 ### Engineering and Development
 * [Installation: Developer](https://github.com/sc-voice/sc-voice/wiki/Installation:-Developer) provides instructions on setting up Voice development environment
