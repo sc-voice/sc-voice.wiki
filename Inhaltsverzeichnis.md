@@ -11,5 +11,4 @@
 
 * [Installation: Entwickler](https://github.com/sc-voice/sc-voice/wiki/Installation:-Developer) enthält Instruktionen, wie man eine Entwicklerumgebung für Voice einrichtet (Englisch).
 * [Aussprachefehler](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations) zählt Wörter auf, die von Amy oder Raveena (englische Stimmen) falsch ausgesprochen werden (Englisch).
-* [Releaseplan](https://github.com/sc-voice/sc-voice/wiki/Release-Plan) führt die Funktionen auf, an denen für die nächste Version gearbeitet wird (Englisch).
 * [URL-Format:](https://github.com/sc-voice/sc-voice/wiki/URL-Format) über Links zu externen Webseiten (Englisch).
