@@ -5,7 +5,7 @@
 * [Einstellungen](https://github.com/sc-voice/sc-voice/wiki/Settings) beschreibt, wie Sie Voice nach Ihren Wünschen konfigurieren können.
 * [Richtlinien zur Unterstützung](https://github.com/sc-voice/sc-voice/wiki/Support-Policy) erklärt den Unterschied zwischen Texten, die unterstützt werden, und ‚Legacy‘-Texten.
 * [Der Suttaplayer](https://github.com/sc-voice/sc-voice/wiki/Sutta-Player) spielt jedes Sutta als zweisprachige Audiowiedergabe Segment für Segment ab.
-* [Stimmen](https://github.com/sc-voice/sc-voice/wiki/Voices) gibt eine Beschreibung der verschiedenen Stimmen, die SuttaCentral Voice benutzt.
+* [Stimmen](https://github.com/sc-voice/sc-voice/wiki/Voices) gibt eine Beschreibung der verschiedenen Lesestimmen, die SuttaCentral Voice benutzt.
 
 ### Technik und Entwicklung
 
