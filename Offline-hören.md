@@ -8,7 +8,7 @@ Zum Offline hören mit einem Handy oder einem anderen Audiogerät laden Sie am b
 
 ![download link](https://github.com/sc-voice/sc-voice/blob/master/src/assets/download_sutta.png)
 
-Kopieren Sie die Audiodatei auf Ihr Handy oder Audiogerät (zum Hören auf dem iPhone s. unten).
+Kopieren Sie die heruntergeladene Audiodatei auf Ihr Handy oder Audiogerät (zum Hören auf dem iPhone s. unten).
 
 ### Suttas auf dem iPhone hören
 
