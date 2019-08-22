@@ -4,9 +4,11 @@ Zum Offline hören mit einem Handy oder einem anderen Audiogerät laden Sie am b
 
 ### Audiodateien herunterladen
 
-Öffnen Sie die SuttaCentral Voice-Webseite und suchen Sie ein oder mehrere Sutta(s). Neben dem „Start“-Schalter sehen Sie einen Download-Pfeil, mit dem sie ein einzelnes Sutta oder mehrere Suttas herunterladen können. Kopieren Sie die Audiodatei auf Ihr Handy oder Audiogerät (zum Hören auf dem iPhone s. unten).
+Öffnen Sie die SuttaCentral Voice-Webseite und suchen Sie ein oder mehrere Sutta(s). Neben dem „Start“-Schalter sehen Sie einen Download-Pfeil, mit dem sie ein einzelnes Sutta oder mehrere Suttas herunterladen können.
 
-2 Bildschirmfotos
+![download link](https://github.com/sc-voice/sc-voice/blob/master/src/assets/download_sutta.png)
+
+Kopieren Sie die Audiodatei auf Ihr Handy oder Audiogerät (zum Hören auf dem iPhone s. unten).
 
 ### Suttas auf dem iPhone hören
 
