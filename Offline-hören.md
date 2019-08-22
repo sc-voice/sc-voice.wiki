@@ -4,7 +4,7 @@ Zum Offline hören mit einem Handy oder einem anderen Audiogerät laden Sie am b
 
 ### Audiodateien herunterladen
 
-Öffnen Sie die SuttaCentral Voice-Webseite auf einem Desktop-Computer und suchen Sie ein oder mehrere Sutta(s). Neben dem „Start“-Schalter sehen Sie einen Download-Pfeil, mit dem sie ein einzelnes Sutta oder mehrere Suttas herunterladen können.
+Öffnen Sie die SuttaCentral Voice-Webseite auf einem Desktop-Computer und suchen Sie ein oder mehrere Sutta(s). Neben dem „Start“-Schalter sehen Sie einen Download-Pfeil, mit dem Sie ein einzelnes Sutta oder mehrere Suttas herunterladen können.
 
 ![download link](https://github.com/sc-voice/sc-voice/blob/master/src/assets/download_sutta.png)
 
