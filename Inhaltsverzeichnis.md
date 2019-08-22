@@ -1,6 +1,6 @@
 ### Wie funktioniert SuttaCentral Voice?
 
-* [Offline hören](https://github.com/sc-voice/sc-voice/wiki/Offline-Listening) erklärt, wie Sie Suttas auf Ihrem Telefon oder einem anderen Audiogerät anhören können.
+* [Offline hören](https://github.com/sc-voice/sc-voice/wiki/Offline-Listening) erklärt, wie Sie Suttas auf Ihrem Handy oder einem anderen Audiogerät anhören können.
 * [Suche](https://github.com/sc-voice/sc-voice/wiki/Search) gibt Ihnen Tipps, wie Sie die Suttas finden, die Sie möchten.
 * [Einstellungen](https://github.com/sc-voice/sc-voice/wiki/Settings) beschreibt, wie Sie Voice nach Ihren Wünschen konfigurieren können.
 * [Richtlinien zur Unterstützung](https://github.com/sc-voice/sc-voice/wiki/Support-Policy) erklärt den Unterschied zwischen Texten, die unterstützt werden, und ‚Legacy‘-Texten.
