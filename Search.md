@@ -38,6 +38,9 @@ Sutta documents sometimes combine multiple short suttas into a single document. 
 * `AN 1.2` also returns the document having suttas AN 1.1 through AN 1.10
 * `an1.2` also returns the document having suttas AN 1.1 through AN 1.10
 
+#### Search for Pali text
+When entering Pali text in the search box the diacritical marks don't matter for the search result. However the number and order of letters need to be correct.
+
 #### Scoring relevance
 Search results are prioritized in descending order by relevance score.
 Each search result shows its relevance score (e.g., `matches: 5 or 180`).
