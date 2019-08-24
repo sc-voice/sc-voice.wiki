@@ -114,7 +114,7 @@ _Settings:Search settings_
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/public/img/playall.png"><img
     src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/public/img/playall.png" height="200px"/></a>
 
-You can listen to the suttas listed in the search results. Just click Play All.
+You can listen to the suttas listed in the search results. Just click "Play" directly under the result summary.
 
 ### FAQ
 ##### Why are my results different than SuttaCentral.net search?
