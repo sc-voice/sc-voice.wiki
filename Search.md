@@ -38,54 +38,20 @@ Sutta documents sometimes combine multiple short suttas into a single document. 
 * `AN 1.2` also returns the document having suttas AN 1.1 through AN 1.10
 * `an1.2` also returns the document having suttas AN 1.1 through AN 1.10
 
+You can also enter a list of suttas for a playlist. When multiple suttas are returned, they are normally shown alphabetically. However, in this case, the suttas returned will be ordered as requested:
+
+* `MN1, SN2.3, AN1.1`
+
 #### Search for Pali text
 When entering Pali text in the search box the diacritical marks don't matter for the search result. However the number and order of letters need to be correct.
 
 #### Scoring relevance
-Search results are prioritized in descending order by relevance score.
-Each search result shows its relevance score (e.g., `matches: 5 or 180`).
-The first number (e.g., 5) is the relevance score.
-The second number (e.g., 180) is the number of text segments in the sutta.
+Search results are prioritized in descending order by relevance score. Relevance is calculated based on:
 
-Text segments were introduced by Bhante Sujato in his translations
-to formally encapsulate atomic units of meaning. Text segments can be short:
+* *M*: The more matches, the more relevance. This will be 1 or greater for a matching sutta.
+* *F*: The fraction of matching translation segments. A short sutta with a few matches is more relevant than a larger suttas with the same number of matches. This number will always be less than 1.
 
-```
-Why is that?
-```
-
-And text segments can be long:
-
-```
-But he doesn’t conceive extinguishment, 
-he doesn’t conceive regarding extinguishment, 
-he doesn’t conceive as extinguishment, 
-he doesn’t conceive that ‘extinguishment is mine’, 
-he doesn’t take pleasure in extinguishment.
-```
-
-Segments are multi-lingual in design and bi-lingual in practice.
-This means that each segment typically has two _segment language lines_:
-
-```
-    en: He directly knows extinguishment as extinguishment.
-    pli: Nandī dukkhassa mūlan’ti—
-```
-
-The relevance score is computed as the number of matching segment language lines in a sutta.
-For example, when searching for "extinguishment", 
-the following segment only adds 1 to the relevance
-score even though "extinguishment" occurs twice:
-
-```
-He directly knows extinguishment as extinguishment.
-```
-
-Note that the relevance score will double for segments with bi-lingual matches.
-For example, searching for "Sāriputta" yields high relevance scores since "Sāriputta"
-occurs in both English and Pali segment language lines:
-
-> MN 12 The Longer Discourse on the Lion’s Roar **matches: 174 of 356**
+The relevance score is simply **M+F**. For example, a 100 segment sutta with 2 matching segments would have a relevance score of 2.02. NOTE: segments are the smallest unit of translation such as a single sentence, phrase or short paragraph as chosen by the primary translator.
 
 #### Regular expressions
 Many people on SuttaCentral have been using `grep` for search. 
