@@ -31,7 +31,6 @@ The language and translator name can be omitted. The default language is English
 
 * `MN 1` is equivalent to `mn1/en/sujato` (Supported)
 * `Sn1.1` is equivalent to `sn1.1/en/sujato` (Supported)
-* `Thag 2.1` is equivalent to `thag2.1/en/sujato` (Legacy)
 
 Sutta documents sometimes combine multiple short suttas into a single document. You can enter the specific sutta directly by number or use the entire range:
 
