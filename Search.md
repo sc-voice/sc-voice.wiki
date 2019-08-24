@@ -7,7 +7,7 @@ When that no longer suffices, this document may help.
 SuttaCentral Voice search comprises different search strategies prioritized as follows:
 
 1. **Sutta Search:** if you enter the acronym for a sutta, it will be returned. E.g., `mn1`, `MN 1`
-1. **Phrase Search:** if you enter text that that is not an acronym for a sutta, that text is used for a verbatim phrase search. E.g., `blue, yellow`, `root of suffering`
+1. **Phrase Search:** if you enter text that is not an acronym for a sutta, that text is used for a verbatim phrase search. E.g., `blue, yellow`, `root of suffering`
 1. **Keyword Search:** if a verbatim search is unsuccessful, the search text will be broken up into "words" as separated by spaces. Suttas having ALL the words will be shown. E.g., 'blue yellow', `what is the root of suffering`. The text in those examples cannot be found verbatim, but there can be found results containing both "blue" and "yellow", or containing "what", "is", "the", "root", "of", and "suffering".
 
 Since there are multiple search strategies, what you type affects your search results.
