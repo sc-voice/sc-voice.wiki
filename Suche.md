@@ -37,7 +37,7 @@ Manchmal besteht ein Suttadokument aus mehreren kurzen Suttas. Sie können die I
 
 Sie können auch mehrere Suttas für Ihre persönliche Wiedergabeliste eingeben. Wenn mehrere Suttas als ERgebnis angezeigt werden, sind sie normalerweise alphabetisch geordnet. In diesem Fall werden sie jedoch in der gewünschten Reihenfolge angezeigt:
 
-* `M23, SN12.3, AN4.85`
+* `MN23, SN12.3, AN4.85`
 
 #### Suche nach Palitext
 Wenn Sie Palitext in das Suchfeld eingeben, spielen diakritische Zeichen für das Suchergebnis keine Rolle. Die Anzahl und Reihenfolge der Buchstaben muss jedoch korrekt sein.
