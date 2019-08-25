@@ -57,7 +57,7 @@ The relevance score is simply **M+F**. For example, a 100 segment sutta with 2 m
 2 + 2/100 = 2 + 0.02 = 2.02
 ``` 
 
-NOTE: segments are the smallest unit of translation such as a single sentence, phrase or short paragraph as chosen by the primary translator.
+NOTE: Segments are the smallest unit of text such as a single sentence, phrase or short paragraph structured according to semantic units in the root text (Pali).
 
 #### Regular expressions
 Many people on SuttaCentral have been using `grep` for search. 
