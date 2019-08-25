@@ -83,9 +83,7 @@ If you need more search results, just change the maximum in
 _Settings:Search settings_
 
 #### Sutta Playlists
-![download link](https://github.com/sc-voice/sc-voice/blob/master/src/assets/playall-en.png)
-<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/public/img/playall.png"><img
-    src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/public/img/playall.png" height="200px"/></a>
+![download link](https://github.com/sc-voice/sc-voice/blob/master/src/assets/playall-en.png height="200px")
 
 You can listen to the suttas listed in the search results. Just click "Play" directly under the result summary.
 
