@@ -80,7 +80,7 @@ all suttas with either spelling.
 #### Number of Search Results 
 The number of search results is constrained initially to 5. Limiting search results gives you something useful quickly. 
 If you need more search results, just change the maximum in 
-_Settings:Search settings_
+_Settings:Search results_
 
 #### Sutta Playlists
 ![download link](https://github.com/sc-voice/sc-voice/blob/master/src/assets/play-all-de.png)
