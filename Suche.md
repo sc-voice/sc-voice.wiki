@@ -35,7 +35,7 @@ Manchmal besteht ein Suttadokument aus mehreren kurzen Suttas. Sie können die I
 * `AN 1.2` zeigt ebenfalls das Dokument, das die Suttas von AN 1.1 bis AN 1.10 enthält.
 * `an1.2` zeigt ebenfalls das Dokument, das die Suttas von AN 1.1 bis AN 1.10 enthält.
 
-Sie können auch mehrere Suttas für Ihre persönliche Wiedergabeliste eingeben. Wenn mehrere Suttas als ERgebnis angezeigt werden, sind sie normalerweise alphabetisch geordnet. In diesem Fall werden sie jedoch in der gewünschten Reihenfolge angezeigt:
+Sie können auch mehrere Suttas für Ihre persönliche Wiedergabeliste eingeben. Wenn mehrere Suttas als Ergebnis angezeigt werden, sind sie normalerweise alphabetisch geordnet. In diesem Fall werden sie jedoch in der gewünschten Reihenfolge angezeigt:
 
 * `MN23, SN12.3, AN4.85`
 
