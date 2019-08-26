@@ -1,11 +1,8 @@
 SuttaCentral Voice is customizable and has individual settings for many features.
 
-<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/public/img/settings.png"><img
-    src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/public/img/settings.png"/></a>
+![download link](https://github.com/sc-voice/sc-voice/blob/master/src/assets/wheel-en.png)
 
-Click on either of the gear icons to open SuttaCentral Voice Settings. 
-The top icon is in a familiar place for visual users.
-The bottom icon is tab-navigable for assisted user convenience.
+Click on the gear icon in the top right corner to open SuttaCentral Voice Settings. 
 
 ### Saving Settings
 
