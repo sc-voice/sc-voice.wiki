@@ -6,5 +6,5 @@ Click on the gear icon in the top right corner to open SuttaCentral Voice Settin
 
 ### Saving Settings
 
-`Settings > General > Store settings in web browser cookies`
+Settings > General > Store settings in web browser cookies
 
