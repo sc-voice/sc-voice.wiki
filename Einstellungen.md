@@ -4,6 +4,6 @@ In SuttaCentral Voice können Sie viele Parameter nach Ihren Wünschen einstelle
 
 Klicken Sie auf das Zahnradsymbol rechts oben, um die Einstellungen zu öffnen.
 
-Einstellungen speichern
+### Einstellungen speichern
 
 Einstellungen > Allgemein > Einstellungen mittels Webbrowser-Cookies speichern
