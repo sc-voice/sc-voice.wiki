@@ -5,9 +5,9 @@ Die einfachste Anleitung für die Suchfunktion lautet: „Tippe ein, was du hör
 ### Die Suchfunktion verstehen
 Die Suche auf SuttaCentral Voice umfasst verschiedene Suchstrategien in folgender Rangfolge:
 
-1. **Suche nach einem Sutta:** Wenn Sie das Kürzel für ein Sutta kennen, erscheint dieses Sutta als Ergebnis; z. B. `mn1`, `MN 1`.
-1. **Suche nach einer Wendung:** Geben Sie Text ein, der kein Kürzel für ein Sutta darstellt, wird nach dieser Wendung im Wortlaut gesucht; z. B. `Gold und Silber` `wurzel des leidens` (Groß- oder Kleinschreibung spielt keine Rolle).
-1. **Suche nach Schlüsselwörtern:** Führt eine Suche nach dem Wortlaut nicht zum Erfolg, wird der Suchtext anhand der Leerzeichen in einzelne Wörter aufgebrochen, und es werden Suttas angezeigt, die ALLE Wörter enthalten; z. B. `gold silber`, `was ist die wurzel des leidens`. Der in den Beispielen angegebene Text kann nicht als Wendung im Wortlaut gefunden werden, aber es können Ergebnisse gefunden werden, die sowohl „gold“ als auch „silber“ enthalten, bzw. „was“, „ist“, „die“, „wurzel“, „des“ und „leidens“.
+1. **Suche nach einem Sutta:** Wenn Sie das Kürzel für ein Sutta kennen, erscheint dieses Sutta als Ergebnis; z. B. „mn1“, „MN 1“.
+1. **Suche nach einer Wendung:** Geben Sie Text ein, der kein Kürzel für ein Sutta darstellt, wird nach dieser Wendung im Wortlaut gesucht; z. B. „Gold und Silber“, „wurzel des leidens“ (Groß- oder Kleinschreibung spielt keine Rolle).
+1. **Suche nach Schlüsselwörtern:** Führt eine Suche nach dem Wortlaut nicht zum Erfolg, wird der Suchtext anhand der Leerzeichen in einzelne Wörter aufgebrochen, und es werden Suttas angezeigt, die ALLE Wörter enthalten; z. B. „gold silber“, „was ist die wurzel des leidens“. Der in den Beispielen angegebene Text kann nicht als Wendung im Wortlaut gefunden werden, aber es können Ergebnisse gefunden werden, die sowohl „gold“ als auch „silber“ enthalten, bzw. „was“, „ist“, „die“, „wurzel“, „des“ und „leidens“. Da sie einzelnen Wörter an unterschiedlichen Stellen im Sutta auftreten können, kann es sein, dass das Suchergebnis nicht dem gesuchten Tehma entspricht.
 
 Da mehrere Suchstrategien ablaufen, beeinflusst Ihre Eingabe das Suchergebnis. Suche nach einem Sutta ist die schnellste und Suche nach Schlüsselwörtern die langsamste Suchstrategie (da die beiden anderen Strategien zuvor ohne Erfolg versucht worden sind). Suche nach einer Wendung ist chirurgisch genau, wohingegen Suche nach Schlüsselwörtern ein breiteres Spektrum an Möglichkeiten abdeckt.
 
