@@ -3,7 +3,7 @@
 * [Offline hören](https://github.com/sc-voice/sc-voice/wiki/Offline-h%C3%B6ren) erklärt, wie Sie Suttas auf Ihrem Handy oder einem anderen Audiogerät anhören können.
 * [Suche](https://github.com/sc-voice/sc-voice/wiki/Suche) gibt Ihnen Tipps, wie Sie die Suttas finden, die Sie hören möchten.
 * [Einstellungen](https://github.com/sc-voice/sc-voice/wiki/Einstellungen) beschreibt, wie Sie Voice nach Ihren Wünschen konfigurieren können.
-* [Segmentierungstechnik]() erläutert die technische Grundlage, auf der SuttaCentral Voice aufgebaut ist.
+* [Segmentierungstechnik](https://github.com/sc-voice/sc-voice/wiki/Segmentation-Technology) erläutert die technische Grundlage, auf der SuttaCentral Voice aufgebaut ist.
 * [Support-Richtlinien](https://github.com/sc-voice/sc-voice/wiki/Support%E2%80%90Richtlinien) erklärt den Unterschied zwischen Texten, die unterstützt werden, und ‚Legacy‘-Texten.
 * [Der Suttaplayer](https://github.com/sc-voice/sc-voice/wiki/Sutta-Player) spielt jedes Sutta als zweisprachige Audiowiedergabe Segment für Segment ab.
 * [Lesestimmen](https://github.com/sc-voice/sc-voice/wiki/Voices) gibt eine Beschreibung der verschiedenen Lesestimmen, die SuttaCentral Voice benutzt.
