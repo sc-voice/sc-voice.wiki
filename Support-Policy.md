@@ -1,18 +1,19 @@
-SuttaCentral Voice Assistant provides the following levels of support:
+SuttaCentral Voice provides the following levels of support:
 
 ### Supported
-Supported content is actively maintained with priority given to semantic errors. Priorities are used to allocate resources as available:
+Supported content is actively maintained by SuttaCentral, and any change that is made to the texts will be transferred to SuttaCentral Voice. Text supported by SuttaCentral is everything that is available in segmented form (see [Segmentation Technology]()). On top of what is maintained by SuttaCentral, SuttaCentral Voice can still adapt phonetic errors for the different reading voices; this is however sometimes limited by the way the voices are programmed by the original provider.
 
-1. **Semantic errors** (e.g., "good" vs. "bad")
-1. **Semantic misspellings** (e.g. "felling" vs. "feeling")
-1. Phonetic errors (e.g., "un-wholesome" vs. "unwholesome" or "one lives" vs. "two lives")
-1. Spelling variants (e.g., "favorite" vs. "favourite")
+* Supported texts will be displayed segment by segment in Voice.
+* If desired they can be matched with the respective Pali segments and read out line by line as a bilingual text (Settings > Languages > Show Pali and translation text).
+* Supported texts are what SuttaCentral Voice search is scanning through when you enter a search request.
 
-Please report errors at [SuttaCentral discussion forum](https://discourse.suttacentral.net) under "Feedback". Errors can have multiple causes as well as remedies. For example, the [phonetic error](https://github.com/sc-voice/sc-voice/issues/1) of "one lives" vs. "two lives" is actually a bug with Amazon Polly Web Service, it is not a bug in SuttaCentral. Problems reported in the discussion forum will be triaged and assigned to relevant Github issues or dealt with immediately.
+Please report any errors you may notice at [SuttaCentral discussion forum](https://discourse.suttacentral.net) under "Feedback". Errors can have multiple causes as well as remedies. For example, the [phonetic error](https://github.com/sc-voice/sc-voice/issues/1) of "one lives" vs. "two lives" is actually a bug with Amazon Polly Web Service, it is not a bug in SuttaCentral. Problems reported in the discussion forum will be triaged and assigned to relevant Github issues or dealt with immediately.
 
 ### Legacy
-Legacy content comprises historical document that are regularly added to SuttaCentral in order to provide historical context. Per Bhante Sujato:
+Legacy content comprises all texts on SuttaCentral that are not segmented. This distinction is not related to the quality of the translation, but simply reflects the technical status of the texts.
 
-> Problem is, the translations themselves are often terrible. I don’t just mean that they are awkwardly phrased and not entirely accurate. They frequently completely miss the point of the text, for example by taking a list of doctrinal terms and trying to construe it as if it were a sentence.
+* Legacy texts will not be displayed segment by segment in Voice.
+* They can't be matched with the respective Pali segments and read out line by line as a bilingual text.
+* Legacy texts are not scanned by SuttaCentral Voice search.
 
-However, we may have introduced errors in the process of adding these documents to SuttaCentral. In this specific case, please report errors at [SuttaCentral discussion forum under "Feedback"](https://discourse.suttacentral.net/).
+In case you notice any errors that might have been introduced in the process of adding these documents to SuttaCentral, please report them at [SuttaCentral discussion forum](https://discourse.suttacentral.net/) under "Feedback".
