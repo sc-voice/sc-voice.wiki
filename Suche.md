@@ -52,7 +52,7 @@ Der Relevanzwert ergibt sich einfach als **Summe T + V**. Ein Sutta mit 100 Segm
 
 `2 + 2/100 = 2 + 0,02 = 2,02`
 
-ANMERKUNG: Segmente sind die kleinsten Texteinheiten wie ein Satz, eine Wendung oder ein kurzer Abschnitt und sind nach den semantischen Einheiten des Quelltextes (Pali) gegliedert (siehe [Segmentierungstechnik](https://github.com/sc-voice/sc-voice/wiki/Segmentation-Technology)).
+ANMERKUNG: Segmente sind die kleinsten Texteinheiten wie ein Satz, eine Wendung oder ein kurzer Abschnitt und sind nach den semantischen Einheiten des Quelltextes (Pali) gegliedert (siehe [Segmentierungstechnik](https://github.com/sc-voice/sc-voice/wiki/Segmentierungstechnik)).
 
 #### Reguläre Ausdrücke
 Viele Benutzer von SuttaCentral nutzen Grep für die Suche. Das Grep-Programm ist sehr leistungsstark und unterstützt auch die Möglichkeit, Treffer über [reguläre Ausdrücke](https://www.google.com/search?q=grep+-E+option) zu finden. SuttaCentral Voice unterstützt Grep mit regulären Ausdrücken (z. B. `wurzel.*leiden`).
