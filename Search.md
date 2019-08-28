@@ -49,7 +49,7 @@ When entering Pali text in the search box the diacritical marks don't matter for
 Search results are prioritized in descending order by relevance score. Relevance is calculated based on:
 
 * *M*: The more matches, the more relevance. This will be 1 or greater for a matching sutta.
-* *F*: The fraction of matching translation segments. A short sutta with a few matches is more relevant than a larger suttas with the same number of matches. This number will always be less than 1 (see [Segmentation Technology](https://github.com/sc-voice/sc-voice/wiki/Segmentation-Technology).
+* *F*: The fraction of matching translation segments. A short sutta with a few matches is more relevant than a larger suttas with the same number of matches. This number will always be less than 1 (see [Segmentation Technology](https://github.com/sc-voice/sc-voice/wiki/Segmentation-Technology)).
 
 The relevance score is simply **M+F**. For example, a 100 segment sutta with 2 matching segments would have a relevance score of: 
 
