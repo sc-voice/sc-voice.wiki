@@ -51,13 +51,13 @@ Search results are prioritized in descending order by relevance score. Relevance
 * *M*: The more matches, the more relevance. This will be 1 or greater for a matching sutta.
 * *F*: The fraction of matching translation segments. A short sutta with a few matches is more relevant than a larger suttas with the same number of matches. This number will always be less than 1.
 
-The relevance score is simply **M+F**. For example, a 100 segment sutta with 2 matching segments (see [Segmentation Technology](https://github.com/sc-voice/sc-voice/wiki/Segmentation-Technology)) would have a relevance score of: 
+The relevance score is simply **M+F**. For example, a 100 segment sutta with 2 matching segments would have a relevance score of: 
 
 ```
 2 + 2/100 = 2 + 0.02 = 2.02
 ``` 
 
-NOTE: Segments are the smallest units of text such as a single sentence, phrase or short paragraph structured according to semantic units in the root text (Pali).
+NOTE: Segments are the smallest units of text such as a single sentence, phrase or short paragraph structured according to semantic units in the root text (Pali).  (See [Segmentation Technology](https://github.com/sc-voice/sc-voice/wiki/Segmentation-Technology))
 
 #### Regular expressions
 Many people on SuttaCentral have been using `grep` for search. 
