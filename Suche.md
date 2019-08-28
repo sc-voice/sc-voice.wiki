@@ -46,7 +46,7 @@ Wenn Sie Palitext in das Suchfeld eingeben, spielen diakritische Zeichen für da
 Suchergebnisse werden nach Relevanzwert in absteigender Reihenfolge angeordnet. Der Relevanzwert berechnet sich folgendermaßen:
 
 * *T (Treffer)*: Je mehr Treffer, umso höher der Relevanzwert. Dieser Wert ist stets eine ganze Zahl und ist 1 oder größer für jedes Sutta mit Treffer(n).
-* *V (Verhältnis)*: Das Verhältnis zwischen Anzahl der Treffer und Anzahl der Segmente. Ein kurzes Sutta mit einigen Treffern hat eine höhere Relevanz als ein langes Sutta mit der gleichen Anzahl an Treffern. Dieser Wert ist immer ein Bruchteil von 1. Ein Sutta mit 100 Segmenten, das 2 Treffer für den Suchbegriff enthält, hätte einen V-Wert von zwei Hundertstel (siehe [Segmentierungstechnik]().
+* *V (Verhältnis)*: Das Verhältnis zwischen Anzahl der Treffer und Anzahl der Segmente. Ein kurzes Sutta mit einigen Treffern hat eine höhere Relevanz als ein langes Sutta mit der gleichen Anzahl an Treffern. Dieser Wert ist immer ein Bruchteil von 1. Ein Sutta mit 100 Segmenten, das 2 Treffer für den Suchbegriff enthält, hätte einen V-Wert von zwei Hundertstel (siehe [Segmentierungstechnik](https://github.com/sc-voice/sc-voice/wiki/Segmentation-Technology).
 
 Der Relevanzwert ergibt sich einfach als **Summe T + V**. Ein Sutta mit 100 Segmenten, das 2 Treffer für den Suchbegriff enthält, hätte dann:
 
