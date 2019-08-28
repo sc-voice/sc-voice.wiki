@@ -2,6 +2,7 @@
 * [Offline Listening](https://github.com/sc-voice/sc-voice/wiki/Offline-Listening) shows you how to listen to suttas on your phone
 * [Search](https://github.com/sc-voice/sc-voice/wiki/Search) gives you tips on finding the sutta(s) you want
 * [Settings](https://github.com/sc-voice/sc-voice/wiki/Settings) describes the available settings
+* [Segmentation Technology](https://github.com/sc-voice/sc-voice/wiki/Segmentation-Technology) explains the technical basis on which SuttaCentral Voice is built.
 * [Support Policy](https://github.com/sc-voice/sc-voice/wiki/Support-Policy) clarifies the distinction between Supported and Legacy content
 * [Sutta Player](https://github.com/sc-voice/sc-voice/wiki/Sutta-Player) offers bi-lingual segment-by-segment audio playback of any sutta
 * [Voices](https://github.com/sc-voice/sc-voice/wiki/Voices) describes the various voices used by SuttaCentral Voice
