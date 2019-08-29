@@ -1,4 +1,4 @@
-<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/public/img/sutta-player.png"><img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/public/img/sutta-player.png" height=500></a>
+![download link](https://github.com/sc-voice/sc-voice/blob/master/src/assets/sutta-player-en.png)
 
 The Sutta Player plays sutta text segments, 
 speaking Pāli and translated text in alternation.
