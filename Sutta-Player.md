@@ -15,8 +15,8 @@ With playback paused, you can navigate to different text segments:
 #### Customization
 Click on _Settings_ to customize Sutta Player:
 
-* Choose which language(s) to display and speak (e.g., Pāli and translated, Pāli only, translated only).
-* Choose which launch sound to play or none.
+* Choose which language(s) to display and speak (e.g., Pali and translation text, only Pali text, only translation text).
+* Choose which bell sound to play or none.
 
 #### Limitations
 Playback requires an internet connection, since the audio for each spoken text segment is retrieved as needed. This "speak-on-demand" interaction lets you skip around a sutta quickly, sampling sound bites here and there. However, you'll need that internet connection.  For walking meditation, you may wish to consider [[Offline Listening]]
