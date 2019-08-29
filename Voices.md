@@ -12,7 +12,7 @@ Russell is a male Australian voice with a speed intermediate between Amy and Rav
 Raveena is a female Indian voice chosen for speed, clarity and neutral emotional affect. Raveena speaks at a fast rate and is suited for review of familiar material. Raveena's pronunciation of Pali is more accurate than Amy's, but still lacks full phonemes.
 
 ### Matthew (en-US)
-Matthew is male voice chosen for speed, clarity and neutral emotional affect. Matthew is even faster than Raveena but does not pronounce Pali words as accurately. Voice relies on the standard Matthew style. It does not use the newscaster style, which has excessive [emotional affect](https://docs.aws.amazon.com/polly/latest/dg/ntts-newscaster.html).
+Matthew is a male voice chosen for speed, clarity and neutral emotional affect. Matthew is even faster than Raveena but does not pronounce Pali words as accurately. Voice relies on the standard Matthew style. It does not use the newscaster style, which has excessive [emotional affect](https://docs.aws.amazon.com/polly/latest/dg/ntts-newscaster.html).
 
 ### Aditi (hi-IN)
 Aditi is a female voice with full Hindi phonemes that are well-matched with Pali. However, Aditi's cadence is conversational and imprecise. In particular, Aditi's vowels aren't the proper length. Pali long vowels should be exactly twice the length of short vowels. This is critical because vowel length allows us to hear the difference between _ananda_ and _ānanda_ (ananda means unhappy; ānanda means very happy). Lastly, chanting should be resonant and immersive. Consult a human for proper chanting cadence. 
