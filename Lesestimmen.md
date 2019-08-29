@@ -1,6 +1,6 @@
 SuttaCentral Voice benutzt verschiedene Lesestimmen, je nach Vorliebe der Benutzer und/oder Kontext. Diese Stimmen erfüllen einen Zweck, aber sie stellen keine ideale Lösung dar. Sie sind einfach das Beste, was im Moment möglich ist. Wenn Sie eine gute Anleitung zum Chanten wünschen, wenden Sie sich bitte an ordinierte Personen.
 
-### Vivki (de-DE)
+### Vicki (de-DE)
 
 Vicki ist die deutsche Stimme von SuttaCentral Voice. Es ist eine weibliche Stimme mit klarer, verständlicher Aussprache. Vicki kann Paliwörter nur näherungsweise aussprechen, da ihr die erforderlichen Phoneme fehlen.
 
