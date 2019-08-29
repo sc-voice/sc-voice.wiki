@@ -6,7 +6,7 @@
 * [Segmentierungstechnik](https://github.com/sc-voice/sc-voice/wiki/Segmentierungstechnik) erläutert die technische Grundlage, auf der SuttaCentral Voice aufgebaut ist.
 * [Support-Richtlinien](https://github.com/sc-voice/sc-voice/wiki/Support%E2%80%90Richtlinien) erklärt den Unterschied zwischen Texten, die unterstützt werden, und ‚Legacy‘-Texten.
 * [Der Suttaplayer](https://github.com/sc-voice/sc-voice/wiki/Sutta-Player) spielt jedes Sutta als zweisprachige Audiowiedergabe Segment für Segment ab.
-* [Lesestimmen](https://github.com/sc-voice/sc-voice/wiki/Voices) gibt eine Beschreibung der verschiedenen Lesestimmen, die SuttaCentral Voice benutzt.
+* [Lesestimmen](https://github.com/sc-voice/sc-voice/wiki/Lesestimmen) gibt eine Beschreibung der verschiedenen Lesestimmen, die SuttaCentral Voice benutzt.
 
 ### Technik und Entwicklung
 
