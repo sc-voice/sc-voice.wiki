@@ -3,13 +3,11 @@ Listening to SuttaCentral Voice on a phone is challenging. The most annoying iss
 For offline listening with a phone, it is best to download an audio file from SuttaCentral Voice. A downloaded file can be loaded onto your phone for offline listening. The SuttaCentral Voice web page is not intended for mobile listening. Mobile devices are powerful, but using a web browser on a phone requires a lot of battery power. Instead of using a mobile web browser, listen directly to the downloaded audio file for offline listening. This is particularly important for iPhones, which place severe restrictions on HTML5 Audio elements.
 
 ### Downloading Audio Files
-On a desktop computer, browse to the SuttaCentral Voice web page and search for a sutta.
-
-1. Open the **Other Resources** details
-1. Click the first link to download the MP3 audio file
-1. Copy the audio file to your phone (see below for iPhone instructions)
+On a desktop computer, browse to the SuttaCentral Voice web page and search for one or more sutta(s). Next to the Play button you see an arrow for download. Click it to download the selected sutta(s).
 
 ![download link](https://github.com/sc-voice/sc-voice/blob/master/src/assets/download-mp3.png)
+
+Copy the audio file to your phone or other audio device (see below for iPhone instructions).
 
 ### Listen to Suttas on iPhone
 To listen to an audio file on an iPhone:
