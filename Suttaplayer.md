@@ -14,7 +14,7 @@ Wenn die Wiedergabe pausiert ist, können Sie zwischen Textsegmenten navigieren:
 In den Einstellungen können Sie den Suttaplayer konfigurieren:
 
 * Wählen Sie die Sprache(n) aus, die Sie wiedergeben wollen, z. B. Palitext und Übersetzung, nur Palitext, nur Übersetzung.
-* Wählen Sie, mit welchem Gong das Sutta abgespielt werden soll, oder ob Sie es ohne Gong wollen.
+* Wählen Sie, mit welchem Gong das Sutta wiedergegeben werden soll, oder ob Sie es ohne Gong wollen.
 
 ### Grenzen
 
