@@ -2,7 +2,7 @@
 
 The Sutta Player plays sutta text segments, 
 speaking Pāli and translated text in alternation.
-Click the bottom play/pause button to start/stop audio playback.
+Click the bottom left play/pause button to start/stop audio playback.
 Playback will continue section by section till the end of the sutta or playlist.
 
 ### Navigation
