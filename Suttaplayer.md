@@ -13,9 +13,9 @@ Wenn die Wiedergabe pausiert ist, können Sie zwischen Textsegmenten navigieren:
 
 In den Einstellungen können Sie den Suttaplayer konfigurieren:
 
-* Wählen Sie die Sprache(n) aus, die Sie abspielen wollen, z. B. Palitext und Übersetzung, nur Palitext, nur Übersetung.
+* Wählen Sie die Sprache(n) aus, die Sie wiedergeben wollen, z. B. Palitext und Übersetzung, nur Palitext, nur Übersetzung.
 * Wählen Sie, mit welchem Gong das Sutta abgespielt werden soll, oder ob Sie es ohne Gong wollen.
 
 ### Grenzen
 
-Die Wiedergabe mit dem Suttaplayer erfordert eine Interentverbindung, da der Ton für jedes gesprochene Textsegment nach Bedarf abgerufen wird. Diese "Sprache-auf-Abruf"-Interaktion erlaubt, schnell durch ein Sutta zu springen, indem von verschiedenen Stellen Tonhäppchen genommen werden. Das geht allerdings nicht ohne Interentverbindung. Wenn Sie z. B. Suttas im Gehen hören wollen, können Sie [Offline hören](https://github.com/sc-voice/sc-voice/wiki/Offline-h%C3%B6ren) versuchen.
+Die Wiedergabe mit dem Suttaplayer erfordert eine Internetverbindung, da der Ton für jedes gesprochene Textsegment nach Bedarf abgerufen wird. Diese "Sprache-auf-Abruf"-Interaktion erlaubt, schnell durch ein Sutta zu springen, indem von verschiedenen Stellen Tonhäppchen genommen werden. Das geht allerdings nicht ohne Internetverbindung. Wenn Sie z. B. Suttas im Gehen hören wollen, können Sie [Offline hören](https://github.com/sc-voice/sc-voice/wiki/Offline-h%C3%B6ren) versuchen.
