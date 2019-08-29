@@ -9,8 +9,8 @@ Playback will continue section by section till the end of the sutta or playlist.
 
 With playback paused, you can navigate to different text segments:
 
-* Click or select the horizontal slider to choose a different text segment within the current section. The left/right arrows proceed to the previous/next text segment. The SHIFT-left/SHIFT-right arrows move in larger increments.
-* Click **Previous** or **Next** to skip back/forward to the next section.
+* Click the horizontal slider or select it with your screen reader to choose a different text segment within the current section. The left/right arrows proceed to the previous/next text segment. The SHIFT-left/SHIFT-right arrows move in larger increments.
+* Click **Fast Backward** or **Fast Forward** to skip back/forward to the next section.
 
 #### Customization
 Click on _Settings_ to customize Sutta Player:
