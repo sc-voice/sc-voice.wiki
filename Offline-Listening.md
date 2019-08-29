@@ -5,7 +5,7 @@ For offline listening with a phone, it is best to download an audio file from Su
 ### Downloading Audio Files
 On a desktop computer, browse to the SuttaCentral Voice web page and search for one or more sutta(s). Next to the Play button you see an arrow for download. Click it to download the selected sutta(s).
 
-![download link](https://github.com/sc-voice/sc-voice/blob/master/src/assets/download-mp3.png)
+![download link](https://github.com/sc-voice/sc-voice/blob/master/src/assets/download-en.png)
 
 Copy the audio file to your phone or other audio device (see below for iPhone instructions).
 
