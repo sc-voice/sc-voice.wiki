@@ -1,4 +1,4 @@
-SuttaCentral Voice Assistant uses different voices depending on user preference and/or context. These voices serve a need but should not be taken as ideal. They simply are the best we can do at this time. Please consult ordained humans for proper guidance on chanting.
+SuttaCentral Voice uses different voices depending on user preference and/or context. These voices serve a need but should not be taken as ideal. They simply are the best we can do at this time. Please consult ordained humans for proper guidance on chanting.
 
 ### Amy (en-GB)
 Amy is a female British voice chosen for clarity and neutral emotional affect. Amy is the default voice for recitation. Amy's pronunciation of Pali is approximate, since Amy lacks appropriate phonemes.
