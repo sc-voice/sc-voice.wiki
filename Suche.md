@@ -1,4 +1,4 @@
-**Die SuttaCentral Voice-Suche umfasst nur unterstützte Texte; ‚Legacy‘-Texte werden nicht durchsucht.**
+**Die SuttaCentral Voice-Suche umfasst nur unterstützte Texte; „Legacy“-Texte werden nicht durchsucht.**
 
 Die einfachste Anleitung für die Suchfunktion lautet: „Tippe ein, was du hören möchtest.“ Wenn das nicht ausreicht, kann dieses Dokument helfen.
 
