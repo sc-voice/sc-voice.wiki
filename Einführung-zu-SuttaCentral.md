@@ -74,7 +74,7 @@ Die kleinste Organisationsebene ist der *Vagga*, normalerweise mit „Kapitel“
 
 ### Navigationsleiste
 
-Man orientiert sich hauptsächlich über die seitliche Navigationsleiste, auf die von jeder Seite aus zugegriffen werden kann. In ihr sind alle Sammlungen mit ihren verschiedenen Unterabteilungen aufgeführt. Sie können direkt zu einer ganzen Sammlung wie einem *Nikāya* gehen oder aber sich genau zu der Einheit durcharbeiten, zu der Sie möchten.
+Auf SuttaCentral orientieren Sie sich hauptsächlich über die seitliche Navigationsleiste, auf die von jeder Seite aus zugegriffen werden kann. In ihr sind alle Sammlungen mit ihren verschiedenen Unterabteilungen aufgeführt. Sie können direkt zu einer ganzen Sammlung wie einem *Nikāya* gehen oder aber sich genau zu der Einheit durcharbeiten, zu der Sie möchten.
 
 ### Lehrreden
 
