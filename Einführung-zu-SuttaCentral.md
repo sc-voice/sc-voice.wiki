@@ -18,7 +18,7 @@ Es gibt wohl zahlreiche Zusammenfassungen und Interpretationen seiner Lehre, abe
 
 ## Inhalt
 
-https://suttacentral.net/img/static-pages/birchbark_w400.webp
+![download link](https://suttacentral.net/img/static-pages/birchbark_w400.webp)
 
 Buddhistische Texte werden üblicherweise in die „Drei Körbe“ eingeordnet, die auf Pali *tipiṭaka* und auf Sanskrit *tripiṭaka* genannt werden. Das sind:
 
@@ -42,7 +42,7 @@ SuttaCentral stützt sich auf diese lange Geschichte und präsentiert hauptsäch
 
 ## Beziehungen
 
-https://suttacentral.net/img/static-pages/dn20.webp
+![download link](https://suttacentral.net/img/static-pages/dn20.webp)
 
 Suttas sind keine unabhängigen Einheiten. Sie formen ein ausgedehntes Netz von untereinander verwobenen Lehren. Oft liegt der Schlüssel zum Verständnis einer Passage in einem anderen Text. In dieser Weise gleichen die buddhistischen Kanons ein wenig dem Internet, in dem einzelne Seiten durch ein Netz verborgener Links verknüpft sind.
 
