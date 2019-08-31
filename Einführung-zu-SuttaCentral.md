@@ -102,7 +102,7 @@ Die vergleichsweise wenigen Abhidhammatexte sind nach Schulen und Sprachen organ
 
 ### Suttakarten-Liste
 
-Wenn Sie auf einen Link in der Navigationsleiste klicken, öffnet sich eine Liste der dazugehörigen Texte, die als eine Liste von „Karten“ dargestellt ist. Jede Karte enthält einen Informationskomplex über den entsprechenden Text mit Verweisen, einer Beschreibung und Links zu Texten und Übersetzungen. Klicken Sie auf den Pfeil, um die Parallelen zu sehen.
+Wenn Sie auf einen Link in der Navigationsleiste klicken, öffnet sich eine Liste der dazugehörigen Texte, die als eine Liste von „Karten“ dargestellt ist. Jede Karte enthält einen Informationskomplex über den entsprechenden Text mit Verweisen, einer Beschreibung und Links zu Texten und Übersetzungen. Klicken Sie auf den entsprechenden Pfeil, um die Parallelen zu sehen.
 
 Eine Liste kann jeder Hierarchieebene entsprechen, wie etwa einem *Nikāya*, einem *Vagga* usw. Navigieren Sie, wie es für Sie am zweckmäßigsten ist.
 
