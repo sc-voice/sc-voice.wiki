@@ -28,7 +28,7 @@ Buddhistische Texte werden üblicherweise in die „Drei Körbe“ eingeordnet, 
 
 Jede buddhistische Tradition hat verschiedene Sammlungen weit über tausend Jahre lang weitergegeben. Doch wenn wir die Lehrreden und die Ordenssatzung betrachten, sind sie in allen wichtigen Merkmalen und vielen kleinen Einzelheiten ähnlich oder gleich. Seit dem 19. Jahrhundert haben eine Reihe von Wissenschaftlern diese Übereinstimmungen festgestellt und zusammengetragen. 
 
-Die meisten frühen Texte sind inzwischen digitalisiert. Die Geschichte dieses Prozesses findet man in dem Artikel [Digital Input of Buddhist Texts](https://books.google.de/books?id=NFpcAgAAQBAJ&pg=PA288&redir_esc=y#v=onepage&q&f=false) von Lewis Lancaster in der *„Encyclopedia of Buddhism“*. Zusätzlich wurden Übersetzungen in viele Sprachen angefertigt, zumeist von den besser bekannten Texten der Pali-Lehrreden.
+Die meisten frühen Texte sind inzwischen digitalisiert. Die Geschichte dieses Prozesses findet man in dem Artikel [Digital Input of Buddhist Texts](https://books.google.de/books?id=NFpcAgAAQBAJ&pg=PA288&redir_esc=y#v=onepage&q&f=false) von Lewis Lancaster in der *Encyclopedia of Buddhism*. Zusätzlich wurden Übersetzungen in viele Sprachen angefertigt, zumeist von den besser bekannten Texten der Pali-Lehrreden.
 
 SuttaCentral stützt sich auf diese lange Geschichte und präsentiert hauptsächlich drei Arten von Inhalten.
 
