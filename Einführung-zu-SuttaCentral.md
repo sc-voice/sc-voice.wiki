@@ -52,7 +52,7 @@ Zu bestimmen, welche Texte als Parallelen anzusehen sind, ist keine einfache Sac
 
 ## So finden Sie sich zurecht
 
-Die buddhistischen Kanons wurden als in hohem Maß strukturierte Literatursammlungen organisiert und gepflegt, und diese komplexe hierarchische Struktur kann einschüchternd wirken. Wir haben versucht, unser Material so zu präsentieren, dass es sowohl für Experten als auch für Anfänger zweckmäßig ist. Wir wollen uns eine Übersicht verschaffen, wie buddhistische Texte organisiert sind. Danach schauen wir uns an, wie das auf SuttaCentral umgesetzt ist.
+Die buddhistischen Kanons wurden als in hohem Maß strukturierte Literatursammlungen organisiert und gepflegt, und diese komplexe hierarchische Struktur kann durchaus einschüchternd wirken. Wir haben versucht, unser Material so zu präsentieren, dass es sowohl für Experten als auch für Anfänger zweckmäßig ist. Wir wollen uns zunächst eine Übersicht verschaffen, wie buddhistische Texte organisiert sind. Danach schauen wir uns an, wie das auf SuttaCentral umgesetzt ist.
 
 ### Wie der Tipiṭaka organisiert ist
 
