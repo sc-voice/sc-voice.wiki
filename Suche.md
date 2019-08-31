@@ -1,4 +1,4 @@
-**Die SuttaCentral Voice-Suche umfasst nur unterstützte Texte; „Legacy“-Texte werden nicht durchsucht.**
+**Die SuttaCentral Voice-Suche umfasst nur unterstützte Texte; Alttexte werden nicht durchsucht.**
 
 Die einfachste Anleitung für die Suchfunktion lautet: „Tippe ein, was du hören möchtest.“ Wenn das nicht ausreicht, kann dieses Dokument helfen.
 
@@ -22,12 +22,12 @@ Die gezeigte Darstellungsart wird auf SuttaCentral benutzt und ist wegen ihrer K
 * `SN 12.2/de/sabbamitta`
 * `SN 12.2/de/geiger`
 
-Sprache und Übersetzername können ausgelassen werden. Die voreingestellte Sprache ist Deutsch („de“). Die Voreinstellung für den Übersetzer wird von der ersten unterstützten Übersetzung in der jeweiligen Sprache hergeleitet (siehe [Support-Richtlinien](https://github.com/sc-voice/sc-voice/wiki/Support%E2%80%90Richtlinien)). Eine „Legacy“-Übersetzung wird gezeigt, wenn es keine unterstützte Übersetzung gibt, und kann Aussprache- oder Schreibfehler enthalten. („Legacy“-Übersetzungen werden sukzessive durch unterstützte Übersetzungen ersetzt, sobald diese vorliegen.)
+Sprache und Übersetzername können ausgelassen werden. Die voreingestellte Sprache ist Deutsch („de“). Die Voreinstellung für den Übersetzer wird von der ersten unterstützten Übersetzung in der jeweiligen Sprache hergeleitet (siehe [Support-Richtlinien](https://github.com/sc-voice/sc-voice/wiki/Support%E2%80%90Richtlinien)). Eine Alt-Übersetzung wird gezeigt, wenn es keine unterstützte Übersetzung gibt, und kann Aussprache- oder Schreibfehler enthalten. (Alt-Übersetzungen werden sukzessive durch unterstützte Übersetzungen ersetzt, sobald diese vorliegen.)
 
 Beispiele:
 
 * `SN 12.2` ist äquivalent zu `sn12.2/de/sabbamitta` (unterstützt)
-* `MN 1` ist zur Zeit noch äquivalent zu `mn1/de/mettiko` („Legacy“)
+* `MN 1` ist zur Zeit noch äquivalent zu `mn1/de/mettiko` (Alt)
 
 Manchmal besteht ein Suttadokument aus mehreren kurzen Suttas. Sie können die ID eines bestimmten Suttas eingeben oder die einer ganzen Reihe und erhalten jeweils das gleiche Ergebnis:
 
