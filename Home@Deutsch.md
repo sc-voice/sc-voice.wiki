@@ -1,6 +1,6 @@
 [English](https://github.com/sc-voice/sc-voice/wiki)
 
-### Willkommen bei SuttaCentral Voice! 
+### Willkommen bei [SuttaCentral Voice](https://voice.suttacentral.net)! 
 
 Diese App wird für Benutzer von Bildschirmlesern entwickelt wie JAWS, NVDA oder ChromeVox, aber Sehende können sie ebenfalls nützlich finden, um die Lehren des Buddha zu erkunden.
 
