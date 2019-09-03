@@ -19,7 +19,7 @@ SuttaCentral Voice allows people to hear the Buddha's words through an audio rea
 
 ### Using SuttaCentral Voice
 
-To get started with SuttaCentral Voice, enter one or more search word, or a phrase into the search field. To find a particular sutta such as MN1, simply enter "mn1" in the search field. To find several suttas at once, separate the sutta references with a comma (for example, “an8.71 <span aria-label="comma"> </span><span aria-hidden="true">,</span> mn32 <span aria-label="comma"> </span><span aria-hidden="true">,</span> dn21”). If you’d like to have some suttas suggested to you click on the “Inspire Me!” button. You can change the reading voice and other settings via the gear icon on the top right of the app. 
+To get started with SuttaCentral Voice, enter one or more search word, or a phrase into the search field. To find a particular sutta such as MN1, simply enter "mn1" in the search field. To find several suttas at once, separate the sutta references with a comma (for example, “an8.71 <span aria-label="comma"> </span><span aria-hidden="true">,</span> mn32 <span aria-label="comma"> </span><span aria-hidden="true">,</span> dn21”). If you’d like to have some suttas suggested to you click on the “Inspire Me!” button. You can change the reading voice and other settings via the gear icon on the top right of the app. <a href="https://github.com/sc-voice/sc-voice/wiki/ToC#using-suttacentral-voice-assistant" target="_blank">Find the ToC for more information.</a>
 
 <a href="https://discourse.suttacentral.net/t/how-do-you-use-suttacentral-voice/12384?u=sabbamitta" target="_blank">Read how others are using Voice</a> on SuttaCentral's forum.
 
