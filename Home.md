@@ -19,10 +19,9 @@ SuttaCentral Voice allows people to hear the Buddha's words through an audio rea
 
 ### Using SuttaCentral Voice
 
-To get started with SuttaCentral Voice, just enter some text into the search field.You can enter a phrase or several keywords. To find a particular sutta such as MN1, just enter "mn1" in the search field. To find multiple suttas at once, separate the sutta references with a comma (for example, “an8.71 <span aria-label="comma"> </span><span aria-hidden="true">,</span> mn32 <span aria-label="comma"> </span><span aria-hidden="true">,</span> dn21”). If you’d like to have some suttas suggested to you click on the “Inspire Me!” button. You can change the reading voice and other settings via the gear icon and download individual suttas through the "Other Resources" menu on each sutta page.
-<a href="https://github.com/sc-voice/sc-voice/wiki/ToC#using-suttacentral-voice-assistant" target="_blank">(more...)</a>
+To get started with SuttaCentral Voice, enter one or more search word, or a phrase into the search field. To find a particular sutta such as MN1, simply enter "mn1" in the search field. To find several suttas at once, separate the sutta references with a comma (for example, “an8.71 <span aria-label="comma"> </span><span aria-hidden="true">,</span> mn32 <span aria-label="comma"> </span><span aria-hidden="true">,</span> dn21”). If you’d like to have some suttas suggested to you click on the “Inspire Me!” button. You can change the reading voice and other settings via the gear icon on the top right of the app. 
 
-<a href="https://discourse.suttacentral.net/t/how-do-you-use-suttacentral-voice/12384?u=sabbamitta" target="_blank">Here</a> you can read how others are using SuttaCentral Voice.
+<a href="https://discourse.suttacentral.net/t/how-do-you-use-suttacentral-voice/12384?u=sabbamitta" target="_blank">Read how others are using Voice</a> on SuttaCentral's forum.
 
 <details>
 <summary>Navigating the texts</summary>
@@ -32,7 +31,7 @@ You can read general introductions to the two sections of the Pali canon that re
 * <a href="https://suttacentral.net/discourses" target="_blank">Introduction to the Discourses</a>
 * <a href="https://suttacentral.net/vinaya" target="_blank">Introduction to the Vinaya (Monastic Code)</a>
 
-SuttaCentral has also published rich guides to the Pali suttas that explore there details and subtleties in-depth:
+SuttaCentral has also published rich guides to the Pali suttas that explore their details and subtleties in-depth:
 
 * <a href="https://suttacentral.net/general-guide-sujato" target="_blank">A Reader’s Guide to the Pali Suttas</a>
 * <a href="https://suttacentral.net/dn-guide-sujato" target="_blank">The Long Discourses: Dhamma as literature and compilation</a>
@@ -40,7 +39,7 @@ SuttaCentral has also published rich guides to the Pali suttas that explore ther
 * <a href="https://suttacentral.net/sn-guide-sujato" target="_blank">The Linked Discourses: the blueprint for Buddhist philosophy</a>
 * <a href="https://suttacentral.net/an-guide-sujato" target="_blank">The Numbered Discourses: things that are useful every day</a>
 
-The following indexes and list of terms may also help you to find what you're looking for: 
+The following indexes and list of terms may also help you find what you're looking for: 
 
 * <a href="https://suttacentral.net/subjects" target="_blank">Index of Subjects</a>
 * <a href="https://suttacentral.net/similes" target="_blank">Index of Similes</a>
