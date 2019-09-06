@@ -7,6 +7,11 @@
 
 ## Hintergrund
 
+-a	Aṭṭhakathā
+Ab	Abhidhamma
+ACIP	Asian Classics Input Project
+AN	Aṅguttara Nikāya
+
 Seit dem 19. Jahrhundert haben Wissenschaftler erkannt, dass viele buddhistische Texte, die man im Palikanon findet, Gegenstücke oder Parallelen in den chinesischen und anderen Sammlungen haben. Die erste Dokumentation dieser Parallelen wurde von Nanjio Bunyiu (Nanjō Bun’yū, 南條文雄) in seinem Werk *A Catalogue of the Chinese Translation of the Buddhist Tripiṭaka* von 1883 publiziert. Nanjio führte 24 Dīgha Nikāya-Lehrreden als Parallelen zum chinesischen Dīrghāgama auf. Diese keimhaften Tabellen stellen einen wichtigen ersten Schritt dar, zeigen sie doch, dass der Vergleich der chinesischen *Āgamas* mit den Pali-*Nikāyas* ein fruchtbares Unterfangen sein kann. Ein Jahr später beschrieb Samuel Beal Ähnlichkeiten zwischen verschiedenen buddhistischen Texten auf Pali und Chinesisch und bemerkte:
 
 >„Es ist offensichtlich, sowohl von ihren Übereinstimmungen als auch von den feinen Unterschieden her, die durchgängig vorkommen, dass diese Lehrreden von einer gemeinsamen Quelle herstammen; nicht dem Original, aber von Versionen, die vom Original stammen. Von einer dieser Versionen wurde die chinesische Übersetzung gemacht.“ (*„Buddhism in China“*, S. 25.)
