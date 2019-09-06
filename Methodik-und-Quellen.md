@@ -97,7 +97,7 @@ Unsere tibetischen Texte sind vom *Tibetan and Himalayan Library Text*, welcher 
 
 ### Sanskrit und andere
 
-Da die Texte auf Sanskrit und in anderen indischen Sprachen keinen zusammenhängenden Kanun bilden, sondern aus vielen zufälligen Funden bezogen wurden, gibt es keine einheitliche Quelle. Die Ausgaben sind wie in den Texten angegeben. Digitale Texte sind meist aus dem *Göttingen Register of Electronic Texts in Indian Languages* (GRETIL).
+Da die Texte auf Sanskrit und in anderen indischen Sprachen keinen zusammenhängenden Kanon bilden, sondern aus vielen zufälligen Funden bezogen wurden, gibt es keine einheitliche Quelle. Die Ausgaben sind wie in den Texten angegeben. Digitale Texte sind meist aus dem *Göttingen Register of Electronic Texts in Indian Languages* (GRETIL).
 
 ### Übersetzungen
 
