@@ -237,7 +237,7 @@ Hier sind die wichtigsten bibliografischen Quellen, die von Rod Bucknell bereitg
 * Meltzer, Gudrun 2006. *Ein Abschnitt aus dem Dīrghāgama*. PhD thesis. München: Ludwig-Maximilians-Universität.
 * Minayeff, I. P. and Oldenburg, S. 1983. *Buddhist Texts from Kashgar and Nepal*. New Delhi.
 * Mitra, Raj. (ed & trl) 1877. The Lalita Vistara or Memoirs of the Early Life of Śākya Siñha. (= Biliotheca Indica vol. 15). Calcutta: C. B. Lewis.
-* Mittal, Kusum 1957. **Dogmatische Begriffsreihen im älteren Buddhismus I**: Fragmente des Daśottarasūtra aus zentralasiatischen Sanskrit-Handschriften [i–viii] (= *Sanskrittexte aus den Turfanfunden IV*). Berlin: Akademie-Verlag.
+* Mittal, Kusum 1957. *Dogmatische Begriffsreihen im älteren Buddhismus I*: Fragmente des Daśottarasūtra aus zentralasiatischen Sanskrit-Handschriften [i–viii] (= *Sanskrittexte aus den Turfanfunden IV*). Berlin: Akademie-Verlag.
 * Miyasaka, Yusho 1970. Mahāsamayasūtra, *Acta Indologica* I: 109–135.
 * Nagashima, Jundo 2009. The Sanskrit Fragments Or. 15009/51–90 in the Hoernle Collection. In *Buddhist Manuscripts from Central Asia: The British Library Sanskrit Fragments*. S. Karashima et al. (eds). Tokyo: The International Research Institute for Advanced Buddhology, Soka University, vol. 2, pp. 128–159.
 * Nakatani, Hideaki 1986. Un fragment xylographique de l’Upāli-sūtra conservé au Musée Guimet. *Bulletin d’Études Indiennes* 4: 305–319.
