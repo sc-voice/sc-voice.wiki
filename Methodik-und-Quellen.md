@@ -121,7 +121,7 @@ Unsere Texte in Originalsprachen enthalten eine Reihe textkritischer Information
 
 Textkritische Informationen sind in den Dateien mit Klassen markiert wie „var“ für abweichende Lesarten, „supplied“ für hinzugefügten Text usw. Typischerweise machen wir das optisch über den Stil erkennbar und zeigen ein Pop-up-Fenster, das die Bedeutung erklärt. Das meiste kann optional aktiviert werden.
 
-[Siehe Liste der textkritischen Markup-Klassen](https://suttacentral.net/zz1/zz/test).
+[Siehe Liste der textkritischen Markup-Klassen](https://suttacentral.net/zz1/zz/test) (englisch).
 
 ### Strukturmerkmale und Sonstiges
 
@@ -133,7 +133,7 @@ Wir benutzen semantisches Markup mit etwa hundert verschiedenen Klassen, um die 
 * Verse.
 * Titel am Ende eines Sutta oder Abschnittes. Buddhistische Texte haben gewöhnlich den Titel am Ende eines Abschnittes, statt der modernen Überschrift.
 
-[Siehe Liste der Markup-Klassen für Strukturmerkmale und Sonstiges](https://suttacentral.net/zz3/zz/test).
+[Siehe Liste der Markup-Klassen für Strukturmerkmale und Sonstiges](https://suttacentral.net/zz3/zz/test) (englisch).
 
 ## Bibliografie
 
