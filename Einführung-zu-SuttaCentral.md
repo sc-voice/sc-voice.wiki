@@ -2,7 +2,7 @@
 
 SuttaCentral beherbergt frühe buddhistische Texte, die als Tipiṭaka oder „Drei Körbe“ bekannt sind. Das ist eine ausgedehnte Sammlung an Lehrtexten, die dem Buddha oder seinen frühesten Schülern zugeschrieben werden, die vor etwa 2500 Jahren in Indien gelehrt haben. Sie werden von allen Schulen des Buddhismus als heiliger Kanon angesehen.
 
-Es gibt mehrere buddhistische Traditionen, von denen jede einen Satz altertümlicher Schriften weitergegeben hat. SuttaCentral ist besonders auf die Schriften aus der [Frühzeit des Buddhismus](https://en.wikipedia.org/wiki/Pre-sectarian_Buddhism) ausgerichtet und beherbergt Texte in über dreißig Sprachen. Wir glauben, dass dies die umfangreichste Sammlung früher buddhistischer Texte ist, die jemals angelegt wurde.
+Es gibt mehrere buddhistische Traditionen, von denen jede einen Satz alter Schriften weitergegeben hat. SuttaCentral ist besonders auf die Schriften aus der [Frühzeit des Buddhismus](https://en.wikipedia.org/wiki/Pre-sectarian_Buddhism) ausgerichtet und beherbergt Texte in über dreißig Sprachen. Wir glauben, dass dies die umfangreichste Sammlung früher buddhistischer Texte ist, die jemals angelegt wurde.
 
 SuttaCentral beherbergt Texte in den Originalsprachen, Übersetzungen in moderne Sprachen sowie komplexe Reihen von Parallelen, die die Beziehung zwischen den Genannten aufzeigen.
 
