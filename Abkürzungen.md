@@ -10,16 +10,16 @@ Um die Liste nicht zu überladen, lassen wir die Kürzel für die Sprachen weg; 
 
 ###Liste der Abkürzungen
 
-|-a |Aṭṭhakathā|
-|Ab |Abhidhamma|
-|ACIP |Asian Classics Input Project|
-|AN |Aṅguttara Nikāya|
-|Arv |Arthaviniścaya|
-|As |Adhikaraṇasamatha|
-|Asc |Abhisamācārika|
-|Avs |Avadānaśataka|
-|Ay |Aniyata|
-|BA |Bhikkhu Adhyāya|
+|-a |Aṭṭhakathā|  
+|Ab |Abhidhamma|  
+|ACIP |Asian Classics Input Project|  
+|AN |Aṅguttara Nikāya|  
+|Arv |Arthaviniścaya|  
+|As |Adhikaraṇasamatha|  
+|Asc |Abhisamācārika|  
+|Avs |Avadānaśataka|  
+|Ay |Aniyata|  
+|BA |Bhikkhu Adhyāya|  
 |Bc |Buddhacarita|
 |Bi |Bhikkhunī|
 |Bu |Bhikkhu|
