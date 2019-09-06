@@ -8,7 +8,7 @@ SuttaCentral ist um die Idee von eindeutigen Einheiten herum aufgebaut — norma
 
 Um die Liste nicht zu überladen, lassen wir die Kürzel für die Sprachen weg; sie folgen dem zweibuchstabigen ISO 639-1 für moderne Sprachen und dem dreibuchstabigen ISO 639-3 für alte Sprachen.
 
-###Liste der Abkürzungen
+### Liste der Abkürzungen
 
 <table>
 <tr>
