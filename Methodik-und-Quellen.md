@@ -335,49 +335,50 @@ Hier sind die wichtigsten bibliografischen Quellen, die von Rod Bucknell bereitg
 ### Vinayaparallelen
 
 * Banerjee, Anukul Chandra. *Sarvāstivāda Literature*, The World Press Private Limited, 1979.
-* Banerjee, Anukul Chandra. *Two Buddhist Vinaya Texts in Sanskrit (Prātimokṣa sūtra and Bhikṣukarmavākya)*, The World Press Private Limited, 1977.
+* Banerjee, Anukul Chandra. *Two Buddhist Vinaya Texts in Sanskrit (Prātimokṣa sūtra and Bhikṣukarmavākya)*, The World Press Private Limited, 1977.  
 [skt-mu-bu-pm-gbm3.pdf](https://discourse.suttacentral.net/uploads/default/original/2X/5/5cc698a7147e40ce8e6efa6354cf4e63bf4289df.pdf) (11.7 MB)
 SC ID: skt-mu-bu-pm-gbm3.
 * Beal, Samuel. *A Catena of Buddhist Scriptures from the Chinese*, Trubner & Co., 1871.
-* Chandra, Lokesh. *Unpublished Gilgit Fragment of the Prātimokṣa Sūtra*
+* Chandra, Lokesh. *Unpublished Gilgit Fragment of the Prātimokṣa Sūtra*  
 [skt-mu-bu-pm-gbm2.pdf](https://discourse.suttacentral.net/uploads/default/original/2X/a/a36850452675e4fabea360d3ad601ba496920bce.pdf) (3.0 MB)
 SC ID: skt-mu-bu-pm-gbm2.
 * Clarke, Shayne. *Vinaya Mātṛkā—Mother of the Monastic codes, or Just Another Set of Lists?*, Indo-Iranian Journal, 44: 77–120, 2004.
-* Finot, Louis. *Le Prātimokṣasūtra des Sarvāstivādins*, Journale Asiatique, Nov–Dec, 1913, 465–558. (Including fragment of *bhikṣuṇī prātimokṣa*.)
+* Finot, Louis. *Le Prātimokṣasūtra des Sarvāstivādins*, Journale Asiatique, Nov–Dec, 1913, 465–558. (Including fragment of *bhikṣuṇī prātimokṣa*.)  
 [skt-sv-bu-pm-finot.pdf](https://discourse.suttacentral.net/uploads/default/original/2X/0/0de2b67dae51dcec8e29eee49c6890037253de88.pdf) (3.4 MB)
 SC ID: skt-sv-bu-pm-finot.
 * Frauwallner, E. *The Earliest Vinaya and the Beginnings of Buddhist Literature*, Is. M.E.O. 1956.
 * Akira Hirakawa, in collaboration with Zenno Ikuno and Paul Groner: *Monastic Discipline for the Buddhist Nuns, an English translation of the Chinese text of the Mahāsaṁghika Bhiksuṇī Vinaya*, K. P. Jayaswal Research Institute, Patna, 1982.
 * Horner, I. B. *The Book of the Discipline*, Pali Text Society, vols. 1–6.
 * Kabalsingh, Chatsumarn. *The Bhikkhunī Patimokkha of the Six Schools*, Thammasat University, 1991.
-* R. Nishimoto, *Rajū-yaku Jūju Bikuni Haradaimokusha Kaihon no Shutsugen narabini Shobu Sō-Ni Kaihon no Taishō Kenkyū* (a recently discovered Bhipra of the Sarvāstivādins, translated by Kumārajīva, and a comparative study with the Bhipras of the other schools), Ōtani Gakuhō 9.2, 1928, pp. 27 (245)–60 (278) (with comprehensive comparative charts).
+* R. Nishimoto, *Rajū-yaku Jūju Bikuni Haradaimokusha Kaihon no Shutsugen narabini Shobu Sō-Ni Kaihon no Taishō Kenkyū* (a recently discovered Bhipra of the Sarvāstivādins, translated by Kumārajīva, and a comparative study with the Bhipras of the other schools), Ōtani Gakuhō 9.2, 1928, pp. 27 (245)–60 (278) (with comprehensive comparative charts).  
 [nishimoto-all-compressed.zip](https://discourse.suttacentral.net/uploads/default/original/2X/9/9cd49b0ed139b2af3457c2475b155edd801bc72e.zip) (27.3 MB).
 * Nolot, Edith. *Regles de Discipline des Nonnes Bouddhistes*, College de France, 1991.
 * Prebish, Charles S. *A Survey of Vinaya Literature*, Jin Luen Publishing House, Taipei, 1994.
 * Pachow, W. *A Comparative Study of the Pratimoksa: On the Basis of its Chinese, Tibetan, Sanskrit and Pali Versions* , Motilal Banarsidass Publishers, 1955.
-* Rosen, Valentina. *Comparative Tables of Pratimoksha*
+* Rosen, Valentina. *Comparative Tables of Pratimoksha*  
 [Valentina Rosen, comparative tables of pratimoksa.pdf](https://discourse.suttacentral.net/uploads/default/original/2X/6/69e671680c0d219e7d14585209abae0b384c8809.pdf) (1.6 MB).
 * Tsomo, Karma Lekshe. *Sisters in Solitude*, State University of New York Press, 1996.
 * Rosen, Valentina. *Upāliparipṛcchāsūtra*, Vandenhoeck & Ruprecht, 1984.
 * Roth, Gustav. *Bhikṣuṇī Vinaya, including Bhikhṣuṇī Prakīrṇaka and a summary of the Bhikhṣu Prakīrṇaka of the Ārya Mahāsaṁghika Lokuttaravādin*, K. P. Jayaswal Research Institute, Patna, 1970.
-* Singh and Kenryo Minow, Sanghasen. *A Critical Edition and Translation of Abhisamācārikā Nāma Bhikhṣu-Prakīrṇakaḥ*, Buddhist Studies, Department of Buddhist Studies, University of Delhi, Vol. XII, 1988.
+* Singh and Kenryo Minow, Sanghasen. *A Critical Edition and Translation of Abhisamācārikā Nāma Bhikhṣu-Prakīrṇakaḥ*, Buddhist Studies, Department of Buddhist Studies, University of Delhi, Vol. XII, 1988.  
 [Abhisamacarika ed with trs by Sanghasen and Minowa.pdf](https://discourse.suttacentral.net/uploads/default/original/2X/7/75496923e12ba733c684fa6a55f98653a0dc48e6.pdf) (13.8 MB).
 * Tathaaloka, Ayya. *Vinaya Matrix—Reference key to precept numbering*, 2003.
-* Vidyabhusana, Satis Chandra. *So-sor-thar-pa; or, a Code of Buddhist Monastic Laws: Being the Tibetan version of Prātimokṣa of the Mūlasarvāstivāda School*, Journal of the Asiatic Society of Bengal, vol. xi, 1915, p. 29ff.
+* Vidyabhusana, Satis Chandra. *So-sor-thar-pa; or, a Code of Buddhist Monastic Laws: Being the Tibetan version of Prātimokṣa of the Mūlasarvāstivāda School*, Journal of the Asiatic Society of Bengal, vol. xi, 1915, p. 29ff.  
 [bo-mu-bu-pm.pdf](https://discourse.suttacentral.net/uploads/default/original/2X/a/a8a6be946f3ea0bf2dec552df8c15952f241c9bf.pdf) (9.0 MB).
-* Waldschmidt, Ernst. *Bruchstücke des Bhikṣuṇī- Prātimokṣa der Sarvāstivādins, mit einer darstellung der Überlieferung des Bhikṣuṇī-Prātimokṣa in den verschiedenen Schulen*, Leipzig, 1926.
-[(Google books)](https://books.google.com.tw/books/about/Bruchst%C3%BCcke_des_Bhik%E1%B9%A3u%E1%B9%87%C4%AB_Pr%C4%81timok.html?id=7UvhOwAACAAJ&redir_esc=y)
+* Waldschmidt, Ernst. *Bruchstücke des Bhikṣuṇī- Prātimokṣa der Sarvāstivādins, mit einer darstellung der Überlieferung des Bhikṣuṇī-Prātimokṣa in den verschiedenen Schulen*, Leipzig, 1926.  
+[(Google books)](https://books.google.com.tw/books/about/Bruchst%C3%BCcke_des_Bhik%E1%B9%A3u%E1%B9%87%C4%AB_Pr%C4%81timok.html?id=7UvhOwAACAAJ&redir_esc=y)  
 [Waldschmidt, Bruchstucke der Bhiksunipratimoksa.pdf](https://discourse.suttacentral.net/uploads/default/original/2X/9/96f85c4e0d8d1f9105e9c34334adfede261ad383.pdf) (55.2 MB).
-* Wille, Klaus. *Survey of the Sanskrit Manuscripts in the Turfan Collection*, Vortrag anläßlich des Workshops Digitalisierung der chinesischen, tibetischen, syrischen und Sanskrit-Texte der Berliner Turfansammlung, Berlin, 02.06.2005
+* Wille, Klaus. *Survey of the Sanskrit Manuscripts in the Turfan Collection*, Vortrag anläßlich des Workshops Digitalisierung der chinesischen, tibetischen, syrischen und Sanskrit-Texte der Berliner Turfansammlung, Berlin, 02.06.2005  
 [Willie - Survey of Buddhist manuscripts in the Turfan collection.pdf](https://discourse.suttacentral.net/uploads/default/original/2X/9/9e4ffab8ef1fb6d9614c00d84d3164efedc0a513.pdf) (96.2 KB).
 
 ### Dhammapadaparallelen
 
-* Ānandajoti, Bhikkhu. *Parallels to the Dhammapada Verses* (version 2.3, June 2016). Available, with a list of sources, on the author’s website:
+* Ānandajoti, Bhikkhu. *Parallels to the Dhammapada Verses* (version 2.3, June 2016). Available, with a list of sources, on the author’s website:  
 [www.ancient-buddhist-texts.net/Buddhist-Texts/K2-Dhammapada-Parallels/index.htm](https://www.ancient-buddhist-texts.net/Buddhist-Texts/K2-Dhammapada-Parallels/index.htm).
-* Su, Ken. *Correspondence Tables of Chinese Verses among T210, T212 and T213*. Āgama research group.
+* Su, Ken. *Correspondence Tables of Chinese Verses among T210, T212 and T213*. Āgama research group.  
 [http://yifertwtw.blogspot.tw/](http://yifertwtw.blogspot.com/).
 * Bollée, Willem B. *Reverse Index of the Dhammapada, Suttanipāta, Thera- and Therīgāthā Pādas with Parallels from the Āyāraṅga, Sūyagaḍa, Uttarajjhāyā Dasaveyāliya and Isibhāsiyāiṁ*.. Verlag für Orientalistische Fachpublikationen,
 Reinbek 1983.
 * Falk, Harry. *A new Gāndhārī Dharmapada (Texts from the Split Collection 3)*. [Annual Report of the International Research Institute for Advanced Buddhology, at Soka University for the Academic Year 2014. Vol. XVIII (2015)](iriab.soka.ac.jp/content/pdf/aririab/Vol.%20XVIII%20(2015).pdf).
-* Braarvig, Jens & Liland, Fredrik. University of Oslo, Faculty of Humanities. [Udānavarga](https://www2.hf.uio.no/polyglotta/index.php?page=volume&vid=71).
+* Braarvig, Jens & Liland, Fredrik. University of Oslo, Faculty of Humanities.  
+[Udānavarga](https://www2.hf.uio.no/polyglotta/index.php?page=volume&vid=71).
