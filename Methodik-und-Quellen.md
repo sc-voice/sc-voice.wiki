@@ -1,5 +1,3 @@
-# Methodik und Quellen
-
 1. [Hintergrund](https://github.com/sc-voice/sc-voice/wiki/Methodik-und-Quellen#Hintergrund)
 1. [Suttaparallelen](https://github.com/sc-voice/sc-voice/wiki/Methodik-und-Quellen#Suttaparallelen)
 1. [Vinayaparallelen](https://github.com/sc-voice/sc-voice/wiki/Methodik-und-Quellen#Vinayaparallelen)
