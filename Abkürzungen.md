@@ -3,7 +3,7 @@ SuttaCentral ist um die Idee von eindeutigen Einheiten herum aufgebaut — norma
 * Einzig innerhalb des gesamten Korpus von SuttaCentral;
 * Keine Sonderzeichen oder diakritischen Zeichen (da diese nicht in URLs verwendet werden können);
 * Unabhängig von Groß- oder Kleinschreibung;
-* Gewöhnlich zwei, hoffentlich mehr als drei Zeichen lang;
+* Gewöhnlich zwei, hoffentlich nicht mehr als drei Zeichen lang;
 * Kompatibel mit anerkannten Normen und Konventionen wie z. B. ISO.
 
 Um die Liste nicht zu überladen, lassen wir die Kürzel für die Sprachen weg; sie folgen dem zweibuchstabigen ISO 639-1 für moderne Sprachen und dem dreibuchstabigen ISO 639-3 für alte Sprachen.
