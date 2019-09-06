@@ -10,6 +10,37 @@ Um die Liste nicht zu überladen, lassen wir die Kürzel für die Sprachen weg; 
 
 ###Liste der Abkürzungen
 
+<table>
+<tr>
+<td>-a </td>
+<td>Aṭṭhakathā  </td></tr>
+<tr>
+<td>Ab </td>
+<td>Abhidhamma  </td></tr>
+<tr>
+<td>ACIP </td>
+<td>Asian Classics Input Project  </td></tr>
+<tr>
+<td>AN </td>
+<td>Aṅguttara Nikāya  </td></tr>
+<tr>
+<td>Arv </td>
+<td>Arthaviniścaya  </td></tr>
+<tr>
+<td>As </td>
+<td>Adhikaraṇasamatha  </td></tr>
+<tr>
+<td>Asc </td>
+<td>Abhisamācārika  </td></tr>
+<tr>
+<td>Avs </td>
+<td>Avadānaśataka  </td></tr>
+<tr>
+<td>Ay </td>
+<td>Aniyata  </td></tr>
+</table>
+
+
 |-a |Aṭṭhakathā|  
 |Ab |Abhidhamma|  
 |ACIP |Asian Classics Input Project|  
