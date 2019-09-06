@@ -336,11 +336,11 @@ Hier sind die wichtigsten bibliografischen Quellen, die von Rod Bucknell bereitg
 
 * Banerjee, Anukul Chandra. *Sarvāstivāda Literature*, The World Press Private Limited, 1979.
 * Banerjee, Anukul Chandra. *Two Buddhist Vinaya Texts in Sanskrit (Prātimokṣa sūtra and Bhikṣukarmavākya)*, The World Press Private Limited, 1977.  
-[skt-mu-bu-pm-gbm3.pdf](https://discourse.suttacentral.net/uploads/default/original/2X/5/5cc698a7147e40ce8e6efa6354cf4e63bf4289df.pdf) (11.7 MB)
+[skt-mu-bu-pm-gbm3.pdf](https://discourse.suttacentral.net/uploads/default/original/2X/5/5cc698a7147e40ce8e6efa6354cf4e63bf4289df.pdf) (11.7 MB)  
 SC ID: skt-mu-bu-pm-gbm3.
 * Beal, Samuel. *A Catena of Buddhist Scriptures from the Chinese*, Trubner & Co., 1871.
 * Chandra, Lokesh. *Unpublished Gilgit Fragment of the Prātimokṣa Sūtra*  
-[skt-mu-bu-pm-gbm2.pdf](https://discourse.suttacentral.net/uploads/default/original/2X/a/a36850452675e4fabea360d3ad601ba496920bce.pdf) (3.0 MB)
+[skt-mu-bu-pm-gbm2.pdf](https://discourse.suttacentral.net/uploads/default/original/2X/a/a36850452675e4fabea360d3ad601ba496920bce.pdf) (3.0 MB)  
 SC ID: skt-mu-bu-pm-gbm2.
 * Clarke, Shayne. *Vinaya Mātṛkā—Mother of the Monastic codes, or Just Another Set of Lists?*, Indo-Iranian Journal, 44: 77–120, 2004.
 * Finot, Louis. *Le Prātimokṣasūtra des Sarvāstivādins*, Journale Asiatique, Nov–Dec, 1913, 465–558. (Including fragment of *bhikṣuṇī prātimokṣa*.)  
