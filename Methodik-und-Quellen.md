@@ -47,7 +47,7 @@ Die „Nennungen“ und „Nacherzählungen“ sind zumeist von den Metadaten zu
 
 Von Lehrreden, die vollständige Parallelen zu einer bestimmten Pali-Lehrrede sind, kann zuverlässig angenommen werden, dass sie auch untereinander vollständige Parallelen sind. Zum Beispiel wurde für DN 22 gezeigt, dass es vollständige Parallelen in MN 10, MA 98 und EA 12.1 hat; daraus kann man zuverlässig folgern, dass MA 98 eine vollständige Parallele zu MN 10 und EA 12.1 ist.
 
-Hingegen kann man solche Schlussfolgerungen nicht für Lehrreden ziehen, die als Teilparallelen zu einer bestimmten Pali-Lehrrede aufgeführt sind. Zum Beispiel wurde für DN 22 gezeigt, dass es Teilparallelen in MN 141, MA 31 und T 32 hat. Daraus kann man nicht auf irgendeine Entsprechung zwischen MA 31 und T 32 schließen (tatsächlich sind die beiden vollständige Parallelen zueinander), oder zwischen MA 31 und EA 12.1 (die tatsächlich keine Verwandtschaft aufweisen).
+Hingegen kann man solche Schlussfolgerungen nicht für Lehrreden ziehen, die als Teilparallelen zu einer bestimmten Pali-Lehrrede aufgeführt sind. Zum Beispiel wurde für DN 22 gezeigt, dass es Teilparallelen in MN 141, MA 31 und T 32 hat. Daraus kann man nicht auf irgendeine Entsprechung zwischen MA 31 und T 32 schließen (tatsächlich sind die beiden vollständige Parallelen), oder zwischen MA 31 und EA 12.1 (die tatsächlich keine Verwandtschaft aufweisen).
 
 ## Vinayaparallelen
 
