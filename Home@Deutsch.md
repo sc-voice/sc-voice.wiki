@@ -11,7 +11,7 @@ SuttaCentral Voice ermöglicht es, die Worte des Buddha über ein Lesegerät zu 
 
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Einf%C3%BChrung-zu-SuttaCentral" target="_blank">Einführung zu SuttaCentral</a> 
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Methodik-und-Quellen" target="_blank">SuttaCentrals Methodik</a>
-* <a href="https://suttacentral.net/numbering" target="_blank">SuttaCentral's numbering system</a>
+* <a href="https://github.com/sc-voice/sc-voice/wiki/Nummerierung-der-Suttas" target="_blank">SuttaCentrals Nummerierungssystem</a>
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Abk%C3%BCrzungen" target="_blank">Von SuttaCentral benutzte Abkürzungen</a>
 * <a href="https://suttacentral.net/acknowledgments" target="_blank">Acknowledgments</a>
 
