@@ -46,7 +46,7 @@ Im Allgemeinen folgen wir der Nummerierung, wie sie in unserer Paliausgabe zu fi
 
 ### Zwei Ebenen, keine drei, für AN 1 und AN 2
 
-In den ersten beiden Nipātas des AN unterscheidet die PTS-Nummerierung drei Ordnungsebenen (Nipāta, Vagga, Sutta). Wir folgen in diesen Fällen der weit akzeptierten Praxis, die zweite Ebene wegzulassen. Das führt zu einem einfachen mechanischen Prinzip, wie in den folgenden Beispielen illustriert:
+In den ersten beiden Nipātas des AN unterscheidet die PTS-Nummerierung drei Ordnungsebenen (*Nipāta*, *Vagga*, *Sutta*). Wir folgen in diesen Fällen der weit akzeptierten Praxis, die zweite Ebene wegzulassen. Das führt zu einem einfachen mechanischen Prinzip, wie in den folgenden Beispielen illustriert:
 
 * AN 1.1.6 wird zu AN 1.6
 * AN 1.8.1 wird zu AN 1.71
@@ -62,16 +62,16 @@ Für den ersten Band des SN, den Sagātha-Vagga, gibt es für jedes Sutta zwei S
 
 Im SN und AN folgen wir durchgängig der Suttanummerierung, die in Bhikkhu Bodhis englischen Übersetzungen übernommen wurde und die in manchen Abschnitten von der PTS-Nummerierung abweicht. Sie ist ein rationaleres System, das sich hauptsächlich auf das stützt, was man in Ausgaben in lokalen Schriften und in der Chaṭṭha Saṅgāyana-Ausgabe findet. Auch hier werden da, wo sie verschieden sind, beide Nummern gezeigt. Die folgenden Abschnitte sind davon betroffen:
 
-* SN: von SN 22.150 [SN 22.149] bis zum Ende des Saṁyutta
-* von SN 35.136 [SN 35.135] bis zum Ende des Saṁyutta
-* von SN 36.26 [SN 36.25] bis zum Ende des Saṁyutta
-* AN: von AN 1.98 [AN 1.10.1] bis zum Ende des Nipāta
-* von AN 2.23 [AN 2.3.3 + 2.3.4] bis zum Ende des Nipāta
-* von AN 3.34 [AN 3.33] bis zum Ende des Nipāta
-* von AN 4.227 [AN 4.226] bis zum Ende des Nipāta
-* von AN 7.19 [AN 7.17] bis zum Ende des Nipāta
-* von AN 10.211 [AN 10.200] bis zum Ende des Nipāta
-* von AN 11.8 [AN 11.9] bis zum Ende des Nipāta
+* SN: von SN 22.150 [SN 22.149] bis zum Ende des *Saṁyutta*
+* von SN 35.136 [SN 35.135] bis zum Ende des *Saṁyutta*
+* von SN 36.26 [SN 36.25] bis zum Ende des *Saṁyutta*
+* AN: von AN 1.98 [AN 1.10.1] bis zum Ende des *Nipāta*
+* von AN 2.23 [AN 2.3.3 + 2.3.4] bis zum Ende des *Nipāta*
+* von AN 3.34 [AN 3.33] bis zum Ende des *Nipāta*
+* von AN 4.227 [AN 4.226] bis zum Ende des *Nipāta*
+* von AN 7.19 [AN 7.17] bis zum Ende des *Nipāta*
+* von AN 10.211 [AN 10.200] bis zum Ende des *Nipāta*
+* von AN 11.8 [AN 11.9] bis zum Ende des *Nipāta*
 
 Zum Beispiel ist in der PTS-Ausgabe das Sutta mit dem Titel „Etaṁ mama“ im Khandha-Saṁyutta als SN 22.150 nummeriert; und in Bhikkhu Bodhis englischer Übersetzung (wie auch in mehreren Palitext-Ausgaben in lokalen Schriften) ist dieses Sutta stattdessen als SN 22.151 nummeriert. In den meisten Fällen gibt es keine solchen Mehrdeutigkeiten und daher keine alternativen Nummern.
 
@@ -95,7 +95,7 @@ Unsere chinesischen Texte sind angepasste Texte von CBETA, einer digitalen Ausga
 
 * Für die Hauptāgamas geben wir die Sūtranummern mit den Āgamas an. So ist DA 1 das erste Sūtra im Dīrghāgama, das ist Band eins, Sūtra eins des Taishō.
 * Für Texte außerhalb der Āgamas wie etwa „unabhängige“ Sūtras geben wir die Taishō-Sūtranummer an.
-* Den Vinayatexten weisen wir jeweils eine Kennziffer zu, die die Schule, die Abteilung und die Sprache bezeichnet. So ist lzh-mg-bu-vb-pj1 „der chinesische Text des Mahāsaṅghika Bhikkhu Vibhaṅga, erste Pārājika-Regel“.
+* Den Vinayatexten weisen wir jeweils eine Kennziffer zu, die die Schule, die Abteilung und die Sprache bezeichnet. So ist lzh-mg-bu-vb-pj1 „der chinesische Text des Mahāsaṅghika Bhikkhu Vibhaṅga, erste *Pārājika*-Regel“.
 
 ## Tibetisch
 
