@@ -8,19 +8,19 @@ Der erste Start der Webseite war 2005. Folgende Schlüsselpersonen waren daran b
 
 <table>
 <tr>
-<td>**Ong Yong Peng**	</td>
+<td><b>Ong Yong Peng</b>	</td>
 <td>Gestaltung für System, Datenbank und Webdesign; Webprogrammierung.</td></tr>
 <tr>
-<td>**John Kelly**	</td>
+<td><b>John Kelly</b>	</td>
 <td>Projektkoordination; Gestaltung für System und Datenbank; Datenbank und Datenverwaltung; Dateneingabe.</td></tr>
 <tr>
-<td>**Hugo Gayosso, Chris Kang**</td>	
+<td><b>Hugo Gayosso, Chris Kang</b></td>	
 <td>Dateneingabe.</td></tr>
 </table>
 
 ## Version 2 — 2012
 
-Gegen Ende 2012 begannen wir eine Neugestaltung, bei der das Kernteam aus Rod Bucknell, John Kelly und Bhante Sujato bestand. Das wurde ursprünglich von John Kellys Arbeit in Gang gesetzt, als er Bhikkhu Bodhi bei der Übersetzung des Aṅguttara Nikāya half, was dazu führte, dass eine Reihe neuer Parallelen entdeckt wurden. Wir entschieden uns dann, nicht einfach ein paar Ergänzungen zu machen, und haben eine völlige Neugestaltung in Angriff genommen. Während an der Struktur der Daten lediglich schrittweise Verbesserungen vorgenommen wurden, wurde der gesamt Code für die Webseite neu geschrieben. Das hauptsächliche Team dieser neuen Auflage ist wie folgt:
+Gegen Ende 2012 begannen wir eine Neugestaltung, bei der das Kernteam aus Rod Bucknell, John Kelly und Bhante Sujato bestand. Das wurde ursprünglich von John Kellys Arbeit in Gang gesetzt, als er Bhikkhu Bodhi bei der Übersetzung des Aṅguttara Nikāya half, was dazu führte, dass eine Reihe neuer Parallelen entdeckt wurden. Wir entschieden uns dann, nicht einfach ein paar Ergänzungen zu machen, und nahmen eine völlige Neugestaltung in Angriff. Während an der Struktur der Daten lediglich schrittweise Verbesserungen vorgenommen wurden, wurde der gesamte Code für die Webseite neu geschrieben. Das hauptsächliche Team dieser neuen Auflage ist wie folgt:
 
 <table>
 <tr>
@@ -64,7 +64,7 @@ Um Spenden über die Webseite zu ermöglichen, haben wir eine gemeinnützige Org
 
 ## Unsere Helfer und Ehrenamtlichen
 
-Darüber hinaus drücken wir den folgenden Personen unseren Dank aus. Der Zweck von SuttaCentral besteht darin, die verschiedenen Fäden der frühen buddhistischen Tradition zusammenzuziehen, und das können wir nur mit der Hilfe vieler Menschen. Diese Liste ist sehr unvollständig, lassen Sie uns bitte wissen, wenn wir jemanden vergessen haben.
+Darüber hinaus drücken wir den folgenden Personen unseren Dank aus. Der Zweck von SuttaCentral besteht darin, die verschiedenen Fäden der frühen buddhistischen Tradition zusammenzuführen, und das können wir nur mit der Hilfe vieler Menschen. Diese Liste ist sehr unvollständig, lassen Sie uns bitte wissen, wenn wir jemanden vergessen haben.
 
 <table>
 <tr>
