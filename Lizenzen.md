@@ -14,7 +14,7 @@ Es steht Ihnen frei, beliebige Teile oder all dieses Material zu kopieren, zu ve
 
 Wenn Sie etwas von unserem Material verwenden, bitten wir höflich darum, dass Sie, auch wenn dazu keine rechtliche Verpflichtung besteht:
 
-* Den Urheber kenntlich machen.
+* Die Quelle kenntlich machen.
 * Den Geist der buddhistischen Tradition beibehalten.
 
 Lassen Sie uns bitte wissen, wenn Sie Hilfe bei der Verwendung unseres Materials wünschen.
