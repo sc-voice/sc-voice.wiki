@@ -2,11 +2,11 @@
 
 Die neuesten Versionen der wichtigsten Übersetzungen auf SuttaCentral (englisch).
 
-[Long Discourses (Dīgha Nikāya), Bhikkhu Sujato](https://suttacentral.net/api/ebook/dn_en_sujato.epub)
-[Middle Discourses (Majjhima Nikāya), Bhikkhu Sujato](https://suttacentral.net/api/ebook/mn_en_sujato.epub)
-[Linked Discourses (Saṁyutta Nikāya), Bhikkhu Sujato](https://suttacentral.net/api/ebook/sn_en_sujato.epub)
-[Numbered Discourses (Aṅguttara Nikāya), Bhikkhu Sujato](https://suttacentral.net/api/ebook/an_en_sujato.epub)
-[Verses of the Senior Monks (Theragāthā), Bhikkhu Sujato](https://suttacentral.net/api/ebook/thag_en_sujato.epub)
+[Long Discourses (Dīgha Nikāya), Bhikkhu Sujato](https://suttacentral.net/api/ebook/dn_en_sujato.epub)  
+[Middle Discourses (Majjhima Nikāya), Bhikkhu Sujato](https://suttacentral.net/api/ebook/mn_en_sujato.epub)  
+[Linked Discourses (Saṁyutta Nikāya), Bhikkhu Sujato](https://suttacentral.net/api/ebook/sn_en_sujato.epub)  
+[Numbered Discourses (Aṅguttara Nikāya), Bhikkhu Sujato](https://suttacentral.net/api/ebook/an_en_sujato.epub)  
+[Verses of the Senior Monks (Theragāthā), Bhikkhu Sujato](https://suttacentral.net/api/ebook/thag_en_sujato.epub)  
 [Verses of the Senior Nuns (Therīgāthā), Bhikkhu Sujato](https://suttacentral.net/api/ebook/thig_en_sujato.epub)
 
 ## Rohdaten und Texte
