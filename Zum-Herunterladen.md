@@ -23,14 +23,14 @@ Nähere Einzelheiten zum Prozess der Erstellung dieser Texte und zu wichtigen Ä
 
 <table>
 <tr>
-	<td><b>[PDF](https://github.com/suttacentral/suttacentral-files/blob/master/Book_of_the_Discipline.pdf?raw=true) (9.8mb)</b>	</td>
+	<td><b><a href="https://github.com/suttacentral/suttacentral-files/blob/master/Book_of_the_Discipline.pdf?raw=true">PDF</a> (9.8mb)</b>	</td>
 <td>Alle sechs Bände in einer PDF-Datei. Die Datei wurde in LaTeX erstellt und ist eine hochwertige PDF, die sich für alle Geräte und für den Druck eignet. Nach den Lizenzbestimmungen ist es erlaubt, eine gedruckte Ausgabe zur freien Verteilung zu veröffentlichen. Wenn Sie daran interessiert sind, kontaktieren Sie uns bitte, und wir können helfen, die PDF-Datei auf Ihre Bedürfnisse maßzuschneidern.</td></tr>
 <tr>
-	<td><b>[EPUB](https://github.com/suttacentral/suttacentral-files/blob/master/Book_of_the_Discipline.epub?raw=true) (3.0mb)</b>
-<b>[MOBI](https://github.com/suttacentral/suttacentral-files/blob/master/Book_of_the_Discipline.mobi?raw=true) (5.6mb)</b>	</td>
+	<td><b><a href="https://github.com/suttacentral/suttacentral-files/blob/master/Book_of_the_Discipline.epub?raw=true">EPUB</a> (3.0mb)</b>
+<b><a href ="https://github.com/suttacentral/suttacentral-files/blob/master/Book_of_the_Discipline.mobi?raw=true">MOBI</a> (5.6mb)</b>	</td>
 <td>E-Book-Version zur Verwendung auf E-Book-Readern. Mobi (Kindle) und ePub sind die gebräuchlichsten E-Book-Formate, und sie können mit der Software Calibre in andere Formate konvertiert werden.</td></tr>
 <tr>
-	<td><b>[ZIP](https://github.com/suttacentral/suttacentral-files/blob/master/Book_of_the_Discipline_source.zip?raw=true) (3.6mb)</b>	</td>
+	<td><b><a href ="https://github.com/suttacentral/suttacentral-files/blob/master/Book_of_the_Discipline_source.zip?raw=true">ZIP</a> (3.6mb)</b>	</td>
 <td>Quellarchiv, enthält die tex-Quelldatei, die zum Zusammenstellen mit LuaLatex geeignet ist, und die gesamten sechs Bände als eine große HTML-Datei. Dies sind die Ausgangsdateien, von denen die anderen Formate abgeleitet sind.</td></tr>
 </table>
 
