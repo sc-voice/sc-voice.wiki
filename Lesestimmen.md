@@ -2,7 +2,15 @@ SuttaCentral Voice benutzt verschiedene Lesestimmen, je nach Vorliebe der Benutz
 
 ### Vicki (de-DE)
 
-Vicki ist die deutsche Stimme von SuttaCentral Voice. Es ist eine weibliche Stimme mit klarer, verständlicher Aussprache. Vicki kann Paliwörter nur näherungsweise aussprechen, da ihr die erforderlichen Phoneme fehlen.
+Vicki ist eine weibliche Stimme mit klarer, verständlicher Aussprache. Vicki kann Paliwörter nur näherungsweise aussprechen, da ihr die erforderlichen Phoneme fehlen.
+
+### Hans (de-DE)
+
+Hans ist eine männliche Stimme, die den Bedürfnissen von Menschen mit Hochtonschwerhörigkeit entgegenkommt. Auch Hans kann Paliwörter nur näherungsweise aussprechen, da ihm die erforderlichen Phoneme fehlen.
+
+### Marlene (de-DE)
+
+Marlene liest schneller als Vicki und Hans und eignet sich zum raschen Durchhören eines Textes. Sie spricht Paliwörter ebenfalls näherungsweise aus; auch ihr fehlen die erforderlichen Phoneme.
 
 ### Aditi (hi-IN)
 
