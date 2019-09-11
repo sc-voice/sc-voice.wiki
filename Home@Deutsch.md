@@ -18,6 +18,7 @@ SuttaCentral Voice ermöglicht es, die Worte des Buddha über ein Lesegerät zu 
 * <a href="https://github.com/sc-voice/sc-voice/wiki/W%C3%BCrdigung" target="_blank">Würdigung</a>
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Lizenzen">Lizenzen</a>
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Zum-Herunterladen">Zum Herunterladen</a>
+* <a href="https://github.com/sc-voice/sc-voice/wiki/Spenden-an-SuttaCentral">Spenden</a>
 
 </details>
 
