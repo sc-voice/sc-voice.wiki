@@ -23,7 +23,7 @@ Offline listening with a cloud service phone application uses minimal battery po
 
 ##### TABLE 1
 
-| Cloud Service | Offline Option |
-| ----- | ---- |
-| DropBox: Choose **Make Available Offline** | <img src=https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/offline-dropbox.jpg width=250px/> |
+| Cloud Service | Offline Option | Example |
+| ----- | ---- | ---- |
+| DropBox |Make Available Offline | <img src=https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/offline-dropbox.jpg width=200px/> |
 
