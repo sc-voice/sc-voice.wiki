@@ -16,6 +16,11 @@ To listen to an audio file on an iPhone:
 1. Upload the audio file to your cloud service
 1. Install the cloud service phone app on your iPhone and login to your account
 1. Your cloud service app should display the audio file you just uploaded
+1. Select the appropriate offline option for your cloud service (See NOTE1):
 1. Click to play
+
+NOTE1: For DropBox, select `Make Available Offline`:
+
+![](https://github.com/sc-voice/sc-voice/blob/master/src/assets/offline-dropbox.jpg width="200" height="200")
 
 Offline listening with a cloud service phone application uses minimal battery power and is the preferred way to listen to entire suttas on any iPhone.
