@@ -5,7 +5,7 @@ For offline listening with a phone, it is best to download an audio file from Su
 ### Downloading Audio Files
 On a desktop computer, browse to the SuttaCentral Voice web page and search for one or more sutta(s). Next to the Play button you see an arrow for download. Click it to download the selected sutta(s).
 
-![download link](https://github.com/sc-voice/sc-voice/blob/master/src/assets/download-en.png)
+![[https://github.com/sc-voice/sc-voice/blob/master/src/assets/download-en.png]]
 
 Copy the audio file to your phone or other audio device (see below for iPhone instructions).
 
@@ -16,11 +16,14 @@ To listen to an audio file on an iPhone:
 1. Upload the audio file to your cloud service
 1. Install the cloud service phone app on your iPhone and login to your account
 1. Your cloud service app should display the audio file you just uploaded
-1. Select the appropriate offline option for your cloud service (See NOTE1):
+1. Select the appropriate offline option for your cloud service (See table):
 1. Click to play
 
-NOTE1: For DropBox, select `Make Available Offline`:
+| Cloud Service | Offline Option |
+| ----- | ---- |
+| DropBox: Choose **Make Available Offline** | <img src=https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/offline-dropbox.jpg width=250px/> |
 
-![](https://github.com/sc-voice/sc-voice/blob/master/src/assets/offline-dropbox.jpg width="200" height="200")
+NOTE1: For DropBox, select `Make Available Offline`:
+<img src=https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/offline-dropbox.jpg width=250px/>
 
 Offline listening with a cloud service phone application uses minimal battery power and is the preferred way to listen to entire suttas on any iPhone.
