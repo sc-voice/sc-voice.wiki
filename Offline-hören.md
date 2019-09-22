@@ -19,3 +19,10 @@ Kopieren Sie die heruntergeladene Audiodatei auf Ihr Handy oder Audiogerät (zum
 1. Klicken Sie „Start“ zum Abspielen.
 
 Offline hören über eine Cloudanbieter-App hat minimalen Stromverbrauch und ist die beste Möglichkeit, wie Sie auf einem iPhone ganze Suttas hören können.
+
+##### TABLE 1
+
+| Cloud Service | Offline Option | Example |
+| ----- | ---- | ---- |
+| DropBox |Make Available Offline | <img src=https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/offline-dropbox-de.jpg width=200px/> |
+
