@@ -25,6 +25,5 @@ Offline hören über eine Cloudanbieter-App hat minimalen Stromverbrauch und ist
 
 | Cloudanbieter | Offline-Option | Beispiel |
 | ----- | ---- | ---- |
-| DropBox |Offline verfügbar machen
-(Make Available Offline) | <img src=https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/offline-dropbox-de.jpg width=200px/> |
+| DropBox |Offline verfügbar machen (Make Available Offline) | <img src=https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/offline-dropbox-de.jpg width=200px/> |
 
