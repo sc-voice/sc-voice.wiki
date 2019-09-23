@@ -16,13 +16,14 @@ Kopieren Sie die heruntergeladene Audiodatei auf Ihr Handy oder Audiogerät (zum
 1. Laden Sie die Audiodatei in die Cloud hoch.
 1. Installieren Sie die App des Cloudanbieters auf Ihrem iPhone und loggen Sie sich in Ihr Benutzerkonto ein.
 1. Die Cloudanbieter-App sollte die Audiodatei nun über Ihr iPhone abspielen.
+1. Wählen Sie die entsprechende Offline-Option für Ihren Cloudanbieter aus (siehe Tabelle 1).
 1. Klicken Sie „Start“ zum Abspielen.
 
 Offline hören über eine Cloudanbieter-App hat minimalen Stromverbrauch und ist die beste Möglichkeit, wie Sie auf einem iPhone ganze Suttas hören können.
 
-##### TABLE 1
+##### TABELLE 1
 
-| Cloud Service | Offline Option | Example |
+| Cloudanbieter | Offline-Option | Beispiel |
 | ----- | ---- | ---- |
-| DropBox |Make Available Offline | <img src=https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/offline-dropbox-de.jpg width=200px/> |
+| DropBox |Offline verfügbar machen | <img src=https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/offline-dropbox-de.jpg width=200px/> |
 
