@@ -22,12 +22,13 @@ Die gezeigte Darstellungsart wird auf SuttaCentral benutzt und ist wegen ihrer K
 * `SN 12.2/de/sabbamitta`
 * `SN 12.2/de/geiger`
 
-Sprache und Übersetzername können ausgelassen werden. Die voreingestellte Sprache ist Deutsch („de“). Die Voreinstellung für den Übersetzer wird von der ersten unterstützten Übersetzung in der jeweiligen Sprache hergeleitet (siehe [Support-Richtlinien](https://github.com/sc-voice/sc-voice/wiki/Support%E2%80%90Richtlinien)). Eine Alt-Übersetzung wird gezeigt, wenn es keine unterstützte Übersetzung gibt, und kann Aussprache- oder Schreibfehler enthalten. (Alt-Übersetzungen werden sukzessive durch unterstützte Übersetzungen ersetzt, sobald diese vorliegen.)
+Sprache und Übersetzername können ausgelassen werden. Die voreingestellte Sprache ist Deutsch („de“). Die Voreinstellung für den Übersetzer wird von der ersten unterstützten Übersetzung in der jeweiligen Sprache hergeleitet (siehe [Support-Richtlinien](https://github.com/sc-voice/sc-voice/wiki/Support%E2%80%90Richtlinien)). Eine Alt-Übersetzung wird gezeigt, wenn es keine unterstützte Übersetzung gibt, und kann Aussprache- oder Schreibfehler enthalten. (Alt-Übersetzungen werden sukzessive durch unterstützte Übersetzungen ersetzt, sobald diese vorliegen.) Sprache und Übersetzer werden letzten Endes als Prioritäten behandelt, und es werden Alternativen angeboten, wenn welche gefunden werden.
 
 Beispiele:
 
 * `SN 12.2` ist äquivalent zu `sn12.2/de/sabbamitta` (unterstützt)
 * `MN 1` ist zur Zeit noch äquivalent zu `mn1/de/mettiko` (Alt)
+* `sn12.2/de/sujato` ist zur Zeit noch äquivalent zu `sn12.2/de/geiger` (Alternative)
 
 Manchmal besteht ein Suttadokument aus mehreren kurzen Suttas. Sie können die ID eines bestimmten Suttas eingeben oder die einer ganzen Reihe und erhalten jeweils das gleiche Ergebnis:
 
