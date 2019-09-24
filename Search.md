@@ -27,7 +27,7 @@ The above notation is a SuttaCentral convention that is convenient for its terse
 * `MN 1/en/bodhi`
 * `Sn 1.1/en/sujato`
 
-The language and translator name can be omitted. The default language is English (i.e., 'en'). The default translator is inferred from the first Supported translation (see [[Support Policy]]). A Legacy translation is only returned if there is no Supported translation and may contain mispronunciations or misspellings. Lastly, language and translator are taken as preferences and alternates will be provided if found:
+The language and translator name can be omitted. The default language is English (i.e., 'en'). The default translator is inferred from the first Supported translation (see [[Support Policy]]). A Legacy translation is only returned if there is no Supported translation and may contain mispronunciations or misspellings. Lastly, language and translator are taken as preferences, and in case the combination entered will not lead to a result, alternates will be provided if found:
 
 * `MN 1` is equivalent to `mn1/en/sujato` (Supported)
 * `Sn1.1` is equivalent to `sn1.1/en/sujato` (Supported)
