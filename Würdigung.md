@@ -91,7 +91,7 @@ Darüber hinaus drücken wir den folgenden Personen unseren Dank aus. Der Zweck 
 <td>Beratung und Zusammenarbeit.</td></tr>
 <tr>
 	<td><b>Aminah Borg-Luck</b>	</td>
-<td>SuttaCentral Voice-Entwicklerteam; Teammanagerin, Textvorbereitung, Forummoderation.</td></tr>
+<td>SuttaCentral Voice-Entwicklerteam; Teammoderation, Textvorbereitung, Forummoderation.</td></tr>
 <tr>
 	<td><b>Anāgārikā Pasannā (Michelle Koen)</b>	</td>
 <td>Forummoderation.</td></tr>
