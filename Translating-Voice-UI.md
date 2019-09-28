@@ -43,11 +43,20 @@ All work to be tested goes on the [Voice staging server](https://35.176.116.11/s
 
 ### Questions
 
-Contact @karl_lew or @sabbamitta in [SuttaCentral Discuss & Discover](https://discourse.suttacentral.net/t/wanted-translator-for-sc-voice-interface/13928/11).
+Contact any Voice administrator in [SuttaCentral Discuss & Discover](https://discourse.suttacentral.net/t/wanted-translator-for-sc-voice-interface/13928/11) for more information.
 
 And once again...
 
-...Thank you!
+Thank you!
+
+The Voice administrators
+
+🙏 
+
+@sabbamitta
+@aminah
+@michaelh
+@karl_lew
 
 
 
