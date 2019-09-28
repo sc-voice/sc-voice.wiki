@@ -4,7 +4,7 @@ Thank you for volunteering to be a SuttaCentral Voice Administrator. In doing so
 * managing Voice admin accounts
 * editing the suggestions for the "Inspire Me!" button
 * keeping this Voice wiki up-to-date
-* maintaining Voice links to external audio resources (e.g., by editing [Audio MN1](https://github.com/sc-voice/sc-voice/wiki/Audio-MN1)
+* maintaining Voice links to external audio resources (e.g., by editing [Audio MN1](https://github.com/sc-voice/sc-voice/wiki/Audio-MN1))
 * brainstorming the content and implementation of new features
 * ...
 
