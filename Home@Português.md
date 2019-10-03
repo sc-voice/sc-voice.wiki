@@ -2,12 +2,12 @@
 
 ### Bem-vindo ao SuttaCentral Voice!
 
-This app is being developed for those using screen readers such as JAWS, NVDA, and ChromeVox, but, sighted users may also find it a helpful way to explore the teachings of the Buddha. 
+Este aplicativo vem sendo desenvolvido para aqueles que usam leitores de tela como JAWS, NVDA e ChromeVox, mas usuários com visão também podem achar este uma maneira útil de explorar os ensinamentos do Buda.
 
-SuttaCentral Voice allows people to hear the Buddha's words through an audio reader fine tuned to the texts that preserve them. The app is a companion to <a href="https://suttacentral.net" target="_blank">SuttaCentral</a>; a website dedicated to making a vast ocean of Early Buddhist Texts freely available. The four main collections of Pali language discourses—about which you can find out more below—and their segmented translations published by SuttaCentral are the primary focus of SuttaCentral Voice.
+A SuttaCentral Voice permite que as pessoas ouçam as palavras do Buda através de um leitor de áudio sintonizado com os textos que as preservam. O aplicativo é parte do SuttaCentral; um site dedicado a disponibilizar gratuitamente um vasto oceano de textos budistas antigos. As quatro coleções principais dos discursos de idiomas Pali - sobre as quais você pode descobrir mais abaixo - e suas traduções segmentadas publicadas pelo SuttaCentral são o foco principal do SuttaCentral Voice.
 
 <details>
-<summary>More information about SuttaCentral</summary>
+<summary>Mais informações sobre SuttaCentral</summary>
 
 * <a href="https://suttacentral.net/introduction" target="_blank">Introduction to SuttaCentral</a> 
 * <a href="https://suttacentral.net/methodology" target="_blank">SuttaCentral's methodology</a>
@@ -17,21 +17,21 @@ SuttaCentral Voice allows people to hear the Buddha's words through an audio rea
 
 </details>
 
-### Using SuttaCentral Voice
+### Usando o SuttaCentral Voice
 
-To get started with SuttaCentral Voice, enter one or more search word, or a phrase into the search field. To find a particular sutta such as MN1, simply enter "mn1" in the search field. To find several suttas at once, separate the sutta references with a comma (for example, “an8.71 <span aria-label="comma"> </span><span aria-hidden="true">,</span> mn32 <span aria-label="comma"> </span><span aria-hidden="true">,</span> dn21”). If you’d like to have some suttas suggested to you click on the “Inspire Me!” button. You can change the reading voice and other settings via the gear icon on the top right of the app. <a href="https://github.com/sc-voice/sc-voice/wiki/ToC" target="_blank">Find the ToC for more information.</a>
+Para começar a usar o SuttaCentral Voice, digite uma ou mais palavras de pesquisa ou uma frase no campo de pesquisa. Para encontrar um sutta específico, como o MN1 por exemplo, basta digitar "mn1" no campo de pesquisa. Para encontrar vários suttas ao mesmo tempo, separe as referências de sutta com uma vírgula (por exemplo, “an8.71 <span aria-label="comma"> </span><span aria-hidden="true">,</span> mn32 <span aria-label="comma"> </span><span aria-hidden="true">,</span> dn21”). Se você deseja sugestões de alguns suttas, clique no botão "Inspire-me!". Você pode alterar a voz de leitura e outras configurações através do ícone de roda dentada no canto superior direito do aplicativo. <a href="https://github.com/sc-voice/sc-voice/wiki/ToC" target="_blank">Encontre o sumário para obter mais informações.</a>
 
-<a href="https://discourse.suttacentral.net/t/how-do-you-use-suttacentral-voice/12384?u=sabbamitta" target="_blank">Read how others are using SuttaCentral Voice</a> on SuttaCentral's forum.
+<a href="https://discourse.suttacentral.net/t/how-do-you-use-suttacentral-voice/12384?u=sabbamitta" target="_blank">Leia como outras pessoas estão usando o SuttaCentral Voice</a> no fórum do SuttaCentral.
 
 <details>
-<summary>Navigating the texts</summary>
+<summary>Navegando nos textos</summary>
 
-You can read general introductions to the two sections of the Pali canon that record the Buddha's teaching on SuttaCentral: 
+Você pode ler introduções gerais às duas seções do cânone de Pali que registram os ensinamentos de Buda no SuttaCentral:
 
 * <a href="https://suttacentral.net/discourses" target="_blank">Introduction to the Discourses</a>
 * <a href="https://suttacentral.net/vinaya" target="_blank">Introduction to the Vinaya (Monastic Code)</a>
 
-SuttaCentral has also published rich guides to the Pali suttas that explore their details and subtleties in-depth:
+O SuttaCentral também publicou guias avançados para os suttas Pali que exploram seus detalhes e sutilezas em profundidade:
 
 * <a href="https://suttacentral.net/general-guide-sujato" target="_blank">A Reader’s Guide to the Pali Suttas</a>
 * <a href="https://suttacentral.net/dn-guide-sujato" target="_blank">The Long Discourses: Dhamma as literature and compilation</a>
@@ -39,7 +39,7 @@ SuttaCentral has also published rich guides to the Pali suttas that explore thei
 * <a href="https://suttacentral.net/sn-guide-sujato" target="_blank">The Linked Discourses: the blueprint for Buddhist philosophy</a>
 * <a href="https://suttacentral.net/an-guide-sujato" target="_blank">The Numbered Discourses: things that are useful every day</a>
 
-The following indexes and list of terms may also help you find what you're looking for: 
+Os seguintes índices e lista de termos também podem ajudá-lo a encontrar o que procura:
 
 * <a href="https://suttacentral.net/subjects" target="_blank">Index of Subjects</a>
 * <a href="https://suttacentral.net/similes" target="_blank">Index of Similes</a>
@@ -48,6 +48,6 @@ The following indexes and list of terms may also help you find what you're looki
 
 </details>
 
-### Other Information
-* <a href="https://github.com/sc-voice/sc-voice/wiki/ToC#engineering-and-development" target="_blank">Engineering and Development</a>
-* <a href="https://discourse.suttacentral.net/tags/sc-voice" target="_blank">Feedback</a>
+### Outra informação
+* <a href="https://github.com/sc-voice/sc-voice/wiki/ToC#engineering-and-development" target="_blank">Time de Engenharia e Desenvolvimento do SuttaCentral</a>
+* <a href="https://discourse.suttacentral.net/tags/sc-voice" target="_blank">Comentários</a>
