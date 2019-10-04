@@ -7,7 +7,7 @@
 * [O Sutta Player](https://github.com/sc-voice/sc-voice/wiki/Sutta-Player) oferece reprodução de áudio bilíngüe por segmento de qualquer sutta.
 * [Vozes](https://github.com/sc-voice/sc-voice/wiki/Voices) descreve as várias vozes digitais usadas pelo SuttaCentral Voice.
 
-### Engenharia e Desenvolvimento (inglês)
-* [Instalação: o desenvolvedor](https://github.com/sc-voice/sc-voice/wiki/Installation:-Developer) fornece instruções sobre como configurar o ambiente de desenvolvimento de voz.
-* [As declarações erradas](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations) listam palavras que podem ser pronunciadas incorretamente por Amy e / ou Raveena.
-* [Formato de URL](https://github.com/sc-voice/sc-voice/wiki/URL-Format) para links de sites externos
+### Engenharia e Desenvolvimento
+* [Instalação: o desenvolvedor](https://github.com/sc-voice/sc-voice/wiki/Installation:-Developer) fornece instruções sobre como configurar o ambiente de desenvolvimento de voz (inglês)
+* [As declarações erradas](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations) listam palavras que podem ser pronunciadas incorretamente por Amy e / ou Raveena (inglês)
+* [Formato de URL](https://github.com/sc-voice/sc-voice/wiki/URL-Format) para links de sites externos (inglês)
