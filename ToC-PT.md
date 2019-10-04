@@ -1,5 +1,5 @@
 ### Usando o SuttaCentral Voice
-* [Escuta offline](https://github.com/sc-voice/sc-voice/wiki/Offline-Listening) mostra como baixar e ouvir a leitura de suttas no seu telefone.
+* [Escuta offline](https://github.com/sc-voice/sc-voice/wiki/Escuta-offline) mostra como baixar e ouvir a leitura de suttas no seu telefone.
 * [Pesquisa](https://github.com/sc-voice/sc-voice/wiki/Search) fornece dicas sobre como encontrar o sutta que você deseja.
 * [Configurações](https://github.com/sc-voice/sc-voice/wiki/Settings) descreve as configurações disponíveis.
 * [Tecnologia de segmentação](https://github.com/sc-voice/sc-voice/wiki/Segmentation-Technology) explica a base técnica na qual o SuttaCentral Voice é construído.
