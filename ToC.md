@@ -9,5 +9,6 @@
 
 ### Engineering and Development
 * [Installation: Developer](https://github.com/sc-voice/sc-voice/wiki/Installation:-Developer) provides instructions on setting up Voice development environment
+* [Translating Voice UI](https://github.com/sc-voice/sc-voice/wiki/Translating-Voice-UI)
 * [Mispronunciations](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations) lists words that may be mispronounced by Amy and or Raveena
 * [URL Format](https://github.com/sc-voice/sc-voice/wiki/URL-Format) for external site links
