@@ -9,6 +9,6 @@
 
 ### Engenharia e Desenvolvimento
 * [Instalação: o desenvolvedor](https://github.com/sc-voice/sc-voice/wiki/Installation:-Developer) fornece instruções sobre como configurar o ambiente de desenvolvimento de voz (inglês).
-
+* [Translating Voice UI](https://github.com/sc-voice/sc-voice/wiki/Translating-Voice-UI) gives some guidelines for translating the Voice interface into other languages (inglês).
 * [As declarações erradas](https://github.com/sc-voice/sc-voice/wiki/Mispronunciations) listam palavras que podem ser pronunciadas incorretamente por Amy e / ou Raveena (inglês).
 * [Formato de URL](https://github.com/sc-voice/sc-voice/wiki/URL-Format) para links de sites externos (inglês).
