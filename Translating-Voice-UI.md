@@ -10,7 +10,7 @@ The first localization (**l10n**?) file created was the English [i18n/vuetify/en
 
 All Voice needs to support your language is that localization file. For example, the localization file for Deutsch created by Anagarika Sabbamitta is [i18n/vuetify/de.ts](https://github.com/sc-voice/sc-voice/blob/master/src/i18n/vuetify/de.ts)
 
-For further guidelines and resources check [this thread on Voice UI translation](https://discourse.suttacentral.net/t/wanted-translator-for-sc-voice-interface/13928) on our discussion forum.
+For further guidelines and resources check [this thread on Voice UI translation](https://discourse.suttacentral.net/t/wanted-translator-for-sc-voice-interface/13928) on our discussion forum. You may also benefit from others' questions.
 
 ### Localization JSON
 The localization file format is:
