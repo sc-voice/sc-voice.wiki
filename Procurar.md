@@ -14,8 +14,8 @@ Como existem várias estratégias de pesquisa, o que você digita afeta os resul
 #### Pesquisa por Sutta
 Os suttas são identificados exclusivamente pela combinação de _sutta_uid, idioma e tradutor_. Por exemplo, a seguir, são designações para diferentes documentos:
 
-* `mn1/en/sujato` is the English translation of MN 1 by Bhikkhu Sujato
-* `mn1/en/bodhi` is the English translation of MN 1 by Bhikku Bodhi
+* `mn1/en/sujato` é a tradução inglesa do MN1 por Bhikkhu Sujato
+* `mn1/en/bodhi` é a tradução inglesa do MN1 por Bhikkhu Bodhi
 
 A notação acima é uma convenção do SuttaCentral que é conveniente por sua concisão. Você também pode usar abreviações comumente aceitas com espaços e letras maiúsculas alternativas:
 
@@ -23,18 +23,14 @@ A notação acima é uma convenção do SuttaCentral que é conveniente por sua 
 * `MN 1/en/bodhi`
 * `Sn 1.1/en/sujato`
 
-O idioma e o nome do tradutor podem ser omitidos. O idioma padrão é o inglês (ou seja, 'en'). O tradutor padrão é deduzido da primeira tradução suportada (consulte a Política de suporte). Uma tradução herdada só é retornada se não houver tradução suportada e pode conter declarações erradas ou erros de ortografia. Por fim, o idioma e o tradutor são tomados como preferências e, caso a combinação inserida não resulte em resultado, serão fornecidas alternativas se encontradas:
-
-* `MN 1` is equivalent to `mn1/en/sujato` (Supported)
-* `Sn1.1` is equivalent to `sn1.1/en/sujato` (Supported)
-* `sn12.3/de/sujato` is equivalent to `sn12.3/de/geiger` (Alternate)
+O idioma e o nome do tradutor podem ser omitidos. O idioma padrão é o inglês (ou seja, 'en'). O tradutor padrão é deduzido da primeira tradução suportada (consulte a Política de suporte). Uma tradução herdada só é retornada se não houver tradução suportada e pode conter declarações erradas ou erros de ortografia.
 
 
 O endereço de um Sutta no SuttaCentral às vezes combinam vários suttas curtos em um único documento. Você pode inserir o sutta específico diretamente por número ou usar todo o intervalo:
 
-* `AN 1.1-10` returns the document having suttas AN 1.1 through AN 1.10
-* `AN 1.2` also returns the document having suttas AN 1.1 through AN 1.10
-* `an1.2` also returns the document having suttas AN 1.1 through AN 1.10
+* `AN 1.1-10` retorna a página que contém os suttas AN 1.1 ... AN 1.10
+* `AN 1.2` também retorna a página que contém os suttas AN 1.1 ... AN 1.10
+* `an1.2` também retorna a página que contém os suttas AN 1.1 ... AN 1.10
 
 Você também pode inserir uma lista de suttas para uma lista de reprodução. Quando vários suttas são retornados, eles normalmente são mostrados em ordem alfabética. No entanto, nesse caso, os suttas retornados serão solicitados conforme solicitado:
 
