@@ -43,6 +43,8 @@ All work to be tested goes on the [Voice staging server](https://35.176.116.11/s
 
 ### Questions
 
+For further guidelines and resources check [this thread on Voice UI translation](https://discourse.suttacentral.net/t/wanted-translator-for-sc-voice-interface/13928) on our discussion forum.
+
 Contact any Voice administrator in [SuttaCentral Discuss & Discover](https://discourse.suttacentral.net/t/wanted-translator-for-sc-voice-interface/13928/11) for more information.
 
 And once again...
