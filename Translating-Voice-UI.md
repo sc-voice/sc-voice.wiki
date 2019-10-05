@@ -10,6 +10,8 @@ The first localization (**l10n**?) file created was the English [i18n/vuetify/en
 
 All Voice needs to support your language is that localization file. For example, the localization file for Deutsch created by Anagarika Sabbamitta is [i18n/vuetify/de.ts](https://github.com/sc-voice/sc-voice/blob/master/src/i18n/vuetify/de.ts)
 
+For further guidelines and resources check [this thread on Voice UI translation](https://discourse.suttacentral.net/t/wanted-translator-for-sc-voice-interface/13928) on our discussion forum.
+
 ### Localization JSON
 The localization file format is:
 
@@ -42,8 +44,6 @@ It may be fun to collaborate with others in translating your language. You will 
 All work to be tested goes on the [Voice staging server](https://35.176.116.11/scv/index.html#/sutta). Ignore the security warning--we could probably make it go away, but nobody has had the time to deal with SSL certificates for staging. The charm of using a staging server is that we can make frequent releases for testing. This is also why being an SC Voice adminstrator will be helpful, since it is the admins who perform each release on a Voice server.
 
 ### Questions
-
-For further guidelines and resources check [this thread on Voice UI translation](https://discourse.suttacentral.net/t/wanted-translator-for-sc-voice-interface/13928) on our discussion forum.
 
 Contact any Voice administrator in [SuttaCentral Discuss & Discover](https://discourse.suttacentral.net/t/wanted-translator-for-sc-voice-interface/13928/11) for more information.
 
