@@ -1,4 +1,4 @@
-[English](https://github.com/sc-voice/sc-voice/wiki)   [Português](https://github.com/sc-voice/sc-voice/wiki/Home@Portugu%C3%AAs)
+[English](https://github.com/sc-voice/sc-voice/wiki)   [Português](https://github.com/sc-voice/sc-voice/wiki/Home@Portugu%C3%AAs)   [英語](https://github.com/sc-voice/sc-voice/wiki/Home@%E6%97%A5%E6%9C%AC%E8%AA%9E)
 
 ### Willkommen bei SuttaCentral Voice! 
 
