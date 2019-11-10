@@ -142,7 +142,7 @@ This should open up an ssh connection to your new AWS server.
 Connect to AWS server using `ssh` and install Voice.
 
 ```bash
-sudo chown -R ubuntu:ubuntu ~/.config
+sudo chown -R $(whoami):$(whoami) ~/.config
 git clone https://github.com/sc-voice/sc-voice.git
 cd sc-voice
 ./scripts/init.sh
@@ -160,7 +160,7 @@ aws configure
 ```
 
 * credentials (id and key)
-* [region](https://docs.aws.amazon.com/general/latest/gr/rande.html) (e.g., `eu-west-2`)
+* [region](https://docs.aws.amazon.com/general/latest/gr/rande.html) (e.g., `eu-west-2` or `us-west-1`)
 * output format (`json`)
 
 Launch Voice in HTTP mode for port 80
