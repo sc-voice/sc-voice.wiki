@@ -92,9 +92,9 @@ You can listen to the suttas listed in the search results. Just click "Play" dir
 #### Advanced Search
 You can customize search with advanced settings. Advanced settings are prefixed with a minus sign, "-":
 
-* **-sl ISO_LANG_2**  Set search language, e.g.: `-sl de` chooses Deutsch
-* **-l ISO_LANG_2**  Set result language, e.g.: `-l de` chooses Deutsch
-* **-d NUMBER**  Set maximum result documents, e.g.: `-d 50` finds up to 50 suttas
+* **-sl ISO_LANG_2**  Set search language, e.g.: <kbd>-sl de</kbd> chooses Deutsch
+* **-l ISO_LANG_2**  Set result language, e.g.: <kbd>-l de</kbd> chooses Deutsch
+* **-d NUMBER**  Set maximum result documents, e.g.: <kbd>-d 50</kbd> finds up to 50 suttas
 * **-ml 3**  Require trilingual results
 
 ### FAQ
