@@ -89,6 +89,14 @@ _Settings:Search results_
 
 You can listen to the suttas listed in the search results. Just click "Play" directly under the result summary.
 
+#### Advanced Search
+You can customize search with advanced settings. Advanced settings are prefixed with a minus sign, "-":
+
+* **-sl ISO_LANG_2**  Set search language, e.g.: `-sl de` chooses Deutsch
+* **-l ISO_LANG_2**  Set result language, e.g.: `-l de` chooses Deutsch
+* **-d NUMBER**  Set maximum result documents, e.g.: `-d 50` finds up to 50 suttas
+* **-ml 3**  Require trilingual results
+
 ### FAQ
 ##### Why are my results different than SuttaCentral.net search?
 SuttaCentral Voice search is different than SuttaCentral.net search. By design, SuttaCentral Voice search only shows suttas with topmost relevance score and will not show all the results shown by SuttaCentral.net search. Unlike SuttaCentral.net, SuttaCentral Voice search does not return results from outside the four main Nikayas of the Pali canon and the early parts of the Khuddaka Nikaya. (The Vinaya texts will be included as soon as they are available in segmented form.) Since visual scanning of search results is difficult or impossible for the assisted user, the design prioritizes simple utility over exhaustive results to avoid overwhelming the user.
