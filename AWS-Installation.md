@@ -142,7 +142,7 @@ This should open up an ssh connection to your new AWS server.
 Connect to AWS server using `ssh` and install Voice.
 
 ```bash
-sudo chown -R $(whoami):$(whoami) ~/.config
+sudo chown -R $(whoami):$(whoami) ~
 git clone https://github.com/sc-voice/sc-voice.git
 cd sc-voice
 ./scripts/init.sh
