@@ -68,9 +68,16 @@ Die Anzahl der Suchergebnisse ist zunächst auf 5 begrenzt. Die Ergebnisse zu be
 
 #### Sutta-Wiedergabelisten
 
-![download link](https://github.com/sc-voice/sc-voice/blob/master/src/assets/play-all-en.png)
+![download link](https://github.com/sc-voice/sc-voice/blob/master/src/assets/wiedergabeliste.png)
 
 Sie können die Suttas hören, die als Suchergebnisse aufgeführt sind. Klicken Sie einfach auf „Wiedergabe“ direkt unter der Zusammenfassung der Suchergebnisse.
+
+#### Erweiterte Suche
+Sie können die Suche mit erweiterten Einstellungen anpassen. Erweiterten Einstellungen wird ein Minuszeichen vorangestellt: „-“.
+
+* **-sl ISO_LANG_2**  Legt die Sprache für die Suche fest, z. B.: <kbd>-sl de</kbd> wählt Deutsch
+* **-d NUMBER**  Legt die maximale Zahl der Ergebnisse fest, z. B.: <kbd>-d 50</kbd> findet bis zu 50 Suttas
+* **-ml 3**  Ergebnisse müssen in drei Sprachen vorliegen
 
 ### FAQ
 ##### Warum unterscheiden sich meine Suchergebnisse von denen auf SuttaCentral.net?
