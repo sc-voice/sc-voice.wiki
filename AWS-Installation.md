@@ -21,7 +21,7 @@ T2 servers are the bread-and-butter starter servers. Modest in size, they are st
 
 
 ##### Choose instance type
-You'll see a long list of servers. To shorten the list, type "ubuntu" into the search box.
+You'll see a long list of servers. To shorten the list, type <kbd>ubuntu</kbd> into the search box.
 You want a Free-Tier Ubuntu 16.4 server:
 
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ubuntu16.png">
