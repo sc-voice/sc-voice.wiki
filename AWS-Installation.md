@@ -10,6 +10,12 @@ which often have time limitations.
 Monitor your usage constantly and set up appropriate notifications 
 so that you can curtail or adjust use before incurring unwanted charges.
 
+### Choose AWS regional data center
+These instructions were tested in the *N. California* data center and these instructions may not apply. Choose your AWS region:
+
+<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-region.png">
+<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-region.png">
+</a>
 
 ### Create an EC2 T2 Server
 T2 servers are the bread-and-butter starter servers. Modest in size, they are still quite capable and are normally cost-effective or even free.
