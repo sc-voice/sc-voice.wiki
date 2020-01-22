@@ -11,7 +11,7 @@ Monitor your usage constantly and set up appropriate notifications
 so that you can curtail or adjust use before incurring unwanted charges.
 
 ### Choose AWS regional data center
-These instructions were tested in the *N. California* data center and these instructions may not apply. Choose your AWS region:
+These instructions were tested in the *N. California* data center and these instructions may not apply to other regions. Choose your AWS region appropriately:
 
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-region.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-region.png">
