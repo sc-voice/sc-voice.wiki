@@ -157,7 +157,8 @@ cd sc-voice
 
 Update Voice but *do not reboot*:
 ```bash
-./scripts/update-latest 
+sudo chown -R $(whoami):$(whoami) 
+./scripts/update-latest -n
 ```
 
 Configure your AWS SDK CLI with:
