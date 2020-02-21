@@ -116,10 +116,10 @@ create and download SSH credentials (.pem) for logging in to your new T2 instanc
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-keypair.png">
 </a>
 
-Download and save the .pem file in your `~/.aws` folder as `sabbamitta-ssh.pem`.
+Download and save the .pem file in your `~/.aws` folder as `sabbamitta-ssh2.pem`.
 Also change the file permissions to 400, which is only readable by user:
 
-`chmod 400 ~/.aws/sabbamitta-ssh.pem`
+`chmod 400 ~/.aws/sabbamitta-ssh2.pem`
 
 ##### Launch Instance
 Now you can finally launch your server.
@@ -206,7 +206,7 @@ using the EC2 Console.
 Connect to your instance using your previously downloaded ssh certificate:
 
 ```bash
-ssh -i ~/.aws/sabbamitta-ssh.pem ubuntu@MY_NEW_AWS_SERVER_IP
+ssh -i ~/.aws/sabbamitta-ssh2.pem ubuntu@MY_NEW_AWS_SERVER_IP
 ```
 
 This should open up an ssh connection to your new AWS server.
@@ -259,19 +259,34 @@ CTRL-C
 sudo chown -R $(whoami):$(whoami) * .*
 ```
 
-With the Voice HTTP server shut down, we can now install
-the HTTPS Voice startup daemon.  First we install the SSL 
-certificates from the Voice Admin wiki into `sc-voice/local/ssl`
-on the AWS EC2 server:
+We'll now return to your own machine to upload ssl certifate...
 
-```bash
-cd local
+```
+exit
+```
+
+### Install SSL Certificate
+
+Open up SuttaCentral Discuss&Discover to get the SSL Certificate:
+
+1. Click the Search icon
+1. Select the `search messages` checkbox
+1. Enter `Voice Admin` and press Enter
+
+```
+scp -i ~/.aws/sabbamitta-ssh2.pem voice-ssl.tar.gz ubuntu@MY_NEW_AWS_SERVER_IP:sc-voice/local
+```
+
+##### Connect to your AWS server to install the SSL certificate
+
+```
+ssh -i ~/.aws/sabbamitta-ssh2.pem voice-ssl.tar.gz ubuntu@MY_NEW_AWS_SERVER_IP
+cd sc-voice/local
 gunzip voice-ssl.tar.gz
 tar -xvf voice-ssl.tar
 ```
 
-Now install daemon and reboot.
-
+##### Now install daemon and reboot.
 
 ```bash
 cd ../
