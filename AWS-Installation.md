@@ -149,38 +149,53 @@ using the EC2 Console.
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ec2-iam.png">
 </a>
 
-##### If the `Voice-Server` IAM role is not listed, click <kbd>Create new IAM role</kbd>
+##### Look for the `Voice-Server` IAM role in the dropdown
+
+* If `Voice-Server` is not shown, click <kbd>Create new IAM role</kbd>
+* If `Voice-Server` is shown, select it and click <kbd>Apply</kbd> and skip the instructions on creating an IAM role.
 
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-iam-create.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-iam-create.png">
 </a>
 
-
-##### If the `Voice-Server` IAM role is listed, select it and
-
-
 #### Creating an IAM Role
 
-Click <kbd>Create</kbd>
+##### Click <kbd>Create role</kbd>
 
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-create-role.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-create-role.png">
 </a>
 
-Select EC2 use case then click <kbd>Next: Permissions</kbd>
+##### Select EC2 use case then click <kbd>Next: Permissions</kbd>
 
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-service.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-service.png">
 </a>
 
-Type `polly` into the search box and select <kbd>AmazonPollyFullAccess</kbd>
-
+##### Type `polly` into the search box and select <kbd>AmazonPollyFullAccess</kbd> permissions
 
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-polly-role.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-polly-role.png">
 </a>
 
-Type `EC2` into the search box and select <kbd>AmazonEC2ReadOnlyAccess</kbd>
+##### Type `EC2` into the search box and select <kbd>AmazonEC2ReadOnlyAccess</kbd> permissions
+
+#### Click <kbd>Next: Tags</kbd>
+
+Enter a tag that can help you remember the purpose of this role and click
+<kbd>Next:Review </kbd>:
+
+<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-role-tags.png">
+<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-role-tags.png">
+</a>
+
+Enter `Voice-Server` as the Role name and click <kbd>Create role</kbd>
+
+<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-role-review.png">
+<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-role-review.png">
+</a>
+
+Once the role is created, select the IAM role and click <kbd>Apply</kbd>
 
 #### Connect To Instance
 
@@ -216,7 +231,7 @@ Configure your AWS SDK CLI with:
 aws configure
 ```
 
-* credentials (id and key)
+* Leave id and key blank (the Voice-Server IAM role provides required access)
 * [region](https://docs.aws.amazon.com/general/latest/gr/rande.html) (e.g., `eu-west-2` or `us-west-1`)
 * output format (`json`)
 
