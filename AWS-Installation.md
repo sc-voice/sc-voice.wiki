@@ -133,7 +133,7 @@ Your 12 month free usage clock starts now.
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-launch-status.png">
 </a>
 
-#### Create IAM Role
+#### Attach/Create IAM Role
 We need to create an IAM Role that defines what our new server can do.
 For security, AWS EC2 servers are prohibited from doing anything with
 other servers or services. Although we can set up each individual server
@@ -142,10 +142,17 @@ Identity and Access Management (IAM) role that can be assigned to our
 new server. In the following we will create the Voice-Server IAM role
 using the EC2 Console.
 
-Using the EC2 Console, select your new server and
+Using the EC2 Console, select your new server and 
+<kbd>Attach/Replace IAM Role</kbd>:
 
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ec2-iam.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ec2-iam.png">
+</a>
+
+If the `Voice-Server` IAM role is not listed, click <kbd>Create new IAM role</kbd>
+
+<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-create-role.png">
+<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-create-role.png">
 </a>
 
 #### Connect To Instance
