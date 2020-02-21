@@ -155,6 +155,10 @@ If the `Voice-Server` IAM role is not listed, click <kbd>Create new IAM role</kb
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-create-role.png">
 </a>
 
+<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-iam-create.png">
+<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-iam-create.png">
+</a>
+
 #### Connect To Instance
 
 Connect to your instance using your previously downloaded ssh certificate:
