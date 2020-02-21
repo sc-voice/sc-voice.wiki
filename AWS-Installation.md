@@ -237,7 +237,7 @@ aws configure
 ```
 
 * Leave id and key blank (the Voice-Server IAM role provides required access)
-* [region](https://docs.aws.amazon.com/general/latest/gr/rande.html) (e.g., `eu-west-2` or `us-west-1`)
+* [region](https://docs.aws.amazon.com/general/latest/gr/rande.html) (e.g., `us-west-1`)
 * output format (`json`)
 
 Launch Voice in HTTP mode for port 80
