@@ -116,10 +116,10 @@ create and download SSH credentials (.pem) for logging in to your new T2 instanc
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-keypair.png">
 </a>
 
-Download and save the .pem file in your `~/.aws` folder as `aminah-ssh.pem`.
+Download and save the .pem file in your `~/.aws` folder as `sabbamitta-ssh.pem`.
 Also change the file permissions to 400, which is only readable by user:
 
-`chmod 400 ~/.aws/aminah-ssh.pem`
+`chmod 400 ~/.aws/sabbamitta-ssh.pem`
 
 ##### Launch Instance
 Now you can finally launch your server.
@@ -180,29 +180,33 @@ using the EC2 Console.
 
 ##### Type `EC2` into the search box and select <kbd>AmazonEC2ReadOnlyAccess</kbd> permissions
 
+<a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ec2-role.png">
+<img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-ec2-role.png">
+</a>
+
 #### Click <kbd>Next: Tags</kbd>
 
-Enter a tag that can help you remember the purpose of this role and click
+##### Enter a tag that can help you remember the purpose of this role and click
 <kbd>Next:Review </kbd>:
 
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-role-tags.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-role-tags.png">
 </a>
 
-Enter `Voice-Server` as the Role name and click <kbd>Create role</kbd>
+##### Enter `Voice-Server` as the Role name and click <kbd>Create role</kbd>
 
 <a href="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-role-review.png">
 <img src="https://raw.githubusercontent.com/sc-voice/sc-voice/master/src/assets/aws-role-review.png">
 </a>
 
-Once the role is created, select the IAM role and click <kbd>Apply</kbd>
+#### Once the role is created, select the IAM role and click <kbd>Apply</kbd>
 
-#### Connect To Instance
+### Install Voice Server
 
 Connect to your instance using your previously downloaded ssh certificate:
 
 ```bash
-ssh -i ~/.aws/aminah-ssh.pem ubuntu@MY_NEW_AWS_SERVER_IP
+ssh -i ~/.aws/sabbamitta-ssh.pem ubuntu@MY_NEW_AWS_SERVER_IP
 ```
 
 This should open up an ssh connection to your new AWS server.
@@ -216,12 +220,13 @@ Connect to AWS server using `ssh` and install Voice.
 sudo chown -R $(whoami):$(whoami) ~
 git clone https://github.com/sc-voice/sc-voice.git
 cd sc-voice
+sudo chown -R $(whoami):$(whoami) .
 ./scripts/init.sh
+sudo chown -R $(whoami):$(whoami) .
 ```
 
 Update Voice but *do not reboot*:
 ```bash
-sudo chown -R $(whoami):$(whoami) ~
 ./scripts/update-latest
 ```
 
@@ -238,11 +243,12 @@ aws configure
 Launch Voice in HTTP mode for port 80
 
 ```bash
-npm start
+sudo npm start
 ```
 
 Verify that Voice is running by using a browser to view the public IP of the
-AWS server. The HTTP port 80 Voice server is temporary. We are just using it to verify
+AWS server. The HTTP port 80 Voice server is temporary. 
+We are just using it to verify
 that Voice can run on the AWS server. 
 
 After verifying that Voice functions as expected on HTTP port 80,
