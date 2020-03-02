@@ -1,3 +1,12 @@
+### Utilisation de SuttaCentral Voice
+* [Lecture hors ligne](https://github.com/sc-voice/sc-voice/wiki/Offline-Listening) vous montre comment écouter les sutras sur votre téléphone
+* [Rechercher](https://github.com/sc-voice/sc-voice/wiki/Search) vous donne des astuces pour trouver les sutras que vous désirez
+* [Paramètres](https://github.com/sc-voice/sc-voice/wiki/Settings) décrit les paramètres disponibles
+* [Technologie de segmentation](https://github.com/sc-voice/sc-voice/wiki/Segmentation-Technology) explique la base technique sur laquelle SuttaCentral est établi.
+* [Politiques d'aide](https://github.com/sc-voice/sc-voice/wiki/Support-Policy) clarifie la distinction entre le contenu de Support et Légataire.
+* [Lecteur de Sutras](https://github.com/sc-voice/sc-voice/wiki/Sutta-Player) offre la lecture audio en bilingue, segment par segment de n'importe quel sutra.
+* [Voix](https://github.com/sc-voice/sc-voice/wiki/Voices) décrit les diverses voix utilisées par SuttaCrentral
+
 ### Using SuttaCentral Voice
 * [Offline Listening](https://github.com/sc-voice/sc-voice/wiki/Offline-Listening) shows you how to listen to suttas on your phone
 * [Search](https://github.com/sc-voice/sc-voice/wiki/Search) gives you tips on finding the sutta(s) you want
