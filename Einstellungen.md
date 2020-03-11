@@ -6,7 +6,7 @@ Klicken Sie auf das Zahnradsymbol rechts oben, um die Einstellungen zu öffnen.
 
 ![download link](https://github.com/sc-voice/sc-voice/blob/master/src/assets/settings-de.png)
 
-### Sprache für Webseite
+### Webseitensprache
 Die Einstellung der Webseitensprache ändert die Sprache, in der das Menü, Beschriftungen, Nachrichten und Einstellungen gezeigt werden. Wenn Sie Ihre Sprache hinzufügen möchten, [nehmen Sie bitte Kontakt auf](https://discourse.suttacentral.net/t/wanted-translator-for-sc-voice-interface/13928/156).
 
 ### Übersetzung
