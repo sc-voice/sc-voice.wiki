@@ -10,7 +10,7 @@ Click on the gear icon in the top right corner to open SuttaCentral Voice Settin
 The website language preference changes the language shown for menus, labels, messages and settings. If you would like to add your own language, please [let us know](https://discourse.suttacentral.net/t/wanted-translator-for-sc-voice-interface/13928/156).
 
 ### Translation
-Sutta translations are available in multiple languages including Pali. Audio is bilingual by default, but you can set it to monolingual for brevity.
+Suttas are available in the root language Pali and in multiple translation languages. Audio is bilingual by default, but you can set it to monolingual for brevity.
 
 ### Speaker
 Each translation language has a designated speaking voice. Although most voices are automatically generated, Voice does offer some human audio recordings as well thanks to Bhante Sujato and many others.  Speakers differ in speaking rates. In addition, some speakers have lower pitch ranges to suit those with high-frequency hearing loss. 
