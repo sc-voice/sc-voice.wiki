@@ -1,4 +1,4 @@
-SuttaCentral Voice has been developed as a "younger sister" of [SuttaCentral](suttacentral.net). It was started in 2018 by Karl Lew who was soon joined by Aminah Borg-Luck. Some time later Anagarika Sabbamitta came as a third person to increase the team.
+SuttaCentral Voice has been developed as a “younger sister” of [SuttaCentral](suttacentral.net). It was started in 2018 by Karl Lew who was soon joined by Aminah Borg-Luck. Some time later Anagarika Sabbamitta came as a third person to increase the team.
 
 The Voice application uses content from the SuttaCentral website and produces it in voice output. We'd like to thank [all those who did and do contribute](https://suttacentral.net/acknowledgments) to this extraordinary collection of early Buddhist texts.
 
