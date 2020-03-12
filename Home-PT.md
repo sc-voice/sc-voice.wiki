@@ -52,5 +52,5 @@ Os seguintes índices e lista de termos também podem ajudá-lo a encontrar o qu
 * <a href="https://github.com/sc-voice/sc-voice/wiki/ToC#engineering-and-development" target="_blank">Time de Engenharia e Desenvolvimento do SuttaCentral</a>
 * <a href="https://discourse.suttacentral.net/tags/sc-voice" target="_blank">Comentários</a>
 
-### Créditos/Reconhecimentos
+### Créditos/Agradecimentos
 [Clique aqui por favor](https://github.com/sc-voice/sc-voice/wiki/Acknowledgements)
