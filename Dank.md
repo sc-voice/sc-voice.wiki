@@ -23,7 +23,7 @@ Zur Zeit wird Voice von einem kleinen Kernteam und einer Reihe weiterer Mitwirke
 - **Michael H.:** Tontechnik für Aufnehmen
 - **Phan Tuấn Anh:** vietnamesische Übersetzung der Benutzeroberfläche
 - **Robbie DeJonge:** niederländische Übersetzung der Benutzeroberfläche
-- **scatterbrain & friend:** rumänische und dänische Übersetzung der Benutzeroberfläche
+- **scatterbrain & Freund:** rumänische und dänische Übersetzung der Benutzeroberfläche
 - **Sean Lempérière:** französische Übersetzung der Benutzeroberfläche und des Wiki
 - **Sujato Bhikkhu:** Tonaufnahmen auf Pali und Englisch
 
