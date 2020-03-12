@@ -6,7 +6,7 @@ Voice uses [AWS Polly](https://aws.amazon.com/polly/?nc2=type_a) voices with som
 
 Aminah researched Voice requirements for both assisted and non-assisted users and established clear accessibility guidelines for user interactions that would benefit all users. In addition, Aminah redesigned the Voice web page with an elegant, minimalist aesthetic that functions amazingly well for both assisted and non-assisted users. Intrepid as always, Aminah set up the Voice staging server on her own account, proving without a doubt that Voice can be replicated at will in the cloud.
 
-After all these valuable contributions Aminah has retired from the team as of 2020, currently pursuing other interests, but graciously helping out Voice with occasional consult as the first Voice Emerita. We'd like to express our utmost gratitude!
+After all these valuable contributions Aminah has retired from the team as of 2020, currently pursuing other interests, but graciously helping out Voice with occasional consult as the first VOICE EMERITA. We'd like to express our utmost gratitude!
 
 Currently Voice is developed by a small core team and a number of other contributors.
 #### Core Voice team:
