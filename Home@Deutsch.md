@@ -57,3 +57,6 @@ Die folgenden Indexe sowie ein Pali-Glossar können ebenfalls helfen, das zu fin
 ### Mehr Informationen (Englisch)
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Inhaltsverzeichnis#Technik-und-Entwicklung" target="_blank">Technik und Entwicklung</a>
 * <a href="https://discourse.suttacentral.net/tags/sc-voice" target="_blank">Feedback</a>
+
+### Dank
+[Bitte hier klicken](https://github.com/sc-voice/sc-voice/wiki/Dank)
