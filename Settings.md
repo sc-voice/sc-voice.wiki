@@ -7,7 +7,7 @@ Click on the gear icon in the top right corner to open SuttaCentral Voice Settin
 ![download link](https://github.com/sc-voice/sc-voice/blob/master/src/assets/settings-en.png)
 
 ### Website language
-The website language preference changes the language shown for menus, labels, messages and settings. If you would like to add your own language, please [let us know](https://discourse.suttacentral.net/t/wanted-translator-for-sc-voice-interface/13928/156).
+The website language preference changes the language shown for menus, labels, messages and settings. If you would like to add your own language, please [let us know](https://discourse.suttacentral.net/t/wanted-translator-for-sc-voice-interface/13928).
 
 ### Translation
 Suttas are available in the root language Pali and in multiple translation languages. Audio is bilingual by default, but you can set it to monolingual for brevity.
