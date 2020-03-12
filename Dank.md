@@ -6,7 +6,7 @@ Voice nutzt Stimmen von [AWS Polly](https://aws.amazon.com/de/polly/?nc2=type_a)
 
 Aminah hat Nachforschungen zu Erfordernissen für Voice sowohl für assistierte als auch nicht assistierte Benutzer angestellt und klare Richtlinien für Barrierefreiheit bei der Nutzung der Webseite formuliert, die für alle Benutzer hilfreich sind. Zusätzlich hat sie die Voice-Webseite mit einer eleganten, minimalistischen Ästhetik neu gestaltet, die sowohl für assistierte als auch nicht assistierte Benutzer erstaunlich gut funktioniert. Und in ihrer furchtlosen Art hat sie einen Entwicklerserver für Voice über ihr eigenes Benutzerkonto aufgebaut und damit zweifelsfrei gezeigt, dass es möglich ist, Voice in der Cloud beliebig nachzubauen.
 
-Nach all diesen wertvollen Beiträgen hat sich Aminah 2020 aus dem Voice-Team zurückgezogen. Gegenwärtig verfolgt sie andere Interessen, doch hilft sie Voice als erste Voice-Emerita freundlicherweise mit gelegentlichem Rat. Wir möchten unsere allergrößte Dankbarkeit ausdrücken!
+Nach all diesen wertvollen Beiträgen hat sich Aminah 2020 aus dem Voice-Team zurückgezogen. Gegenwärtig verfolgt sie andere Interessen, doch hilft sie Voice als erste VOICE-EMERITA freundlicherweise mit gelegentlichem Rat. Wir möchten unsere allergrößte Dankbarkeit ausdrücken!
 
 Zur Zeit wird Voice von einem kleinen Kernteam und einer Reihe weiterer Mitwirkender entwickelt.
 #### Voice-Kernteam:
