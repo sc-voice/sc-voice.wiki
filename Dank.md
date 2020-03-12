@@ -20,7 +20,7 @@ Zur Zeit wird Voice von einem kleinen Kernteam und einer Reihe weiterer Mitwirke
 - **Gabriel Laera:** portugiesische Übersetzung der Benutzeroberfläche und des Wiki
 - **Invo & Jarek:** polnische Übersetzung der Benutzeroberfläche
 - **Kaz Takehara:** japanische Übersetzung der Benutzeroberfläche und des Wiki
-- **Michael H.:** Tontechnik für Aufnehmen
+- **Michael H.:** Tontechnik für Aufnahmen
 - **Phan Tuấn Anh:** vietnamesische Übersetzung der Benutzeroberfläche
 - **Robbie DeJonge:** niederländische Übersetzung der Benutzeroberfläche
 - **scatterbrain & Freund:** rumänische und dänische Übersetzung der Benutzeroberfläche
