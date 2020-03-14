@@ -51,3 +51,6 @@ SuttaCentralでは、ブッダの教えを記録したパーリ仏典のうち�
 ### その他の情報 (英語)
 * <a href="https://github.com/sc-voice/sc-voice/wiki/ToC#engineering-and-development" target="_blank">技術開発</a>
 * <a href="https://discourse.suttacentral.net/tags/sc-voice" target="_blank">フィードバック</a>
+
+### 謝辞
+[ここをクリックして下さい。](https://github.com/sc-voice/sc-voice/wiki/Acknowledgements)
