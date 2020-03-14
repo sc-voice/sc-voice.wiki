@@ -21,7 +21,7 @@ SuttaCentral Voice permet à des personnes d'écouter les paroles du Bouddha via
 
 Afin de commencer à utiliser SuttaCentral Voice, entrez un ou plusieurs mots de recherche, ou bien une phrase dans la zone de recherche. Afin de rechercher un sutra en particulier tel que MN1, entrez simplement "mn1" dans la zone de recherche. Afin de trouver plusieurs sutras en une seule fois, séparez les références du sutras avec une virgule (par exemple, "an8.71 <span aria-label="comma"> </span><span aria-hidden="true">,</span> mn32 <span aria-label="comma"> </span><span aria-hidden="true">,</span> dn21”). Si vous voulez que des sutras vous soient suggérés cliquez sur le bouton "Inspirez-moi!". Vous pouvez changer la voix du lecteur et d'autres paramètres via l'icône de roue dentée en haut à droite de l'application. <a href="https://github.com/sc-voice/sc-voice/wiki/ToC-FR.md" target="_blank">Trouvez le ToC pour plus d'information.</a> 
 
-<a href="https://discourse.suttacentral.net/t/how-do-you-use-suttacentral-voice/12384?u=sabbamitta" target="_blank">Découvrez comment d'autres utilisent SuttaCentral Voice</a> sur le forum de SuttaCentral.
+<a href="https://discourse.suttacentral.net/t/how-do-you-use-suttacentral-voice/12384" target="_blank">Découvrez comment d'autres utilisent SuttaCentral Voice</a> sur le forum de SuttaCentral.
 
 <details>
 <summary>Parcourir les textes</summary>
