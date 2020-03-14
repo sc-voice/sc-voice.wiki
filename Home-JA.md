@@ -21,7 +21,7 @@ SuttaCentral Voice （スッタセントラル ボイス）は実によく調整
 
 SuttaCentral Voiceを使うには、まず、検索したい語や表現を入力して下さい。MN1など特定の経典を探す場合は、単に "mn1" と検索欄に入力して下さい。複数の経典を一度に探す場合には、経典毎にコンマを入れて下さい (例： “an8.71 <span aria-label="comma"> </span><span aria-hidden="true">,</span> mn32 <span aria-label="comma"> </span><span aria-hidden="true">,</span> dn21”)。もし経典をアプリのほうから提案してほしければ、“心に響く経典を”ボタンをクリックして下さい。読み上げ音声やその他の設定はアプリの右上にあるギアのアイコンから変更が可能です。<a href="https://github.com/sc-voice/sc-voice/wiki/ToC" target="_blank">使用条件についての詳細はこちら。</a>
 
-SuttaCentralのフォーラムで <a href="https://discourse.suttacentral.net/t/how-do-you-use-suttacentral-voice/12384?u=sabbamitta" target="_blank">他の人がSuttaCentral Voice をどう使っているかを読む</a> (英語)。
+SuttaCentralのフォーラムで <a href="https://discourse.suttacentral.net/t/how-do-you-use-suttacentral-voice/12384" target="_blank">他の人がSuttaCentral Voice をどう使っているかを読む</a> (英語)。
 
 <details>
 <summary>テキスト（経典）を探る</summary>
