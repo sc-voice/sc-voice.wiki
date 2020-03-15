@@ -55,4 +55,5 @@ Les indexes suivants et listes de termes peuvent également vous aider à trouve
 * <a href="https://github.com/sc-voice/sc-voice/wiki/ToC#engineering-and-development" target="_blank">Conception et développement</a>
 * <a href="https://discourse.suttacentral.net/tags/sc-voice" target="_blank">Impressions</a>
 
-
+### Remerciements
+[Veuillez cliquer ici](https://github.com/sc-voice/sc-voice/wiki/Acknowledgements)
