@@ -50,3 +50,7 @@ The following indexes and list of terms may also help you to find what you're lo
 ### Other Information
 * <a href="https://github.com/sc-voice/sc-voice/wiki/ToC#engineering-and-development" target="_blank">Engineering and Development</a>
 * <a href="https://discourse.suttacentral.net/tags/sc-voice" target="_blank">Feedback</a>
+
+### Acknowledgements
+
+[Please click here](https://github.com/sc-voice/sc-voice/wiki/Acknowledgements)
