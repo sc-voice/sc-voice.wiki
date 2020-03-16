@@ -1,4 +1,4 @@
-[English](https://github.com/sc-voice/sc-voice/wiki)   [Português](https://github.com/sc-voice/sc-voice/wiki/Home@Portugu%C3%AAs)   [日本語](https://github.com/sc-voice/sc-voice/wiki/Home@%E6%97%A5%E6%9C%AC%E8%AA%9E)
+[English](https://github.com/sc-voice/sc-voice/wiki)   [Português](https://github.com/sc-voice/sc-voice/wiki/Home-PT)   [日本語](https://github.com/sc-voice/sc-voice/wiki/Home-JA)   [Français](https://github.com/sc-voice/sc-voice/wiki/Home-FR)
 
 ### Willkommen bei SuttaCentral Voice! 
 
@@ -24,7 +24,7 @@ SuttaCentral Voice ermöglicht es, die Worte des Buddha über ein Lesegerät zu 
 
 ### Wie funktioniert SuttaCentral Voice?
 
-Um SuttaCentral Voice zu benutzen, geben Sie einfach etwas in das Suchfeld ein. Sie können einen Ausdruck oder mehrere Schlüsselwörter eingeben. Um ein bestimmmtes Sutta zu finden wie etwa MN 1 geben Sie einfach „mn1“ in das Suchfeld ein. Wenn Sie mehrere Suttas gleichzeitig suchen, trennen Sie die Sutta-Bezeichnungen mit Kommata ab (z. B. „an4.85 <span aria-label="Komma"> </span><span aria-hidden="true">,</span> mn23 <span aria-label="Komma"> </span><span aria-hidden="true">,</span> sn12.2“). Wenn Sie ein paar Suttas vorgeschlagen haben möchten, klicken Sie auf die Schaltfläche „Such mir etwas aus!“. Über den Zahnradknopf können Sie die Lesestimme und andere Einstellungen ändern. Sie können einzelne Suttas oder eine Wiedergabeliste herunterladen, um sie offline anzuhören. Über den Menüschalter finden Sie auf jeder Suttaseite Links zu weiteren Audio- und Textquellen.
+Um SuttaCentral Voice zu benutzen, geben Sie einfach etwas in das Suchfeld ein. Sie können einen Ausdruck oder mehrere Schlüsselwörter eingeben. Um ein bestimmmtes Sutta zu finden wie etwa MN 1 geben Sie einfach „mn1“ in das Suchfeld ein. Wenn Sie mehrere Suttas gleichzeitig suchen, trennen Sie die Sutta-Bezeichnungen mit Kommata ab (z. B. „an4.85 <span aria-label="Komma"> </span><span aria-hidden="true">,</span> mn23 <span aria-label="Komma"> </span><span aria-hidden="true">,</span> sn12.2“). Wenn Sie ein paar Suttas vorgeschlagen haben möchten, klicken Sie auf die Schaltfläche „Such mir etwas aus!“. Über den Zahnradknopf können Sie die Lesestimme und andere Einstellungen ändern. Sie können einzelne Suttas oder eine Wiedergabeliste herunterladen, um sie offline anzuhören. Über den Menüschalter finden Sie auf jeder Suttaseite Links zu weiteren Audio- und Textquellen.
 [Zum Inhaltsverzeichnis für weitere Informationen.](https://github.com/sc-voice/sc-voice/wiki/Inhaltsverzeichnis)
 
 Lesen Sie auf dem Diskussionsforum von SuttaCentral, <a href="https://discourse.suttacentral.net/t/how-do-you-use-suttacentral-voice/12384" target="_blank">wie andere SuttaCentral Voice nutzen</a> (Englisch).
@@ -57,3 +57,6 @@ Die folgenden Indexe sowie ein Pali-Glossar können ebenfalls helfen, das zu fin
 ### Mehr Informationen (Englisch)
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Inhaltsverzeichnis#Technik-und-Entwicklung" target="_blank">Technik und Entwicklung</a>
 * <a href="https://discourse.suttacentral.net/tags/sc-voice" target="_blank">Feedback</a>
+
+### Dank
+[Bitte hier klicken](https://github.com/sc-voice/sc-voice/wiki/Dank)
