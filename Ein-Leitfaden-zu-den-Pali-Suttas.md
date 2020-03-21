@@ -1,16 +1,16 @@
 Bhikkhu Sujato, 2019
-## 1. [Über die Leitfäden](https://suttacentral.net/general-guide-sujato#item1)
-## 1. [Eine zugängliche Übersetzung](https://suttacentral.net/general-guide-sujato#item2)
-## 1. [Planen Sie Ihre Reise oder spazieren Sie durch den Garten](https://suttacentral.net/general-guide-sujato#item3)
-## 1. [Nachschlagen von Quellenangaben](https://suttacentral.net/general-guide-sujato#item4)
-## 1. [Strukturelemente](https://suttacentral.net/general-guide-sujato#item5)
-## 1. [In den Tagen des Buddha: Eine Zeit des Umbruchs](https://suttacentral.net/general-guide-sujato#item6)
-## 1. [Wirtschaft und Politik](https://suttacentral.net/general-guide-sujato#item7)
-## 1. [Gesellschaftliches Leben](https://suttacentral.net/general-guide-sujato#item8)
-## 1. [Die zahlreichen spirituellen Pfade des alten Indien](https://suttacentral.net/general-guide-sujato#item9)
-## 1. [Kosmologie](https://suttacentral.net/general-guide-sujato#item10)
-## 1. [Über die Pali-Kommentare](https://suttacentral.net/general-guide-sujato#item11)
-## 1. [Eine kurze und unvollständige Textgeschichte](https://suttacentral.net/general-guide-sujato#item12)
+## 1. [Über die Leitfäden](https://github.com/sc-voice/sc-voice/wiki/Ein-Leitfaden-zu-den-Pali-Suttas#item1)
+## 2. [Eine zugängliche Übersetzung](https://github.com/sc-voice/sc-voice/wiki/Ein-Leitfaden-zu-den-Pali-Suttas#item2)
+## 3. [Planen Sie Ihre Reise oder spazieren Sie durch den Garten](https://github.com/sc-voice/sc-voice/wiki/Ein-Leitfaden-zu-den-Pali-Suttas#item3)
+## 4. [Nachschlagen von Quellenangaben](https://github.com/sc-voice/sc-voice/wiki/Ein-Leitfaden-zu-den-Pali-Suttas#item4)
+## 5. [Strukturelemente](https://github.com/sc-voice/sc-voice/wiki/Ein-Leitfaden-zu-den-Pali-Suttas#item5)
+## 6. [In den Tagen des Buddha: Eine Zeit des Umbruchs](https://github.com/sc-voice/sc-voice/wiki/Ein-Leitfaden-zu-den-Pali-Suttas#item6)
+## 7. [Wirtschaft und Politik](https://github.com/sc-voice/sc-voice/wiki/Ein-Leitfaden-zu-den-Pali-Suttas#item7)
+## 8. [Gesellschaftliches Leben](https://github.com/sc-voice/sc-voice/wiki/Ein-Leitfaden-zu-den-Pali-Suttas#item8)
+## 9. [Die zahlreichen spirituellen Pfade des alten Indien](https://github.com/sc-voice/sc-voice/wiki/Ein-Leitfaden-zu-den-Pali-Suttas#item9)
+## 10. [Kosmologie](https://github.com/sc-voice/sc-voice/wiki/Ein-Leitfaden-zu-den-Pali-Suttas#item10)
+## 11. [Über die Pali-Kommentare](https://github.com/sc-voice/sc-voice/wiki/Ein-Leitfaden-zu-den-Pali-Suttas#item11)
+## 12. [Eine kurze und unvollständige Textgeschichte](https://github.com/sc-voice/sc-voice/wiki/Ein-Leitfaden-zu-den-Pali-Suttas#item12)
 
 Die Suttas des Palikanon (Tipiṭaka), besonders die vier Haupt-*Nikāyas*, sind eine unerlässliche Lektüre für jeden, der den Buddha und seine Lehre verstehen möchte. Sie wurden von der Theravāda-Tradition des Buddhismus als das Wort des Buddha bewahrt und in der Palisprache weitergegeben.
 
