@@ -319,17 +319,17 @@ Die frühen Texte versuchen nicht, diese Bereiche in ausführlicher Weise system
 
 Hier ist ein allgemeiner Überblick über die wichtigsten Bereiche, die man in den Suttas findet. Es ist entscheidend, sich daran zu erinnern, dass aus buddhistischer Sicht all diese Bereiche, selbst die höchsten, unbeständig sind und keine wahre Freiheit begründen. Es sind keine getrennten metaphysischen Ebenen, sondern bloße Stationen, an denen das Bewusstsein auf seiner langen Reise einige Zeit zubringen kann.
 
-**Brahmāwelten**
-   Die höchsten himmlischen Welten, die Zuständen der Versenkungsmeditation (*Jhāna*) entsprechen und nur von denen erreicht werden, die *Jhāna* üben. Zu den Brahmāwelten gehören der Bereich der leuchtenden Form (*Rūpaloka*) und die formlosen Bereiche (*Arūpaloka*). Ersterer wird durch die vier Hauptvertiefungen erreicht. Das Wort „Form“ bezieht sich in diesem Zusammenhang auf das verfeinerte strahlende Echo oder den Abglanz des ursprünglichen Meditationsgegenstandes, von dem aus diese Zustände sich entwickeln. Die formlosen Zustände liegen jenseits davon und werden erreicht, wenn selbst dieses subtile Leuchten verschwindet.
+#### Brahmāwelten
+Die höchsten himmlischen Welten, die Zuständen der Versenkungsmeditation (*Jhāna*) entsprechen und nur von denen erreicht werden, die *Jhāna* üben. Zu den Brahmāwelten gehören der Bereich der leuchtenden Form (*Rūpaloka*) und die formlosen Bereiche (*Arūpaloka*). Ersterer wird durch die vier Hauptvertiefungen erreicht. Das Wort „Form“ bezieht sich in diesem Zusammenhang auf das verfeinerte strahlende Echo oder den Abglanz des ursprünglichen Meditationsgegenstandes, von dem aus diese Zustände sich entwickeln. Die formlosen Zustände liegen jenseits davon und werden erreicht, wenn selbst dieses subtile Leuchten verschwindet.
 
-**Himmlische Welten mit sinnlichen Freuden**
-   Daraus werden viele erwähnt, am häufigsten der Bereich der Dreiunddreißig, der von Sakka regiert wird. Von vielen Wesen aus den indischen animistischen Glaubensformen heißt es, sie lebten auf den unteren Ebenen dieser Bereiche.
+#### Himmlische Welten mit sinnlichen Freuden
+ Daraus werden viele erwähnt, am häufigsten der Bereich der Dreiunddreißig, der von Sakka regiert wird. Von vielen Wesen aus den indischen animistischen Glaubensformen heißt es, sie lebten auf den unteren Ebenen dieser Bereiche.
 
-**Menschenwelt**
-   Der wichtigste Bereich, in dem Buddhas erscheinen und der geistliche Weg gelehrt wird.
+#### Menschenwelt
+ Der wichtigste Bereich, in dem Buddhas erscheinen und der geistliche Weg gelehrt wird.
 
-**Niedere Bereiche**
-   Dazu gehören das Tierreich, das Geisterreich und die Höllen. Der Bereich der *Asuras* – Titanen oder Dämonen – wird von den späteren Kosmologien gewöhnlich hier eingeordnet, aber die frühen Texte behandeln ihn als einen Himmel.
+#### Niedere Bereiche
+Dazu gehören das Tierreich, das Geisterreich und die Höllen. Der Bereich der *Asuras* – Titanen oder Dämonen – wird von den späteren Kosmologien gewöhnlich hier eingeordnet, aber die frühen Texte behandeln ihn als einen Himmel.
 
 Der Buddha lehrte, dass Gutes tun und Schlechtes vermeiden der Weg zu einer Wiedergeburt in einem der glücklichen Bereiche sei; dazu gehören die Menschenwelt und alle höheren Bereiche. Doch der Lauf des Umherwanderns ist unvorhersagbar, daher gewährt kein himmlischer Bereich eine sichere Zuflucht.
 
