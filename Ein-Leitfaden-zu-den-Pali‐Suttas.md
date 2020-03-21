@@ -76,7 +76,7 @@ Im Unterschied dazu berichtet der Vinaya Piṭaka über das Leben der klösterli
 
 <div id="Über diese Leitfäden">
 	<h2>
-		<a href="#TOC">Über diese Leitfäden</a>
+		Über diese Leitfäden
 	</h2>
 </div>
 Ich habe diese Leitfäden erarbeitet, um Studierende dabei zu unterstützen, ein tieferes Verständnis der *Nikāyas* zu entwickeln. Sie begleiten meine Übersetzungen der vier *Nikāyas*, wie man sie auf SuttaCentral findet. Dieser allgemeine Leitfaden ist dazu gedacht, als erster gelesen zu werden, da er eine Vielzahl von Themen behandelt, die allen *Nikāyas* gemeinsam sind. Die vier *Nikāyas* stellen  ein äußerst einheitliches Textkorpus dar und teilen die meisten bedeutsamen Lehrpassagen miteinander. Die allgemeinen Informationen, die hier vorgestellt werden, werden in einzelnen Aufsätzen zu jedem der vier *Nikāyas* weiter ausgeführt. Diese beleuchten die Verlagerung des Schwerpunkts und der Orientierung von einer Sammlung zur anderen. Man kann sie in beliebiger Reihenfolge lesen. Während die Leitfäden zu den einzelnen *Nikāyas* naturgemäß die Texte dieses *Nikāya* im Blick haben, ist das keine starre Regel, und es kommt vor, dass auch auf andere Passagen Bezug genommen wird.
