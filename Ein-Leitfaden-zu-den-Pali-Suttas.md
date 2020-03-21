@@ -351,7 +351,7 @@ Die Wiedergeburt ist weit davon entfernt, als Trost für naive Anhänger zu gelt
 In der Kernlehre von den vier edlen Wahrheiten wird der Ursprung allen Leidens zum Verlangen zurückverfolgt, das mit Wiedergeburt verbunden ist (*yāyaṁ taṇhā ponobbhavikā*). Das Üben des edlen achtfachen Pfades ist das Einzige, das es ermöglicht, dieses Verlangen auszuräumen und frei von Leiden zu sein. Das ist es, was der Buddha „Erlöschen“ oder „Löschen“ nannte (Pali: *Nibbāna*; Sanskrit *Nirvāṇa*).
 
 ## Über die Pali-Kommentare
-Die kanonischen Palitexte sind von einem umfangreichen und detailgenauen Satz von Kommentaren (*Aṭṭhakathā*) und Subkommentaren (*Ṭīkā*) begleitet. Diese Texte sind für die meisten Menschen noch rätselhafter als der Kanon selbst, daher will ich ein paar Worte dazu sagen.
+Die kanonischen Palitexte sind von einem umfangreichen und detailgenauen Satz von Kommentaren (*Aṭṭhakathā*) und Subkommentaren (*Ṭīkā*) begleitet. Diese Texte sind für die meisten Menschen noch mysteriöser als der Kanon selbst, daher will ich ein paar Worte dazu sagen.
 
 Die wichtigsten Kommentare wurden im 5. Jahrhundert von dem Mönch Buddhaghosa im Kloster Mahāvihāra in Anuradhapura, damals Hauptstadt von Sri Lanka, zusammengestellt. Buddhaghosa erbte eine Reihe älterer Kommentare in der alten singhalesischen Sprache, die heute verloren sind. Diese waren über die Jahrhunderte in Sri Lanka zusammengestellt worden, großenteils etwa zwischen 200 v. Chr. und 200 n. Chr.; das heißt, der Hauptinhalt der Kommentare war einige Jahrhunderte vor Buddhaghosa bereits geschlossen.
 
