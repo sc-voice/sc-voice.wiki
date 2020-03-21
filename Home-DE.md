@@ -9,7 +9,6 @@ SuttaCentral Voice ermöglicht es, die Worte des Buddha über ein Lesegerät zu 
 <details>
 <summary>Mehr über SuttaCentral</summary>
 
-#### Allgemeines
 * <a href="https://github.com/sc-voice/sc-voice/wiki/%C3%9Cber-SuttaCentral">Über SuttaCentral</a>
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Einf%C3%BChrung-zu-SuttaCentral" target="_blank">Einführung zu SuttaCentral</a> 
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Methodik-und-Quellen" target="_blank">SuttaCentrals Methodik</a>
@@ -20,9 +19,6 @@ SuttaCentral Voice ermöglicht es, die Worte des Buddha über ein Lesegerät zu 
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Lizenzen">Lizenzen</a>
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Zum-Herunterladen">Zum Herunterladen</a>
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Spenden-an-SuttaCentral">Spenden</a>
-
-#### Sutta-Leitfäden
-* [Ein Leitfaden zu den Pali-Suttas](https://github.com/sc-voice/sc-voice/wiki/Ein-Leitfaden-zu-den-Pali%E2%80%90Suttas)
 
 </details>
 
@@ -43,7 +39,7 @@ Auf SuttaCentral finden Sie allgemeine Einführungen zu den beiden Abschnitten d
 
 Ebenso gibt es auf SuttaCentral umfangreiche Leitfäden zu den Palisammlungen, die zahlreiche Einzelheiten und Feinheiten ausführlich behandeln:
 
-* <a href="https://suttacentral.net/general-guide-sujato" target="_blank">A Reader’s Guide to the Pali Suttas</a>
+* * [Ein Leitfaden zu den Pali-Suttas](https://github.com/sc-voice/sc-voice/wiki/Ein-Leitfaden-zu-den-Pali%E2%80%90Suttas)
 * <a href="https://suttacentral.net/dn-guide-sujato" target="_blank">The Long Discourses: Dhamma as literature and compilation</a>
 * <a href="https://suttacentral.net/mn-guide-sujato" target="_blank">The Middle Discourses: conversations on matters of deep truth</a>
 * <a href="https://suttacentral.net/sn-guide-sujato" target="_blank">The Linked Discourses: the blueprint for Buddhist philosophy</a>
