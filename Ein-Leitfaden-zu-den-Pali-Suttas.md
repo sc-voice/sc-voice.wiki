@@ -189,7 +189,7 @@ Nicht nur der Buddha war auf dieses Gebiet beschränkt. Es scheint, dass auch de
 ## 7. Wirtschaft und Politik
 Obwohl Städte und Stadtleben in den Texten eine wichtige Rolle spielen, hatten Städte doch erst kleine Ausmaße. Die Wirtschaft war großenteils bäuerlich und Landwirtschaft hatte eine herausragende Bedeutung.
 
-Es gibt im Palikanon jedoch Aufzählungen von Berufen, die eine facettenreiche Spanne von Beschäftigungen zeigen – Buchhalter, Juweliere, Bauunternehmer, Soldaten, Ärzte, Regierungsbeamte und viele mehr.
+Es gibt im Palikanon jedoch Aufzählungen von Berufen, die eine facettenreiche Spanne von Beschäftigungen zeigen: Buchhalter, Juweliere, Bauunternehmer, Soldaten, Ärzte, Regierungsbeamte und viele mehr.
 
 Die Zunahme der Vielfalt an Beschäftigungen hing mit dem Wachstum der Städte zusammen, das wiederum mit dem Aufkommen neuer Technologien in Verbindung stand. Obwohl die archäologischen Zeugnisse dünn sind, haben sie uns Belege für zwei wichtige Neuerungen vorgelegt: Eisenschmieden und Töpferwaren, die als „schwarze polierte Keramik aus dem Norden“ bekannt sind. Diese neuen Entwicklungen bezeugen eine wachsende Fertigkeit in der industriellen Nutzung des Feuers, ein Umstand, den die Suttas in mehreren denkwürdigen Gleichnissen erwähnen.
 
