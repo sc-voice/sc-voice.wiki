@@ -74,9 +74,9 @@ Innerhalb der Palitexte sind es die vier *Nikāyas*, die die größte Aufmerksam
 
 Im Unterschied dazu berichtet der Vinaya Piṭaka über das Leben der klösterlichen Gemeinschaften und verrät darüber hinaus Vieles über die historischen und sozialen Hintergründe, enthält aber nur wenige Passagen mit Lehrinhalten. Der Abhidhamma Piṭaka besteht aus systematischen Abhandlungen, die in den Jahrhunderten nach dem Ableben des Buddha zusammengestellt wurden. Und die Bücher des Khuddaka Nikāya sind sehr gemischt. Es gibt sechs recht kurze Bücher, die die vier *Nikāyas* ergänzen und meist Versform aufweisen: [Dhammapada](https://suttacentral.net/dhp), [Udāna](https://suttacentral.net/ud), [Itivuttaka](https://suttacentral.net/iti), [Sutta Nipāta](https://suttacentral.net/snp), [Theragāthā](https://suttacentral.net/thag) und [Therīgāthā](https://suttacentral.net/thig). Die meisten der übrigen Bücher des Khuddaka sind hingegen später und stellen eine Phase des Buddhismus dar, die ein paar Jahrhunderte nach dem Buddha liegt.
 
-<div id="Über diese Leitfäden">
+<div id="1. Über diese Leitfäden">
 	<h2>
-		<a href="#TOC">1. Über diese Leitfäden</a>
+		<a href="#TOC">Über diese Leitfäden</a>
 	</h2>
 </div>
 Ich habe diese Leitfäden erarbeitet, um Studierende dabei zu unterstützen, ein tieferes Verständnis der *Nikāyas* zu entwickeln. Sie begleiten meine Übersetzungen der vier *Nikāyas*, wie man sie auf SuttaCentral findet. Dieser allgemeine Leitfaden ist dazu gedacht, als erster gelesen zu werden, da er eine Vielzahl von Themen behandelt, die allen *Nikāyas* gemeinsam sind. Die vier *Nikāyas* stellen  ein äußerst einheitliches Textkorpus dar und teilen die meisten bedeutsamen Lehrpassagen miteinander. Die allgemeinen Informationen, die hier vorgestellt werden, werden in einzelnen Aufsätzen zu jedem der vier *Nikāyas* weiter ausgeführt. Diese beleuchten die Verlagerung des Schwerpunkts und der Orientierung von einer Sammlung zur anderen. Man kann sie in beliebiger Reihenfolge lesen. Während die Leitfäden zu den einzelnen *Nikāyas* naturgemäß die Texte dieses *Nikāya* im Blick haben, ist das keine starre Regel, und es kommt vor, dass auch auf andere Passagen Bezug genommen wird.
