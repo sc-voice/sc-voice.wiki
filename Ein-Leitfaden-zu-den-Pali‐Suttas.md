@@ -1,18 +1,45 @@
 Bhikkhu Sujato, 2019
 (Deutsch von Sabbamitta Anagarika; [Originaltext](https://suttacentral.net/general-guide-sujato))
 
-1. **Über diese Leitfäden**
-1. **Eine zugängliche Übersetzung**
-1. **Planen Sie Ihre Reise oder spazieren Sie durch den Garten**
-1. **Nachschlagen von Quellenangaben**
-1. **Strukturelemente**
-1. **In den Tagen des Buddha: Eine Zeit des Umbruchs**
-1. **Wirtschaft und Politik**
-1. **Gesellschaftliches Leben**
-1. **Die zahlreichen spirituellen Pfade des alten Indien**
-1. **Kosmologie**
-1. **Über die Pali-Kommentare**
-1. **Eine kurze und unvollständige Textgeschichte**
+<div id="TOC">
+	<ul>
+		<li>
+			<a href="## Über diese Leitfäden">1. Über diese Leitfäden</a>>
+		</li>
+		<li>
+			<a href="## Eine barrierefreie Übersetzung">2. Eine barrierefreie Übersetzung</a>
+		</li>
+		<li>
+			<a href="## Planen Sie Ihre Reise oder spazieren Sie durch den Garten">3. Planen Sie Ihre Reise oder spazieren Sie durch den Garten</a>
+		</li>
+		<li>
+			<a href="## Nachschlagen von Quellenangaben">4. Nachschlagen von Quellenangaben</a>
+		</li>
+		<li>
+			<a href="## Strukturelemente">5. Strukturelemente</a>
+		</li>
+		<li>
+			<a href="## In den Tagen des Buddha: Eine Zeit des Umbruchs">6. In den Tagen des Buddha: Eine Zeit des Umbruchs</a>
+		</li>
+		<li>
+			<a href="## Wirtschaft und Politik">7. Wirtschaft und Politik</a>
+		</li>
+		<li>
+			<a href="## Gesellschaftliches Leben">8. Gesellschaftliches Leben</a>
+		</li>
+		<li>
+			<a href="## Die zahlreichen spirituellen Pfade des alten Indien">9. Die zahlreichen spirituellen Pfade des alten Indien</a>
+		</li>
+		<li>
+			<a href="## Kosmologie">10. Kosmologie</a>
+		</li>
+		<li>
+			<a href="## Über die Pali-Kommentare">11. Über die Pali-Kommentare</a>
+		</li>
+		<li>
+			<a href="## Eine kurze und unvollständige Textgeschichte">12. Eine kurze und unvollständige Textgeschichte</a>
+		</li>
+	</ul>
 
 Die Suttas des Palikanon (Tipiṭaka), besonders die vier Haupt-*Nikāyas*, sind eine unerlässliche Lektüre für jeden, der den Buddha und seine Lehre verstehen möchte. Sie wurden von der Theravāda-Tradition des Buddhismus als das Wort des Buddha bewahrt und in der Palisprache weitergegeben.
 
