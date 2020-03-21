@@ -9,6 +9,7 @@ SuttaCentral Voice ermöglicht es, die Worte des Buddha über ein Lesegerät zu 
 <details>
 <summary>Mehr über SuttaCentral</summary>
 
+#### Allgemeines
 * <a href="https://github.com/sc-voice/sc-voice/wiki/%C3%9Cber-SuttaCentral">Über SuttaCentral</a>
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Einf%C3%BChrung-zu-SuttaCentral" target="_blank">Einführung zu SuttaCentral</a> 
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Methodik-und-Quellen" target="_blank">SuttaCentrals Methodik</a>
@@ -19,6 +20,9 @@ SuttaCentral Voice ermöglicht es, die Worte des Buddha über ein Lesegerät zu 
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Lizenzen">Lizenzen</a>
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Zum-Herunterladen">Zum Herunterladen</a>
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Spenden-an-SuttaCentral">Spenden</a>
+
+#### Sutta-Leitfäden
+* [Ein Leitfaden zu den Pali-Suttas](https://github.com/sc-voice/sc-voice/wiki/Ein-Leitfaden-zu-den-Pali-Suttas)
 
 </details>
 
