@@ -272,7 +272,7 @@ Animistische Vorstellungen waren von örtlichen Legenden und Ritualen abgeleitet
 Überall in den buddhistischen Texten hören wir von *Yakkhas* (Geistern), *Nāgas* (Drachen), *Gandhabbas* (Elfen), *Garudas* (Phönixen) und vielen mehr. Die buddhistische Haltung solchen Wesen gegenüber wird am besten als „gut nachbarschaftlich“ beschrieben. Weder sie noch irgendwelche höheren Wesen werden verehrt, und man sucht bei ihnen nicht die Erlösung. Sie werden vielmehr mit Respekt und Würde behandelt, denn wer weiß? Wenn es sie wirklich gibt, ist es gut, sie auf deiner Seite zu haben.
 
 ### Brahmanismus
-Die Kaste, die sich selbst „Brahmanen“ nannte, hatte ein altes Korpus heiliger Weisheitslehren geerbt, das als die Veden bekannt ist. Es bestand aus mündlich überlieferten Textreihen, deren wichtigster Text der Ṛg Veda war. In den frühen buddhistischen Texten gibt es drei Veden: Ṛg, Sāma und Yajur; der Atharva wird erwähnt, wurde aber noch nicht als Veda betrachtet.
+Die Kaste, die sich selbst „Brahmanen“ nannte, hatte ein altes Korpus heiliger Weisheitslehren übernommen, das als die Veden bekannt ist. Es bestand aus mündlich überlieferten Textreihen, deren wichtigster Text der Ṛg Veda war. In den frühen buddhistischen Texten gibt es drei Veden: Ṛg, Sāma und Yajur; der Atharva wird erwähnt, wurde aber noch nicht als Veda betrachtet.
 
 Der Ṛg Veda wuchs aus dem kulturell-religiösen Umfeld der alten indoeuropäischen Völker. Er teilt ein gemeinsames Erbe mit den avestischen Texten des iranischen Zoroastrismus und, entfernter, mit den Mythologien Europas.
 
@@ -353,7 +353,7 @@ In der Kernlehre von den vier edlen Wahrheiten wird der Ursprung allen Leidens z
 ## Über die Pali-Kommentare
 Die kanonischen Palitexte sind von einem umfangreichen und detailgenauen Satz von Kommentaren (*Aṭṭhakathā*) und Subkommentaren (*Ṭīkā*) begleitet. Diese Texte sind für die meisten Menschen noch mysteriöser als der Kanon selbst, daher will ich ein paar Worte dazu sagen.
 
-Die wichtigsten Kommentare wurden im 5. Jahrhundert von dem Mönch Buddhaghosa im Kloster Mahāvihāra in Anuradhapura, damals Hauptstadt von Sri Lanka, zusammengestellt. Buddhaghosa erbte eine Reihe älterer Kommentare in der alten singhalesischen Sprache, die heute verloren sind. Diese waren über die Jahrhunderte in Sri Lanka zusammengestellt worden, großenteils etwa zwischen 200 v. Chr. und 200 n. Chr.; das heißt, der Hauptinhalt der Kommentare war einige Jahrhunderte vor Buddhaghosa bereits geschlossen.
+Die wichtigsten Kommentare wurden im 5. Jahrhundert von dem Mönch Buddhaghosa im Kloster Mahāvihāra in Anuradhapura, damals Hauptstadt von Sri Lanka, zusammengestellt. Buddhaghosa übernahm eine Reihe älterer Kommentare in der alten singhalesischen Sprache, die heute verloren sind. Diese waren über die Jahrhunderte in Sri Lanka zusammengestellt worden, großenteils etwa zwischen 200 v. Chr. und 200 n. Chr.; das heißt, der Hauptinhalt der Kommentare war einige Jahrhunderte vor Buddhaghosa bereits geschlossen.
 
 Alles war etwas ungeordnet, der Text war auf Pali und die Kommentare auf Singhalesisch und es gab eine Vielzahl verschiedener kommentarischer Texte. Buddhaghosa wollte die Situation vereinfachen, indem er all die alten Kommentare zu einem einzigen System zusammenfasste und sie ins Pali übersetzte.
 
