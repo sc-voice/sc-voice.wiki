@@ -22,7 +22,7 @@ SuttaCentral Voice ermöglicht es, die Worte des Buddha über ein Lesegerät zu 
 * <a href="https://github.com/sc-voice/sc-voice/wiki/Spenden-an-SuttaCentral">Spenden</a>
 
 #### Sutta-Leitfäden
-* [Ein Leitfaden zu den Pali-Suttas](https://github.com/sc-voice/sc-voice/wiki/Ein-Leitfaden-zu-den-Pali-Suttas)
+* [Ein Leitfaden zu den Pali-Suttas](https://github.com/sc-voice/sc-voice/wiki/Ein-Leitfaden-zu-den-Pali%E2%80%90Suttas)
 
 </details>
 
