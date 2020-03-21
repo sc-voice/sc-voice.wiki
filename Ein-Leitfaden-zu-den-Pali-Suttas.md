@@ -1,5 +1,5 @@
 Bhikkhu Sujato, 2019
-(Deutsch von Sabbamitta Anagarika; [Originaltext](https://suttacentral.net/general-guide-sujato)
+(Deutsch von Sabbamitta Anagarika; [Originaltext](https://suttacentral.net/general-guide-sujato))
 
 Die Suttas des Palikanon (Tipiṭaka), besonders die vier Haupt-*Nikāyas*, sind eine unerlässliche Lektüre für jeden, der den Buddha und seine Lehre verstehen möchte. Sie wurden von der Theravāda-Tradition des Buddhismus als das Wort des Buddha bewahrt und in der Palisprache weitergegeben.
 
