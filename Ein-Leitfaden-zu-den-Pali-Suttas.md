@@ -1,6 +1,19 @@
 Bhikkhu Sujato, 2019
 (Deutsch von Sabbamitta Anagarika; [Originaltext](https://suttacentral.net/general-guide-sujato))
 
+## 1. Über die Leitfäden
+## 2. Eine zugängliche Übersetzung
+## 3. Planen Sie Ihre Reise oder spazieren Sie durch den Garten
+## 4. Nachschlagen von Quellenangaben
+## 5. Strukturelemente
+## 6. In den Tagen des Buddha: Eine Zeit des Umbruchs
+## 7. Wirtschaft und Politik
+## 8. Gesellschaftliches Leben
+## 9. Die zahlreichen spirituellen Pfade des alten Indien
+## 10. Kosmologie
+## 11. Über die Pali-Kommentare
+## 12. Eine kurze und unvollständige Textgeschichte
+
 Die Suttas des Palikanon (Tipiṭaka), besonders die vier Haupt-*Nikāyas*, sind eine unerlässliche Lektüre für jeden, der den Buddha und seine Lehre verstehen möchte. Sie wurden von der Theravāda-Tradition des Buddhismus als das Wort des Buddha bewahrt und in der Palisprache weitergegeben.
 
 Diese Texte wurden ursprünglich mündlich überliefert, von Generationen von Mönchen und Nonnen, die sie auswendig lernten und gemeinsam rezitierten. Um 30 v. Chr. wurden sie im Āluvihāra in Sri Lanka aufgeschrieben und in der Folge als Palmblattmanuskripte weitergegeben.
@@ -33,7 +46,7 @@ Innerhalb der Palitexte sind es die vier *Nikāyas*, die die größte Aufmerksam
 
 Im Unterschied dazu berichtet der Vinaya Piṭaka über das Leben der klösterlichen Gemeinschaften und verrät darüber hinaus Vieles über die historischen und sozialen Hintergründe, enthält aber nur wenige Passagen mit Lehrinhalten. Der Abhidhamma Piṭaka besteht aus systematischen Abhandlungen, die in den Jahrhunderten nach dem Ableben des Buddha zusammengestellt wurden. Und die Bücher des Khuddaka Nikāya sind sehr gemischt. Es gibt sechs recht kurze Bücher, die die vier *Nikāyas* ergänzen und meist Versform aufweisen: [Dhammapada](https://suttacentral.net/dhp), [Udāna](https://suttacentral.net/ud), [Itivuttaka](https://suttacentral.net/iti), [Sutta Nipāta](https://suttacentral.net/snp), [Theragāthā](https://suttacentral.net/thag) und [Therīgāthā](https://suttacentral.net/thig). Die meisten der übrigen Bücher des Khuddaka sind hingegen später und stellen eine Phase des Buddhismus dar, die ein paar Jahrhunderte nach dem Buddha liegt.
 
-## 1. Über diese Leitfäden
+## Über diese Leitfäden
 Ich habe diese Leitfäden erarbeitet, um Studierende dabei zu unterstützen, ein tieferes Verständnis der *Nikāyas* zu entwickeln. Sie begleiten meine Übersetzungen der vier *Nikāyas*, wie man sie auf SuttaCentral findet. Dieser allgemeine Leitfaden ist dazu gedacht, als erster gelesen zu werden, da er eine Vielzahl von Themen behandelt, die allen *Nikāyas* gemeinsam sind. Die vier *Nikāyas* stellen  ein äußerst einheitliches Textkorpus dar und teilen die meisten bedeutsamen Lehrpassagen miteinander. Die allgemeinen Informationen, die hier vorgestellt werden, werden in einzelnen Aufsätzen zu jedem der vier *Nikāyas* weiter ausgeführt. Diese beleuchten die Verlagerung des Schwerpunkts und der Orientierung von einer Sammlung zur anderen. Man kann sie in beliebiger Reihenfolge lesen. Während die Leitfäden zu den einzelnen *Nikāyas* naturgemäß die Texte dieses *Nikāya* im Blick haben, ist das keine starre Regel, und es kommt vor, dass auch auf andere Passagen Bezug genommen wird.
 
 Zusammenfassungen der wichtigsten Lehrthemen findet man überwiegend in den *Nikāya*-Leitfäden, besonders in dem zum Saṁyutta Nikāya, und nicht hier. Allerdings würde ich zu einem gewissen Maß an Vorsicht raten, was Zusammenfassungen betrifft, einschließlich meiner eigenen. Die wahre Freude, die in den Suttas liegt, besteht darin, dass die Lehren nicht vorverdaut sind; sie besteht in diesem frischen Moment, wenn der Buddha einem leidenden Menschen begegnet und ihm hilft – nicht indem er ihm einen ausgearbeiteten Entwurf vorlegt, sondern indem er sich dieses besonderen Menschen annimmt. Zusammenfassungen und Übersichten werden am besten als Ausgangspunkte für eine Entdeckungsreise betrachtet, nicht als endgültige Abhandlungen.
@@ -42,7 +55,7 @@ Seitenblicke auf die verschiedenen chinesischen und anderen Parallelen vermeide 
 
 In Sutta-Studienkreisen werden die Namen der Sammlungen häufig als „Dīgha“, „Majjhima“ usw. abgekürzt, so wie auch das Wort „Sutta“ bei den Überschriften oft weggelassen wird. Streng genommen wäre es am besten, Palititel zu benutzen, wenn man sich auf den Originaltext bezieht, und die übersetzte Überschrift, wenn es um eine Übersetzung geht; aber diese Unterscheidung wird häufig vernachlässigt.
 
-## 2. Eine barrierefreie Übersetzung
+## Eine barrierefreie Übersetzung
 2015 entschied ich mich, frei zugängliche Übersetzungen der wichtigsten Pali-Lehrreden anzufertigen, damit alle diese Lehren in einer klaren, einheitlichen und akkuraten Fassung frei erhältlich sind. Mein Ziel war es, die vier Haupt-*Nikāyas* zu übersetzen, und zusätzlich die sechs frühen Bücher des Khuddaka Nikāya: Theragāthā, Therīgāthā, Udāna, Itivuttaka, Dhammapada und Suttanipāta. Ich tat das, damit diese erstaunlichen Zeugnisse alter spiritueller Einsichten die größere Leserschaft erfreuen können, die sie mehr als verdienen.
 
 Als ich über den Stil meiner Übersetzung  nachdachte, betrachtete ich das gängige Erzählelement, das die Prosa-Suttas einleitet: Jemand „nähert sich“ dem Buddha, um eine Frage zu stellen oder eine Unterweisung zu hören. Es ist eine der Passagen, die so verbreitet sind, dass wir sie gewöhnlich übergehen. Dabei ist es keine Kleinigkeit, sich einem geistlichen Lehrer „zu nähern“. Es erfordert Zeit, Mühe, Neugier und Mut; viele dieser Menschen werden mehr als nur ein wenig nervös gewesen sein.
@@ -65,7 +78,7 @@ Ich denke immer noch, dass ich von meinem Ziel weit entfernt bin. Niemand sieht 
 
 In meiner Herangehensweise wurde ich besonders von meinen Mitmönchen Ajahn Brahm und Ajahn Brahmali beeinflusst. Von Ajahn Brahm habe ich den Wert eines einfachen Englisch schätzen gelernt; und den Wert der Freundlichkeit, die darin liegt, so zu reden, dass die Menschen es tatsächlich verstehen. Und mit Ajahn Brahmali, der zur gleichen Zeit an Übersetzungen des Vinaya gearbeitet hat, hatte ich viele erhellende Diskussionen über die Bedeutung verschiedener Worte und Wendungen. Eine Bemerkung, die er machte, blieb bei mir haften: Eine Übersetzung sollte *etwas* bedeuten. Selbst wenn wir nicht sicher sind, was der Text sagen will, können wir sicher sein, dass er eine Bedeutung hatte; daher ist eine Übersetzung rein aufgrund von Übereinstimmungen im Lexikon so gut, wie wenn man es gar nicht übersetzt. Sag, was du denkst, was der Text bedeutet; und wenn du dich irrst, korrigiere es.
 
-## 3. Planen Sie Ihre Reise oder spazieren Sie durch den Garten
+## Planen Sie Ihre Reise oder spazieren Sie durch den Garten
 Die Lehre des Buddha ist stufenweise aufgebaut und führt von einfachen Prinzipien zu tiefen Erkenntnissen. Dieses Muster findet sich auf die eine oder andere Art in fast allen Lehrreden. Es trifft aber *nicht* auf die Lehrredensammlungen zu. Von einer Sammlung zur nächsten oder von einer Lehrrede zur nächsten findet man keine Abstufung im Schwierigkeitsgrad, keinen Aufbau von Vorkenntnissen bei den Studierenden.
 
 Im Gegenteil: Der Dīgha Nikāya beginnt mit dem Brahmajala-Sutta und der Majjhima Nikāya mit dem Mūlapariyāya-Sutta, die beide zu den tiefgründigsten und schwierigsten Lehrreden im gesamten Kanon gehören. Wer hier sorglos hineinspringt, findet sich in der Tat plötzlich in sehr tiefem Wasser wieder.
@@ -76,7 +89,7 @@ Das soll aber nicht heißen, dass es falsch wäre, einfach zufällig irgendwo ei
 
 In diesen einführenden Essays werden Sie viele Hinweise auf Suttas finden. Es ist nicht notwendig, jeden einzelnen Verweis nachzuschauen, um die Aufsätze zu verstehen. Aber wenn Sie es tun, bekommen Sie bereits einen guten Überblick über viele wichtige Texte und lernen, wie Sie die Stelle finden, die Sie suchen. Ich empfehle, zuerst jeden Aufsatz für sich zu lesen und bei einem zweiten Mal dann der Reihe nach die Suttaverweise nachzuschlagen und zu lesen.
 
-## 4. Nachschlagen von Quellenangaben
+## Nachschlagen von Quellenangaben
 Wenn Sie sich eingehender mit den Suttas beschäftigen, werden Sie feststellen, dass die Referenzen für Texte und Passagen manchmal auf verwirrende Art angegeben werden. Auf SuttaCentral verwenden wir eine einfache und weitverbreitete Form der semantischen Quellenangabe. Mit „semantischen“ Quellenangaben ist gemeint, dass die Kennziffern auf sinnvollen Einteilungen beruhen, die in den Texten selbst liegen.
 
 Für die vier *Nikāyas* heißt das:
@@ -101,7 +114,7 @@ Es ist möglich, dass Sie verschiedenen anderen Bezugssystemen begegnen. In der 
 
 Traditionell wurden – und werden oft immer noch ­– Texte mit der langen Variante angegeben: nach *Nikāya*, dann *Saṁyutta* oder *Nipāta* und/oder *Paṇṇasaka* (falls zutreffend), dann *Vagga* und *Sutta*. Dieses System ist hilfreich, wenn man mit Manuskripten arbeitet, da man damit seine Suche Schritt für Schritt durch das Manuskript hindurch einengen kann, um das Gesuchte zu finden. Im Netz, und selbst in Büchern, ist das jedoch überflüssig. Nichtsdestotrotz können Sie in unserem Seitenstreifen entlang der traditionellen Struktur navigieren, wenn Sie möchten.
 
-## 5. Strukturelemente
+## Strukturelemente
 Als Studierende buddhistischer Texte sind wir am Inhalt interessiert. Wir wollen erfahren, was der Buddha und seine Schüler zu sagen hatten und wie sie lebten. Durch die Art, wie die Texte zusammengestellt sind, stellen wir jedoch rasch fest, dass es nicht einfach ist, zu erkennen, wie verschiedene Texte miteinander in Beziehung stehen. Es lohnt sich, auch wenn es vielleicht trocken erscheint, sich ein wenig Zeit zu nehmen, um die *Struktur* der Texte zu betrachten.
 
 Frühe buddhistische Texte wurden nicht zum Lesen angeordnet, sondern für das mündliche Rezitieren und Auswendiglernen. Das vorrangige Anliegen bestand darin, die Texte in Blöcke zu unterteilen, die gelernt und gemeinsam aufgesagt werden konnten. Da die Texte im Gedächtnis bewahrt wurden, waren sie im Wesentlichen direkt abrufbar: Eine erfahrene Studierende konnte augenblicklich eine Passage von jeder beliebigen Stelle in den Texten erinnern, ohne dass sie die Seiten durchblättern oder in einem Verzeichnis nachsehen musste. So hatte das früheste Organisationssystem eine gewisse Ähnlichkeit damit, wie wir heute durch eine Suchmaschine an eine Information kommen.
@@ -175,7 +188,7 @@ In allen anderen buddhistischen Schulen gibt es Sammlungen, die den vier *Nikāy
 
 Der fünfte Pali-*Nikāya*, der Khuddaka Nikāya, ist flexibler und weist größere Unterschiede zwischen den Traditionen auf. Es scheint, dass er als ein Platz zum Sammeln von Versen und kleineren Texten entstanden ist, die andernorts nicht aufgenommen waren. Die Pali-Khuddakasammlung wurde jedoch eine brauchbare Stelle, um spätere Texte einzufügen, so dass sie nun der größte aller *Nikāyas* ist. Es gibt wohl gelegentliche Hinweise auf eine vergleichbare Sammlung der nördlichen Schulen, doch heute existiert keine in dieser Art. Dennoch haben viele einzelne Texte Parallelen, insbesondere der Dhammapada, der in vielen verschiedenen Ausgaben überlebt hat.
 
-## 6. In den Tagen des Buddha: Eine Zeit des Umbruchs
+## In den Tagen des Buddha: Eine Zeit des Umbruchs
 Jede Lehrrede beginnt mit einer kurzen Feststellung, die besagt, dass der Buddha sich „einmal“ an einem bestimmten Ort aufgehalten hat. Den Bearbeitern war somit daran gelegen, den Buddha und seine Lehren in einen bestimmten historischen und kulturellen Kontext einzuordnen. Moderne Wissenschaftler konnten ein recht verlässliches Bild vom Leben und von der Zeit des Buddha rekonstruieren, indem sie sich auf frühe buddhistische Texte stützten sowie auf Informationen, die aus brahmanischen und Jaina-Schriften gewonnen werden können.
 
 Leider ist die Archäologie nur von begrenztem Wert, da es aus den Tagen des Buddha nur wenige archäologische Überbleibsel gibt. Tatsächlich gibt es insgesamt nur sehr wenige Relikte aus dem alten Indien, die vor der Zeit Ashokas liegen – etwa 150 Jahre nach dem Buddha – bis zurück zur Industalkultur viele Jahrhunderte früher. Für die Zeit, die uns interessiert, bestehen die Funde aus ein paar Töpferwaren und ähnlichen kleinen Geräten sowie ein paar Überresten von Festungsanlagen um Kosambī. Die spärliche Beweislage kommt vor allem aus zwei Gründen zustande. Der erste liegt darin, dass Bauten in dieser Zeit vorwiegend aus Holz und anderem wenig haltbarem Material errichtet wurden. Und der zweite ist, dass archäologische Arbeiten in Indien nur sehr vereinzelt und unvollständig durchgeführt wurden.
@@ -186,7 +199,7 @@ Nach seinem Erwachen wanderte der Buddha durch die Gangesebene. Das Gebiet, das 
 
 Nicht nur der Buddha war auf dieses Gebiet beschränkt. Es scheint, dass auch der Handel und andere enge kulturelle Kontakte sich normalerweise innerhalb seiner Grenzen abspielten. Gelegentliche Hinweise auf weiter entfernte Orte – Südindien oder die Griechen – sind vage und oft legendenhaft. Erst im Jahrhundert nach dem Tod des Buddha wurden die nordindischen Königreiche vereint und es eröffneten sich regelmäßige internationale Handelswege, zunächst nach Europa und ein paar Jahrhunderte später nach Südostasien und China.
 
-## 7. Wirtschaft und Politik
+## Wirtschaft und Politik
 Obwohl Städte und Stadtleben in den Texten eine wichtige Rolle spielen, hatten Städte doch erst kleine Ausmaße. Die Wirtschaft war großenteils bäuerlich und Landwirtschaft hatte eine herausragende Bedeutung.
 
 Es gibt im Palikanon jedoch Aufzählungen von Berufen, die eine facettenreiche Spanne von Beschäftigungen zeigen: Buchhalter, Juweliere, Bauunternehmer, Soldaten, Ärzte, Regierungsbeamte und viele mehr.
@@ -199,7 +212,7 @@ Diese technologischen und wirtschaftlichen Verschiebungen spiegelten sich in der
 
 Noch bedeutsamer war, dass zum Lebensende des Buddha hin Magadha ankündigte, die Republik der Vajjier erobern zu wollen. Die Geschichte bezeugt den Erfolg dieser Strategie: In den Jahrzehnten nach dem Tod des Buddha eroberte Magadha nahezu alle sechzehn Länder, errichtete seine unangefochtene Vorherrschaft in der Region und baute indienweite Handelsnetze auf. Das Königreich, das daraus hervorging, war so mächtig, dass die Truppen Alexanders des Großen sich beim bloßen Hören der Gerüchte über die militärische Macht von Magadha auflehnten.
 
-## 8. Gesellschaftliches Leben
+## Gesellschaftliches Leben
 Die wachsende Vielschichtigkeit des wirtschaftlichen und politischen Lebens zog entsprechende Veränderungen der gesellschaftlichen Rollen und Verantwortlichkeiten nach sich. Wie in jeder Gesellschaft in Zeiten des Umbruchs versuchten die Menschen in der Zeit des Buddha, ihre traditionellen Werte und Strukturen mit den neuen Gegebenheiten ins Gleichgewicht zu bringen. Es scheint, dass es den Menschen zum großen Teil einigermaßen gut ging. Dennoch gab es Armut und Hungersnot, und zusammen mit Ungerechtigkeit, Banditenwesen und wirtschaftlicher Unsicherheit stellten sie eine reale Gefahr dar. Wir hören häufig Klagen darüber, wie unberechenbar Vermögen war, sei es in der alten Form als Vieh und Land oder in neuerer Form als Geld und Karriere.
 
 Der Buddha war kein sozialer Revolutionär und hat nicht offen den Umsturz gesellschaftlicher Systeme betrieben, selbst derer nicht, die er als ungerecht ansah. Typischerweise hat er sich für eine gerechtere und fairere Anwendung bestehender Normen ausgesprochen. Anstatt zu sagen, alle Gesellschaften sollten demokratisch sein, hat er zum Beispiel von der moralischen Verpflichtung eines Königs gesprochen, sich um sein Volk zu kümmern.
@@ -226,7 +239,7 @@ Verrichteten körperliche Arbeit.
 
 Nicht jeder passte in dieses klare Schema. Wir hören von Ausgestoßenen und verschiedenen Stammesvölkern. Zusätzlich gab es Sklaven oder Leibeigene. Und schließlich waren da die Asketen (*Samaṇa*) wie der Buddha, die sich als Menschen sahen, die jegliche Vorstellung einer Kaste hinter sich gelassen hatten.
 
-## 9. Die zahlreichen spirituellen Pfade des alten Indien
+## Die zahlreichen spirituellen Pfade des alten Indien
 Die Veränderungen um die Zeit des Buddha beschränkten sich nicht auf den weltlichen Bereich. Das religiöse Leben des alten Indien war gleichermaßen dynamisch. Es wäre daher falsch, anzunehmen, dass Indien zur Zeit des Buddha in erster Linie eine hinduistische Gesellschaft war. Einige der Elemente, die den heutigen Hinduismus ausmachen, kann man erkennen, doch die indische Religion, wie spirituelle und religiöse Übung überall, war stets im Fluss und in Entwicklung begriffen.
 
 In der Zeit des Buddha, und tatsächlich bis heute, bildeten die alten vorbuddhistischen Veden die Grundlage für das religiöse Leben der Brahmanen und ihrer Anhänger. Rituale wie das *Agnihotra*, das tägliche Gießen von Ghee ins Feuer als Opfer für den Feuergott Agni, hat seinen Ursprung lange bevor die indoiranischen Völker überhaupt nach Indien kamen und wird bis heute ausgeübt.
@@ -282,7 +295,7 @@ Den Asketen gemeinsam war eine ikonoklastische Haltung, und alle lehnten das bra
 
 Ihre Lehrsysteme können schwülstig und obskur erscheinen, ihre Übungen manchmal bizarr und unsinnig; dennoch stellt die asketische Bewegung ein dauerhaftes Zeugnis für die Vielfalt, Kraft und Erneuerungsfähigkeit des religiösen Lebens im alten Indien dar.
 
-## 10. Kosmologie
+## Kosmologie
 Ein wiederkehrendes Motiv in vielen religiösen Strömungen Indiens ist ein Interesse für Kosmologie. Von einer religiösen Philosophie erwartete man, dass sie ein Bild der Welt im großen Maßstab zeichnete und den Platz der Menschheit darin aufzeigte. Wie bei allen Aspekten des religiösen Lebens waren solche Kosmologien zum Teil traditionsübergreifend, zum Teil gehörten sie zu einer bestimmten Tradition.
 
 Manche Traditionen behaupteten eine materialistische Weltordnung und wiesen die Idee der Wiedergeburt in einen anderen Daseinszustand zurück; sie versicherten, dass nur dieses Leben wirklich sei.
@@ -337,8 +350,8 @@ Die Wiedergeburt ist weit davon entfernt, als Trost für naive Anhänger zu gelt
 
 In der Kernlehre von den vier edlen Wahrheiten wird der Ursprung allen Leidens zum Verlangen zurückverfolgt, das mit Wiedergeburt verbunden ist (*yāyaṁ taṇhā ponobbhavikā*). Das Üben des edlen achtfachen Pfades ist das Einzige, das es ermöglicht, dieses Verlangen auszuräumen und frei von Leiden zu sein. Das ist es, was der Buddha „Erlöschen“ oder „Löschen“ nannte (Pali: *Nibbāna*; Sanskrit *Nirvāṇa*).
 
-## 11. Über die Pali-Kommentare
-Die kanonischen Palitexte sind von einem umfangreichen und ausführlichen Satz von Kommentaren (*Aṭṭhakathā*) und Subkommentaren (*Ṭīkā*) begleitet. Diese Texte sind für die meisten Menschen noch rätselhafter als der Kanon selbst, daher will ich ein paar Worte dazu sagen.
+## Über die Pali-Kommentare
+Die kanonischen Palitexte sind von einem umfangreichen und detailgenauen Satz von Kommentaren (*Aṭṭhakathā*) und Subkommentaren (*Ṭīkā*) begleitet. Diese Texte sind für die meisten Menschen noch rätselhafter als der Kanon selbst, daher will ich ein paar Worte dazu sagen.
 
 Die wichtigsten Kommentare wurden im 5. Jahrhundert von dem Mönch Buddhaghosa im Kloster Mahāvihāra in Anuradhapura, damals Hauptstadt von Sri Lanka, zusammengestellt. Buddhaghosa erbte eine Reihe älterer Kommentare in der alten singhalesischen Sprache, die heute verloren sind. Diese waren über die Jahrhunderte in Sri Lanka zusammengestellt worden, großenteils etwa zwischen 200 v. Chr. und 200 n. Chr.; das heißt, der Hauptinhalt der Kommentare war einige Jahrhunderte vor Buddhaghosa bereits geschlossen.
 
@@ -356,7 +369,7 @@ Das ist mir immer als ein vernünftiger Rat erschienen, und ich habe versucht, i
 
 In diesen Leitfäden lasse ich die kommentarischen Erklärungen fast völlig beiseite. An einigen Stellen weichen die Erläuterungen, die ich gebe, von denen in den Kommentaren ab. Ich bin mir dessen bewusst und habe über die meisten dieser Dinge anderswo geschrieben, aber ich möchte die Leitfäden nicht damit belasten, jede Kontroverse neu zu verhandeln. Ich widerspreche den Kommentaren nicht aus Unwissenheit oder Sturheit, sondern weil ich nach vielen Jahren des Studiums, der Betrachtung, Diskussion und Übung bei manchen Dingen zu einer anderen Ansicht gekommen bin.
 
-## 12. Eine kurze und unvollständige Textgeschichte
+## Eine kurze und unvollständige Textgeschichte
 Die Bedeutung der *Nikāyas* wurde von europäischen Wissenschaftlern schon früh erkannt. Die Einzelheiten der Ausgaben und Übersetzungen will ich in den Aufsätzen über die einzelnen *Nikāyas* besprechen und hier einige allgemeine Bemerkungen machen.
 
 Im 19. Jahrhundert wurden europäische Wissenschaftler auf die Palitradition aufmerksam und sahen darin eine verlässliche Informationsquelle über den Buddha, seine Zeit und seine Lehren. Ein englischer Verwaltungsbeamter in Sri Lanka, Thomas Rhys Davids, lernte von den Mönchen Pali, ursprünglich als Hilfe, um die Rechtspraktiken in Sri Lanka besser zu verstehen. Als er die Bedeutung dieser Texte erkannte, kehrte er nach England zurück und gründete die *Pali Text Society (PTS)*, die weitgehend von asiatischen Spendern finanziert wurde. Sie erhielten Palmblattmanuskripte, auf deren Grundlage die PTS gedruckte Ausgaben der wichtigsten Palitexte erstellte.
