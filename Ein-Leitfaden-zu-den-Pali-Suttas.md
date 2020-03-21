@@ -214,19 +214,19 @@ Indien hatte noch kein voll ausgebildetes Kastensystem entwickelt, doch es gab e
 
 **Adlige (_Khattiya_)**
    
-    Grundbesitzer (Land = *khetta*), typischerweise wohlhabend und mächtig, betätigten sich in Politik, Krieg und Produktion. Der Buddha kam aus einem adligen Stamm. Die Adligen setzten sich selbst auf die höchste Stufe in der Gesellschaft.
+Grundbesitzer (Land = *khetta*), typischerweise wohlhabend und mächtig, betätigten sich in Politik, Krieg und Produktion. Der Buddha kam aus einem adligen Stamm. Die Adligen setzten sich selbst auf die höchste Stufe in der Gesellschaft.
 
 **Brahmanen (_Brāhmaṇa_)**
    
-    Angehörige einer Priesterklasse mit Erbpriestertum. Die Brahmanen waren Hüter der „Veden“ genannten heiligen Texte und führten Rituale und Zeremonien für ihre verschiedenen Gottheiten durch. Doch zur Zeit des Buddha hatten viele Brahmanen ganz normale weltliche Berufe und ihre religiöse Rolle war untergeordnet. Sie glaubten, dass sie die Kinder Gottes (Brahmās) seien.
+Angehörige einer Priesterklasse mit Erbpriestertum. Die Brahmanen waren Hüter der „Veden“ genannten heiligen Texte und führten Rituale und Zeremonien für ihre verschiedenen Gottheiten durch. Doch zur Zeit des Buddha hatten viele Brahmanen ganz normale weltliche Berufe und ihre religiöse Rolle war untergeordnet. Sie glaubten, dass sie die Kinder Gottes (Brahmās) seien.
 
 **Kaufleute (_Vessa_):**
    
-    Betätigten sich im Handel und Geschäftsleben.
+Betätigten sich im Handel und Geschäftsleben.
 
 **Arbeiter (_Sudda_)**
    
-    Verrichteten körperliche Arbeit.
+Verrichteten körperliche Arbeit.
 
 Nicht jeder passte in dieses klare Schema. Wir hören von Ausgestoßenen und verschiedenen Stammesvölkern. Zusätzlich gab es Sklaven oder Leibeigene. Und schließlich waren da die Asketen (*Samaṇa*) wie der Buddha, die sich als Menschen sahen, die jegliche Vorstellung einer Kaste hinter sich gelassen hatten.
 
