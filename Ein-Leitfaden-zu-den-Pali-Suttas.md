@@ -1,18 +1,18 @@
 Bhikkhu Sujato, 2019
 (Deutsch von Sabbamitta Anagarika; [Originaltext](https://suttacentral.net/general-guide-sujato))
 
-**1. Über die Leitfäden**
-**1. Eine zugängliche Übersetzung**
-**1. Planen Sie Ihre Reise oder spazieren Sie durch den Garten**
-**1. Nachschlagen von Quellenangaben**
-**1. Strukturelemente**
-**1. In den Tagen des Buddha: Eine Zeit des Umbruchs**
-1. Wirtschaft und Politik
-1. Gesellschaftliches Leben
-1. Die zahlreichen spirituellen Pfade des alten Indien
-1. Kosmologie
-1. Über die Pali-Kommentare
-1. Eine kurze und unvollständige Textgeschichte
+1. **Über die Leitfäden**
+1. **Eine zugängliche Übersetzung**
+1. **Planen Sie Ihre Reise oder spazieren Sie durch den Garten**
+1. **Nachschlagen von Quellenangaben**
+1. **Strukturelemente**
+1. **In den Tagen des Buddha: Eine Zeit des Umbruchs**
+1. **Wirtschaft und Politik**
+1. **Gesellschaftliches Leben**
+1. **Die zahlreichen spirituellen Pfade des alten Indien**
+1. **Kosmologie**
+1. **Über die Pali-Kommentare**
+1. **Eine kurze und unvollständige Textgeschichte**
 
 Die Suttas des Palikanon (Tipiṭaka), besonders die vier Haupt-*Nikāyas*, sind eine unerlässliche Lektüre für jeden, der den Buddha und seine Lehre verstehen möchte. Sie wurden von der Theravāda-Tradition des Buddhismus als das Wort des Buddha bewahrt und in der Palisprache weitergegeben.
 
