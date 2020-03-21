@@ -4,7 +4,7 @@ Bhikkhu Sujato, 2019
 <div id="TOC">
 	<ul>
 		<li>
-			<a href="#Über diese Leitfäden">1. Über diese Leitfäden</a>>
+			<a href="#Über diese Leitfäden">1. Über diese Leitfäden</a>
 		</li>
 		<li>
 			<a href="#Eine barrierefreie Übersetzung">2. Eine barrierefreie Übersetzung</a>
