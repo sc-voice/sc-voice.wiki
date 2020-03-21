@@ -4,42 +4,43 @@ Bhikkhu Sujato, 2019
 <div id="TOC">
 	<ul>
 		<li>
-			<a href="## Über diese Leitfäden">1. Über diese Leitfäden</a>
+			<a href="#Über diese Leitfäden">1. Über diese Leitfäden</a>>
 		</li>
 		<li>
-			<a href="## Eine barrierefreie Übersetzung">2. Eine barrierefreie Übersetzung</a>
+			<a href="#Eine barrierefreie Übersetzung">2. Eine barrierefreie Übersetzung</a>
 		</li>
 		<li>
-			<a href="## Planen Sie Ihre Reise oder spazieren Sie durch den Garten">3. Planen Sie Ihre Reise oder spazieren Sie durch den Garten</a>
+			<a href="#Planen Sie Ihre Reise oder spazieren Sie durch den Garten">3. Planen Sie Ihre Reise oder spazieren Sie durch den Garten</a>
 		</li>
 		<li>
-			<a href="## Nachschlagen von Quellenangaben">4. Nachschlagen von Quellenangaben</a>
+			<a href="#Nachschlagen von Quellenangaben">4. Nachschlagen von Quellenangaben</a>
 		</li>
 		<li>
-			<a href="## Strukturelemente">5. Strukturelemente</a>
+			<a href="#Strukturelemente">5. Strukturelemente</a>
 		</li>
 		<li>
-			<a href="## In den Tagen des Buddha: Eine Zeit des Umbruchs">6. In den Tagen des Buddha: Eine Zeit des Umbruchs</a>
+			<a href="#In den Tagen des Buddha: Eine Zeit des Umbruchs">6. In den Tagen des Buddha: Eine Zeit des Umbruchs</a>
 		</li>
 		<li>
-			<a href="## Wirtschaft und Politik">7. Wirtschaft und Politik</a>
+			<a href="#Wirtschaft und Politik">7. Wirtschaft und Politik</a>
 		</li>
 		<li>
-			<a href="## Gesellschaftliches Leben">8. Gesellschaftliches Leben</a>
+			<a href="#Gesellschaftliches Leben">8. Gesellschaftliches Leben</a>
 		</li>
 		<li>
-			<a href="## Die zahlreichen spirituellen Pfade des alten Indien">9. Die zahlreichen spirituellen Pfade des alten Indien</a>
+			<a href="#Die zahlreichen spirituellen Pfade des alten Indien">9. Die zahlreichen spirituellen Pfade des alten Indien</a>
 		</li>
 		<li>
-			<a href="## Kosmologie">10. Kosmologie</a>
+			<a href="#Kosmologie">10. Kosmologie</a>
 		</li>
 		<li>
-			<a href="## Über die Pali-Kommentare">11. Über die Pali-Kommentare</a>
+			<a href="#Über die Pali-Kommentare">11. Über die Pali-Kommentare</a>
 		</li>
 		<li>
-			<a href="## Eine kurze und unvollständige Textgeschichte">12. Eine kurze und unvollständige Textgeschichte</a>
+			<a href="#Eine kurze und unvollständige Textgeschichte">12. Eine kurze und unvollständige Textgeschichte</a>
 		</li>
 	</ul>
+</div>
 
 Die Suttas des Palikanon (Tipiṭaka), besonders die vier Haupt-*Nikāyas*, sind eine unerlässliche Lektüre für jeden, der den Buddha und seine Lehre verstehen möchte. Sie wurden von der Theravāda-Tradition des Buddhismus als das Wort des Buddha bewahrt und in der Palisprache weitergegeben.
 
@@ -73,7 +74,11 @@ Innerhalb der Palitexte sind es die vier *Nikāyas*, die die größte Aufmerksam
 
 Im Unterschied dazu berichtet der Vinaya Piṭaka über das Leben der klösterlichen Gemeinschaften und verrät darüber hinaus Vieles über die historischen und sozialen Hintergründe, enthält aber nur wenige Passagen mit Lehrinhalten. Der Abhidhamma Piṭaka besteht aus systematischen Abhandlungen, die in den Jahrhunderten nach dem Ableben des Buddha zusammengestellt wurden. Und die Bücher des Khuddaka Nikāya sind sehr gemischt. Es gibt sechs recht kurze Bücher, die die vier *Nikāyas* ergänzen und meist Versform aufweisen: [Dhammapada](https://suttacentral.net/dhp), [Udāna](https://suttacentral.net/ud), [Itivuttaka](https://suttacentral.net/iti), [Sutta Nipāta](https://suttacentral.net/snp), [Theragāthā](https://suttacentral.net/thag) und [Therīgāthā](https://suttacentral.net/thig). Die meisten der übrigen Bücher des Khuddaka sind hingegen später und stellen eine Phase des Buddhismus dar, die ein paar Jahrhunderte nach dem Buddha liegt.
 
-## Über diese Leitfäden
+<div id="Über diese Leitfäden">
+	<h2>
+		<a href="#TOC">1. Über diese Leitfäden</a>
+	</h2>
+</div>
 Ich habe diese Leitfäden erarbeitet, um Studierende dabei zu unterstützen, ein tieferes Verständnis der *Nikāyas* zu entwickeln. Sie begleiten meine Übersetzungen der vier *Nikāyas*, wie man sie auf SuttaCentral findet. Dieser allgemeine Leitfaden ist dazu gedacht, als erster gelesen zu werden, da er eine Vielzahl von Themen behandelt, die allen *Nikāyas* gemeinsam sind. Die vier *Nikāyas* stellen  ein äußerst einheitliches Textkorpus dar und teilen die meisten bedeutsamen Lehrpassagen miteinander. Die allgemeinen Informationen, die hier vorgestellt werden, werden in einzelnen Aufsätzen zu jedem der vier *Nikāyas* weiter ausgeführt. Diese beleuchten die Verlagerung des Schwerpunkts und der Orientierung von einer Sammlung zur anderen. Man kann sie in beliebiger Reihenfolge lesen. Während die Leitfäden zu den einzelnen *Nikāyas* naturgemäß die Texte dieses *Nikāya* im Blick haben, ist das keine starre Regel, und es kommt vor, dass auch auf andere Passagen Bezug genommen wird.
 
 Zusammenfassungen der wichtigsten Lehrthemen findet man überwiegend in den *Nikāya*-Leitfäden, besonders in dem zum Saṁyutta Nikāya, und nicht hier. Allerdings würde ich zu einem gewissen Maß an Vorsicht raten, was Zusammenfassungen betrifft, einschließlich meiner eigenen. Die wahre Freude, die in den Suttas liegt, besteht darin, dass die Lehren nicht vorverdaut sind; sie besteht in diesem frischen Moment, wenn der Buddha einem leidenden Menschen begegnet und ihm hilft – nicht indem er ihm einen ausgearbeiteten Entwurf vorlegt, sondern indem er sich dieses besonderen Menschen annimmt. Zusammenfassungen und Übersichten werden am besten als Ausgangspunkte für eine Entdeckungsreise betrachtet, nicht als endgültige Abhandlungen.
