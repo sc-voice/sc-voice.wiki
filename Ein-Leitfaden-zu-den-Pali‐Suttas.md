@@ -74,7 +74,7 @@ Innerhalb der Palitexte sind es die vier *Nikāyas*, die die größte Aufmerksam
 
 Im Unterschied dazu berichtet der Vinaya Piṭaka über das Leben der klösterlichen Gemeinschaften und verrät darüber hinaus Vieles über die historischen und sozialen Hintergründe, enthält aber nur wenige Passagen mit Lehrinhalten. Der Abhidhamma Piṭaka besteht aus systematischen Abhandlungen, die in den Jahrhunderten nach dem Ableben des Buddha zusammengestellt wurden. Und die Bücher des Khuddaka Nikāya sind sehr gemischt. Es gibt sechs recht kurze Bücher, die die vier *Nikāyas* ergänzen und meist Versform aufweisen: [Dhammapada](https://suttacentral.net/dhp), [Udāna](https://suttacentral.net/ud), [Itivuttaka](https://suttacentral.net/iti), [Sutta Nipāta](https://suttacentral.net/snp), [Theragāthā](https://suttacentral.net/thag) und [Therīgāthā](https://suttacentral.net/thig). Die meisten der übrigen Bücher des Khuddaka sind hingegen später und stellen eine Phase des Buddhismus dar, die ein paar Jahrhunderte nach dem Buddha liegt.
 
-<div id="1. Über diese Leitfäden">
+<div id="Über diese Leitfäden">
 	<h2>
 		<a href="#TOC">Über diese Leitfäden</a>
 	</h2>
