@@ -280,7 +280,7 @@ scp -i ~/.aws/sabbamitta-ssh2.pem voice-ssl.tar.gz ubuntu@MY_NEW_AWS_SERVER_IP:s
 ##### Connect to your AWS server to install the SSL certificate
 
 ```
-ssh -i ~/.aws/sabbamitta-ssh2.pem voice-ssl.tar.gz ubuntu@MY_NEW_AWS_SERVER_IP
+ssh -i ~/.aws/sabbamitta-ssh2.pem ubuntu@MY_NEW_AWS_SERVER_IP
 cd sc-voice/local
 gunzip voice-ssl.tar.gz
 tar -xvf voice-ssl.tar
