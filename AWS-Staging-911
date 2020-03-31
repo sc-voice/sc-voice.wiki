@@ -12,13 +12,9 @@ we'll need to update the server software manually since we don't have the Voice 
 
 ```
 cd sc-voice
-./scripts/update-latest
+./scripts/update-latest -r
 ```
 
-If everything updated without errors, restart the server:
-
-```
-sudo shutdown -r now
-```
+If everything updated without errors, the server will reboot itself.
 
 After 30 seconds, the staging server should be up and available
