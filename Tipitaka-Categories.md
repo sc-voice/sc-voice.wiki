@@ -7,6 +7,7 @@ Voice search can filter results by *Tipitaka category*. To search by Tipitaka ca
 
 | Abbreviation | Tipitaka Category |
 | :-----: | :-----: |
+| ab | Abhidhamma |
 | an | Aṅguttara Nikāya |
 | as | Adhikaraṇasamatha |
 | ay | Aniyata |
