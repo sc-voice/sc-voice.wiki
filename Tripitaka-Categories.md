@@ -1,4 +1,9 @@
-Voice search can filter results by *Tripitaka category*.
+Voice search can filter results by *Tripitaka category*. To search by Tripitaka category, you will need to use the `-tc` option in your search string. For example, to search Digha Nikaya and Saṃyutta Nikāya.
+
+```
+-tc:dn,sn root of suffering
+```
+
 
 | Abbreviation | Tripitaka Category |
 | :-----: | :-----: |
