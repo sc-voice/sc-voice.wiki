@@ -95,7 +95,7 @@ You can customize search with advanced settings. Advanced settings are prefixed 
 * **-sl ISO_LANG_2**  Set search language, e.g.: <kbd>-sl de</kbd> chooses Deutsch
 * **-d NUMBER**  Set maximum result documents, e.g.: <kbd>-d 50</kbd> finds up to 50 suttas
 * **-ml 3**  Require trilingual results.
-* **-tc:mn** Restrict search results to Majjhima Nikaya. See [[Tripitaka Categories]]
+* **-tc:mn** Restrict search results to Majjhima Nikaya. See [[Tipitaka Categories]]
 
 ### FAQ
 ##### Why are my results different than SuttaCentral.net search?
