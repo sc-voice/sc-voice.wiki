@@ -65,7 +65,7 @@ NOTE: Segments are the smallest units of text such as a single sentence, phrase 
 Many people on SuttaCentral have been using `grep` for search. 
 The `grep` program is very powerful and supports the ability to match 
 [regular expressions](https://www.google.com/search?q=grep+-E+option). 
-SuttaCentral Voice supports grep regular expressions (e.g., `root.*suffering`).
+SuttaCentral Voice uses [ripgrep](https://github.com/BurntSushi/ripgrep), which supports grep regular expressions (e.g., `root.*suffering`).
 
 #### Alternate spellings
 Keyword searches are normally restrictive in that all keywords must be present 
