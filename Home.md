@@ -1,4 +1,4 @@
-[Deutsch](https://sc-voice.github.io/Dhammaregen/docs/uber-voice/voice-home)  |  [Português](https://github.com/sc-voice/sc-voice/wiki/Home-PT)  |  [日本語](https://github.com/sc-voice/sc-voice/wiki/Home-JA)  |  [Français](https://github.com/sc-voice/sc-voice/wiki/Home-FR)
+[Deutsch](https://sc-voice.github.io/dhammaregen/docs/uber-voice/voice-home)  |  [Português](https://github.com/sc-voice/sc-voice/wiki/Home-PT)  |  [日本語](https://github.com/sc-voice/sc-voice/wiki/Home-JA)  |  [Français](https://github.com/sc-voice/sc-voice/wiki/Home-FR)
 
 ### Welcome to SuttaCentral Voice! 
 
